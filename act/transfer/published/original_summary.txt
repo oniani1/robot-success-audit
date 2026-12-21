@@ -1,0 +1,52 @@
+{
+ "label": "original_act_repo_57b06c9",
+ "episodes": 50,
+ "seeds": [
+  1000,
+  1049
+ ],
+ "official_success": 34,
+ "official_success_pct": 68.0,
+ "official_success_wilson95": [
+  54.2,
+  79.2
+ ],
+ "categories_among_successes": {
+  "sustained: receiver alone holds cube at step 400": 33,
+  "transient: cube dropped to table": 1
+ },
+ "sustained_any": 33,
+ "strict_bilateral_receiver_end": 33,
+ "strict_bilateral_receiver_dwell25": 30,
+ "study_ordered_transfer": 30,
+ "receiver_end_z10cm": 33,
+ "final_reward_4": 33,
+ "donor_touching_at_first4": 32,
+ "receiver_fingers_at_first4": {
+  "1": 19,
+  "2": 15
+ },
+ "median_steps_first4_to_donor_release": 22.0,
+ "never_released_after_first4": 0,
+ "max_reward_hist": {
+  "0": 1,
+  "1": 9,
+  "2": 6,
+  "3": 0,
+  "4": 34
+ },
+ "published_eval_info_match": {
+  "n": 50,
+  "agree": 47,
+  "published_success": 33,
+  "ours_success": 34,
+  "ours_only": [
+   1009,
+   1012
+  ],
+  "published_only": [
+   1019
+  ],
+  "max_reward_agree": 42
+ }
+}

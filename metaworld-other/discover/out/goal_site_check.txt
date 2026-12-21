@@ -1,0 +1,50 @@
+assembly-v3                    sites=['pegTop'] max |site - target| =   819.4 mm  <-- marker not at target
+basketball-v3                  sites=['goal'] max |site - target| =     0.0 mm
+bin-picking-v3                 sites=[] max |site - target| =     0.0 mm
+box-close-v3                   sites=[] max |site - target| =     0.0 mm
+button-press-topdown-v3        sites=[] max |site - target| =     0.0 mm
+button-press-topdown-wall-v3   sites=[] max |site - target| =     0.0 mm
+button-press-v3                sites=[] max |site - target| =     0.0 mm
+button-press-wall-v3           sites=[] max |site - target| =     0.0 mm
+coffee-button-v3               sites=['coffee_goal'] max |site - target| =   301.5 mm  <-- marker not at target
+coffee-pull-v3                 sites=['mug_goal'] max |site - target| =     0.0 mm
+coffee-push-v3                 sites=['coffee_goal'] max |site - target| =     0.0 mm
+dial-turn-v3                   sites=['goal'] max |site - target| =     0.0 mm
+disassemble-v3                 sites=['pegTop'] max |site - target| =   748.2 mm  <-- marker not at target
+door-close-v3                  sites=['goal'] max |site - target| =     0.0 mm
+door-lock-v3                   sites=['goal_lock', 'goal_unlock'] max |site - target| = 16726.6 mm  <-- marker not at target
+door-open-v3                   sites=[] max |site - target| =     0.0 mm
+door-unlock-v3                 sites=['goal_unlock', 'goal_lock'] max |site - target| = 16833.4 mm  <-- marker not at target
+drawer-close-v3                sites=['goal'] max |site - target| =     0.0 mm
+drawer-open-v3                 sites=['goal'] max |site - target| =     0.0 mm
+faucet-close-v3                sites=['goal_close', 'goal_open'] max |site - target| = 16702.2 mm  <-- marker not at target
+faucet-open-v3                 sites=['goal_open', 'goal_close'] max |site - target| = 16910.4 mm  <-- marker not at target
+hammer-v3                      sites=['goal'] max |site - target| =     0.0 mm
+hand-insert-v3                 sites=['goal'] max |site - target| =     0.0 mm
+handle-press-side-v3           sites=[] max |site - target| =     0.0 mm
+handle-press-v3                sites=[] max |site - target| =     0.0 mm
+handle-pull-side-v3            sites=[] max |site - target| =     0.0 mm
+handle-pull-v3                 sites=[] max |site - target| =     0.0 mm
+lever-pull-v3                  sites=['goal'] max |site - target| =     0.0 mm
+peg-insert-side-v3             sites=['goal'] max |site - target| =     0.0 mm
+peg-unplug-side-v3             sites=['goal'] max |site - target| =     0.0 mm
+pick-out-of-hole-v3            sites=['goal'] max |site - target| =   340.9 mm  <-- marker not at target
+pick-place-v3                  sites=['goal'] max |site - target| =     0.0 mm
+pick-place-wall-v3             sites=['goal'] max |site - target| =     0.0 mm
+plate-slide-back-side-v3       sites=['goal'] max |site - target| =     0.0 mm
+plate-slide-back-v3            sites=['goal'] max |site - target| =     0.0 mm
+plate-slide-side-v3            sites=['goal'] max |site - target| =     0.0 mm
+plate-slide-v3                 sites=['goal'] max |site - target| =     0.0 mm
+push-back-v3                   sites=['goal'] max |site - target| =     0.0 mm
+push-v3                        sites=['goal'] max |site - target| =     0.0 mm
+push-wall-v3                   sites=['goal'] max |site - target| =     0.0 mm
+reach-v3                       sites=['goal'] max |site - target| =     0.0 mm
+reach-wall-v3                  sites=['goal'] max |site - target| =     0.0 mm
+shelf-place-v3                 sites=['goal'] max |site - target| =     0.0 mm
+soccer-v3                      sites=['goal'] max |site - target| =     0.0 mm
+stick-pull-v3                  sites=['goal'] max |site - target| =     0.0 mm
+stick-push-v3                  sites=['goal'] max |site - target| =     0.0 mm
+sweep-into-v3                  sites=['goal'] max |site - target| =     0.0 mm
+sweep-v3                       sites=['goal'] max |site - target| =   858.5 mm  <-- marker not at target
+window-close-v3                sites=['goal'] max |site - target| =     0.0 mm
+window-open-v3                 sites=['goal'] max |site - target| =     0.0 mm

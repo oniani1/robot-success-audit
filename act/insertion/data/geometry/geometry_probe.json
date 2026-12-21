@@ -1,0 +1,864 @@
+{
+ "compiled_geoms": {
+  "red_peg": {
+   "type": 6,
+   "body": "peg",
+   "pos_in_body": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "half_size": [
+    0.06,
+    0.01,
+    0.01
+   ],
+   "margin": 0.0,
+   "gap": 0.0,
+   "solimp": [
+    2.0,
+    1.0,
+    0.01,
+    0.5,
+    2.0
+   ],
+   "solref": [
+    0.01,
+    1.0
+   ],
+   "contype": 1,
+   "conaffinity": 1
+  },
+  "pin": {
+   "type": 6,
+   "body": "socket",
+   "pos_in_body": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "half_size": [
+    0.04,
+    0.01,
+    0.01
+   ],
+   "margin": 0.0,
+   "gap": 0.0,
+   "solimp": [
+    2.0,
+    1.0,
+    0.01,
+    0.5,
+    2.0
+   ],
+   "solref": [
+    0.01,
+    1.0
+   ],
+   "contype": 1,
+   "conaffinity": 1
+  },
+  "socket-1": {
+   "type": 6,
+   "body": "socket",
+   "pos_in_body": [
+    0.0,
+    0.0,
+    -0.02
+   ],
+   "half_size": [
+    0.06,
+    0.018,
+    0.002
+   ],
+   "margin": 0.0,
+   "gap": 0.0,
+   "solimp": [
+    2.0,
+    1.0,
+    0.01,
+    0.5,
+    2.0
+   ],
+   "solref": [
+    0.01,
+    1.0
+   ],
+   "contype": 1,
+   "conaffinity": 1
+  },
+  "socket-2": {
+   "type": 6,
+   "body": "socket",
+   "pos_in_body": [
+    0.0,
+    0.0,
+    0.02
+   ],
+   "half_size": [
+    0.06,
+    0.018,
+    0.002
+   ],
+   "margin": 0.0,
+   "gap": 0.0,
+   "solimp": [
+    2.0,
+    1.0,
+    0.01,
+    0.5,
+    2.0
+   ],
+   "solref": [
+    0.01,
+    1.0
+   ],
+   "contype": 1,
+   "conaffinity": 1
+  },
+  "socket-3": {
+   "type": 6,
+   "body": "socket",
+   "pos_in_body": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "half_size": [
+    0.06,
+    0.002,
+    0.018
+   ],
+   "margin": 0.0,
+   "gap": 0.0,
+   "solimp": [
+    2.0,
+    1.0,
+    0.01,
+    0.5,
+    2.0
+   ],
+   "solref": [
+    0.01,
+    1.0
+   ],
+   "contype": 1,
+   "conaffinity": 1
+  },
+  "socket-4": {
+   "type": 6,
+   "body": "socket",
+   "pos_in_body": [
+    0.0,
+    -0.02,
+    0.0
+   ],
+   "half_size": [
+    0.06,
+    0.002,
+    0.018
+   ],
+   "margin": 0.0,
+   "gap": 0.0,
+   "solimp": [
+    2.0,
+    1.0,
+    0.01,
+    0.5,
+    2.0
+   ],
+   "solref": [
+    0.01,
+    1.0
+   ],
+   "contype": 1,
+   "conaffinity": 1
+  }
+ },
+ "timestep_s": 0.002,
+ "mujoco_version": "2.3.7",
+ "derived": {
+  "tube_length_mm": 120.0,
+  "pin_length_mm": 80.0,
+  "pin_recess_from_each_mouth_mm": 19.999999999999996,
+  "tube_inner_clear_mm": 36.00000000000001,
+  "peg_cross_section_mm": [
+   20.0,
+   20.0
+  ],
+  "pin_cross_section_mm": [
+   20.0,
+   20.0
+  ],
+  "peg_length_mm": 120.0,
+  "note": "socket body = 4 plates forming a square tube open at both ends along its local x; pin is a box centred in the tube; MuJoCo never collides geoms of the same body, so pin-wall contacts do not exist"
+ },
+ "axial_first_pin_contact": [
+  {
+   "dy_mm": -8.0,
+   "dz_mm": -8.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": true,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  },
+  {
+   "dy_mm": -8.0,
+   "dz_mm": 0.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": false,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  },
+  {
+   "dy_mm": -8.0,
+   "dz_mm": 8.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": false,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  },
+  {
+   "dy_mm": -4.0,
+   "dz_mm": -8.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": true,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  },
+  {
+   "dy_mm": -4.0,
+   "dz_mm": 0.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": false,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  },
+  {
+   "dy_mm": -4.0,
+   "dz_mm": 8.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": false,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  },
+  {
+   "dy_mm": 0.0,
+   "dz_mm": -8.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": true,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  },
+  {
+   "dy_mm": 0.0,
+   "dz_mm": 0.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": false,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  },
+  {
+   "dy_mm": 0.0,
+   "dz_mm": 8.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": false,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  },
+  {
+   "dy_mm": 4.0,
+   "dz_mm": -8.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": true,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  },
+  {
+   "dy_mm": 4.0,
+   "dz_mm": 0.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": false,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  },
+  {
+   "dy_mm": 4.0,
+   "dz_mm": 8.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": false,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  },
+  {
+   "dy_mm": 8.0,
+   "dz_mm": -8.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": true,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  },
+  {
+   "dy_mm": 8.0,
+   "dz_mm": 0.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": false,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  },
+  {
+   "dy_mm": 8.0,
+   "dz_mm": 8.0,
+   "first_pin_contact_depth_mm": 20.0,
+   "reward": 4,
+   "pin_ordered": true,
+   "wall_contact": false,
+   "order": [
+    [
+     "red_peg",
+     "pin"
+    ]
+   ]
+  }
+ ],
+ "enter_from_minus_x_mouth": {
+  "pin_any": true,
+  "pin_ordered": true,
+  "reward": 4,
+  "order": [
+   [
+    "red_peg",
+    "pin"
+   ]
+  ]
+ },
+ "tilted_peg": [
+  {
+   "yaw_deg": 0,
+   "pin_without_wall_contact": {
+    "y0_mm": -8.0,
+    "centreline_tip_depth_mm": 20.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 2,
+   "pin_without_wall_contact": {
+    "y0_mm": -8.0,
+    "centreline_tip_depth_mm": 20.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 4,
+   "pin_without_wall_contact": {
+    "y0_mm": -8.0,
+    "centreline_tip_depth_mm": 19.5,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 6,
+   "pin_without_wall_contact": {
+    "y0_mm": -8.0,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 8,
+   "pin_without_wall_contact": {
+    "y0_mm": -8.0,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 10,
+   "pin_without_wall_contact": {
+    "y0_mm": -8.0,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 12,
+   "pin_without_wall_contact": {
+    "y0_mm": -8.0,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 14,
+   "pin_without_wall_contact": {
+    "y0_mm": -8.0,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 16,
+   "pin_without_wall_contact": {
+    "y0_mm": -8.0,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 18,
+   "pin_without_wall_contact": {
+    "y0_mm": -8.0,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 20,
+   "pin_without_wall_contact": {
+    "y0_mm": -8.5,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 22,
+   "pin_without_wall_contact": {
+    "y0_mm": -8.5,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 24,
+   "pin_without_wall_contact": {
+    "y0_mm": -8.5,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 26,
+   "pin_without_wall_contact": {
+    "y0_mm": -9.0,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 28,
+   "pin_without_wall_contact": {
+    "y0_mm": -9.0,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 30,
+   "pin_without_wall_contact": {
+    "y0_mm": -9.0,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 32,
+   "pin_without_wall_contact": {
+    "y0_mm": -9.5,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 34,
+   "pin_without_wall_contact": {
+    "y0_mm": -9.5,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 36,
+   "pin_without_wall_contact": {
+    "y0_mm": -9.5,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 38,
+   "pin_without_wall_contact": {
+    "y0_mm": -10.0,
+    "centreline_tip_depth_mm": 19.0,
+    "reward": 4
+   }
+  },
+  {
+   "yaw_deg": 40,
+   "pin_without_wall_contact": null
+  },
+  {
+   "yaw_deg": 42,
+   "pin_without_wall_contact": null
+  },
+  {
+   "yaw_deg": 44,
+   "pin_without_wall_contact": null
+  },
+  {
+   "yaw_deg": 46,
+   "pin_without_wall_contact": null
+  },
+  {
+   "yaw_deg": 48,
+   "pin_without_wall_contact": null
+  },
+  {
+   "yaw_deg": 50,
+   "pin_without_wall_contact": null
+  },
+  {
+   "yaw_deg": 52,
+   "pin_without_wall_contact": null
+  },
+  {
+   "yaw_deg": 54,
+   "pin_without_wall_contact": null
+  },
+  {
+   "yaw_deg": 56,
+   "pin_without_wall_contact": null
+  },
+  {
+   "yaw_deg": 58,
+   "pin_without_wall_contact": null
+  },
+  {
+   "yaw_deg": 60,
+   "pin_without_wall_contact": null
+  }
+ ],
+ "tilted_peg_max_yaw_deg": 38,
+ "through_wall_static": [
+  {
+   "penetration_into_wall_mm": 0.0,
+   "pin_contact": false,
+   "reward": 0
+  },
+  {
+   "penetration_into_wall_mm": 0.5,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 1.0,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 1.5,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 2.0,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 2.5,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 3.0,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 3.5,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 4.0,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 4.5,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 5.0,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 5.5,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 6.0,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 6.5,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 7.0,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 7.5,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 8.0,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 8.5,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 9.0,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 9.5,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 10.0,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 10.5,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 11.0,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 11.5,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 12.0,
+   "pin_contact": false,
+   "reward": 3
+  },
+  {
+   "penetration_into_wall_mm": 12.5,
+   "pin_contact": true,
+   "reward": 4
+  },
+  {
+   "penetration_into_wall_mm": 13.0,
+   "pin_contact": true,
+   "reward": 4
+  },
+  {
+   "penetration_into_wall_mm": 13.5,
+   "pin_contact": true,
+   "reward": 4
+  },
+  {
+   "penetration_into_wall_mm": 14.0,
+   "pin_contact": true,
+   "reward": 4
+  },
+  {
+   "penetration_into_wall_mm": 14.5,
+   "pin_contact": true,
+   "reward": 4
+  },
+  {
+   "penetration_into_wall_mm": 15.0,
+   "pin_contact": true,
+   "reward": 4
+  },
+  {
+   "penetration_into_wall_mm": 15.5,
+   "pin_contact": true,
+   "reward": 4
+  },
+  {
+   "penetration_into_wall_mm": 16.0,
+   "pin_contact": true,
+   "reward": 4
+  }
+ ],
+ "through_wall_first_pin_mm": 12.5,
+ "through_wall_squeeze": [
+  {
+   "force_N": 1,
+   "speed_m_s": 0.0,
+   "max_wall_penetration_mm": 0.1662,
+   "pin_contact": false
+  },
+  {
+   "force_N": 10,
+   "speed_m_s": 0.0,
+   "max_wall_penetration_mm": 1.6771,
+   "pin_contact": false
+  },
+  {
+   "force_N": 100,
+   "speed_m_s": 0.0,
+   "max_wall_penetration_mm": 5.8611,
+   "pin_contact": true
+  },
+  {
+   "force_N": 1000,
+   "speed_m_s": 0.0,
+   "max_wall_penetration_mm": -0.0,
+   "pin_contact": false
+  },
+  {
+   "force_N": 10000,
+   "speed_m_s": 0.0,
+   "max_wall_penetration_mm": -0.0,
+   "pin_contact": false
+  }
+ ],
+ "through_wall_impact": [
+  {
+   "force_N": 0.0,
+   "speed_m_s": 0.5,
+   "max_wall_penetration_mm": 0.9585,
+   "pin_contact": false
+  },
+  {
+   "force_N": 0.0,
+   "speed_m_s": 1,
+   "max_wall_penetration_mm": 2.07,
+   "pin_contact": false
+  },
+  {
+   "force_N": 0.0,
+   "speed_m_s": 2,
+   "max_wall_penetration_mm": 4.1865,
+   "pin_contact": false
+  },
+  {
+   "force_N": 0.0,
+   "speed_m_s": 5,
+   "max_wall_penetration_mm": 8.9202,
+   "pin_contact": true
+  },
+  {
+   "force_N": 0.0,
+   "speed_m_s": 10,
+   "max_wall_penetration_mm": 11.9642,
+   "pin_contact": true
+  },
+  {
+   "force_N": 0.0,
+   "speed_m_s": 20,
+   "max_wall_penetration_mm": 5.6555,
+   "pin_contact": true
+  }
+ ]
+}

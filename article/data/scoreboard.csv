@@ -1,0 +1,6 @@
+key,label,who,episodes,success,through,rule,source,success_pct,through_pct
+expert,Meta-World's built-in expert,benchmark,100,99,0,"any step, 500 steps",basketball-check/episodes.csv,99.0,0.0
+clones,Networks trained to copy it,ours,500,475,0,"any step, 500 steps",learning/summary.csv,95.0,0.0
+tdmpc2,"TD-MPC2, released checkpoints",published,300,300,0,"final step, 100 decisions (TD-MPC2 protocol)",<data>/runs/main,100.0,0.0
+sf,"Sample Factory expert, released",published,100,100,0,"any step, 500 steps",<data>/runs/sf,100.0,0.0
+edited,Networks trained on our edited ending,ours,500,476,475,"any step, 500 steps",learning/summary.csv,95.2,95.0

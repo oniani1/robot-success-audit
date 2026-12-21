@@ -1,0 +1,15 @@
+task,grid_points,any_hit,any_frac_plain,any_frac_trapezoid,end_frac_trapezoid,failures
+door-close-v3,81,81,1.0,1.0,1.0,
+drawer-close-v3,41,41,1.0,1.0,1.0,
+faucet-open-v3,81,81,1.0,1.0,0.711,
+faucet-close-v3,81,72,0.889,0.938,0.738,"dimv0 fail rel range [1.00,1.00]; dimv1 fail rel range [0.00,1.00]"
+handle-press-v3,81,62,0.765,0.859,0.43,"dimv0 fail rel range [0.00,1.00]; dimv1 fail rel range [0.00,1.00]"
+handle-press-side-v3,81,67,0.827,0.895,0.539,"dimv0 fail rel range [0.00,1.00]; dimv1 fail rel range [0.00,1.00]"
+button-press-wall-v3,81,73,0.901,0.922,0.352,"dimv0 fail rel range [0.00,1.00]; dimv1 fail rel range [0.00,0.38]"
+plate-slide-side-v3,81,81,1.0,1.0,0.0,
+plate-slide-back-v3,41,41,1.0,1.0,0.0,
+plate-slide-back-side-v3,41,41,1.0,1.0,0.0,
+drawer-open-v3,41,29,0.707,0.725,0.35,"dimv0 fail rel range [0.00,1.00]"
+door-open-v3,81,31,0.383,0.395,0.0,"dimv0 fail rel range [0.00,1.00]; dimv1 fail rel range [0.00,1.00]"
+stick-push-v3,125,75,0.6,0.625,0.0,"dimv0 fail rel range [0.00,1.00]; dimv1 fail rel range [0.75,1.00]; dimv4 fail rel range [0.00,1.00]"
+window-close-v3,41,29,0.707,0.713,0.713,"dimv1 fail rel range [0.00,0.28]"

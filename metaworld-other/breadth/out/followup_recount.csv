@@ -1,0 +1,3 @@
+task,recount,rows_matching_saved
+faucet-close-v3,"[21, 24, 22, 14]",100
+handle-press-v3,"[23, 15, 17, 21]",100

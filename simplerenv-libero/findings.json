@@ -1,0 +1,92 @@
+﻿{
+  "hunt": "vla-sims (LIBERO primary, SimplerEnv secondary)",
+  "date": "2026-12-18",
+  "pins": {
+    "libero": "Lifelong-Robot-Learning/LIBERO@8f1084e3132a39270c3a13ebe37270a43ece2a01",
+    "libero_datasets": "huggingface.co/datasets/yifengzhu-hf/LIBERO-datasets@f13aa24a3da8c43c7225569f28c562979fa0e35a",
+    "robosuite": "1.4.1",
+    "bddl": "1.0.1",
+    "mujoco": ["2.3.7", "3.2.7"]
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "benchmark": "LIBERO-10",
+      "title": "Stored init states put objects inside the living-room table (50/50 states in LIBERO-10 tasks 0, 7 and LIBERO-90 tasks 46-59); under MuJoCo 2.3.7 the target book is ejected while the robot holds still (LIBERO-10 task 5: 4/50; LIBERO-90 STUDY scenes: 82/850)",
+      "kind": "evaluation-protocol / invalid initial state",
+      "status": "NEW",
+      "severity": "medium",
+      "confidence": "high (penetrations, 2.3.7 ejection); cause of 2.3.7 instability not established",
+      "evidence": {
+        "penetration_mm_all_50_states": {"task0": {"ketchup_1": 14.59, "milk_1": 13.26, "orange_juice_1": 13.26, "alphabet_soup_1 (goal object)": 7.68, "butter_1": 2.74}, "task7": {"ketchup_1": 14.59, "alphabet_soup_1 (goal object)": 7.68}},
+        "episodes_with_object_moved_gt_20mm_in_15_hold_steps": {"task0": "3/50 (max 242 mm @2.3.7, 152 mm @3.2.7)", "task7": "1/50 (56 mm)"},
+        "task5_book_ejection_mujoco_2.3.7": {"init_states": [18, 28, 40, 43], "xy_disp_mm": [243, 4121, 609, 1058], "final_z_m": [0.004, 2.731, 0.91, 2.367], "warning": "Nan, Inf or huge value in QACC at DOF 9, t=0.548 s"},
+        "task5_mujoco_3.2.7": "no ejection in any of the 4 states",
+        "libero90_mujoco_2.3.7": {"living_room_scene1_3_ketchup_in_table": "50/50 states in all 14 tasks (46-59), 14.59 mm", "study_scenes_object_moved_gt_200mm": "82/850 episodes (67 black_book_1), max 10.1 m", "badqacc_warnings": 34, "kitchen_scene10_bowl_moved_gt_200mm": 6},
+        "libero90_mujoco_3.2.7_rerun_of_118_flagged": {"study_gt_200mm": 0, "study_gt_20mm": 1, "badqacc": 0, "kitchen_scene10_gt_200mm": 5, "living_room_max_mm": 106},
+        "files": ["data/pen_t0_headline.csv", "data/initscan_B.csv", "data/flagged_mj237.csv", "data/flagged_mj327.csv", "figures/fig2_libero10_task5_init28_mujoco2.3.7.png", "figures/fig2_libero10_task5_init28_mujoco3.2.7.png"],
+        "code": ["libero/libero/envs/env_wrapper.py:136-145", "libero/libero/envs/bddl_base_domain.py:757-777"]
+      },
+      "repro": "python -I repro/pen_t0.py data/pen.csv libero_10:0 libero_10:7 libero_10:5 ; python -I repro/explode_probe.py libero_10 5 black_book_1 28 0 (run under both venvs)",
+      "relevance": "LIBERO-10 is a headline VLA suite; under MuJoCo 2.3.7 task 5 is capped at 46/50, under 3.2.7 not; most papers do not report their MuJoCo version (effect < 1 point of LIBERO-10)."
+    },
+    {
+      "id": "F2",
+      "benchmark": "LIBERO-Spatial",
+      "title": "Stored init states interpenetrate bowl and plate (tasks 0, 2, 8); the target bowl is shoved 20-60 mm before the policy acts",
+      "kind": "evaluation-protocol / invalid initial state",
+      "status": "NEW-QUANTIFICATION",
+      "prior": "LIBERO #131 (symptom in task 0, attributed to gravity); #141 / LeRobot #4390 (different task, MuJoCo>=3.4)",
+      "severity": "low-medium",
+      "confidence": "high",
+      "evidence": {
+        "task0": {"states_with_overlap": "17/50", "max_pen_mm": 7.47, "shoved_gt_20mm": "9/50", "max_shove_mm": 56},
+        "task2_other_bowl": {"states_with_overlap": "10/50", "max_pen_mm": 6.53, "shoved_gt_20mm": "5/50", "max_shove_mm": 54},
+        "task8": {"states_with_overlap": "13/50", "max_pen_mm": 4.89, "shoved_gt_20mm": "9/50", "max_shove_mm": 60},
+        "engine_dependence": "identical under MuJoCo 2.3.7 and 3.2.7",
+        "files": ["data/pen_t0_headline.csv", "data/initscan_A.csv", "data/flagged_mj237.csv", "data/flagged_mj327.csv", "figures/fig1_spatial8_init33_bowl_plate_overlap.png"]
+      },
+      "repro": "python -I repro/pen_t0.py data/pen.csv libero_spatial:0 libero_spatial:2 libero_spatial:8",
+      "relevance": "touches <=23/500 LIBERO-Spatial episodes; changes the start scene invisibly (before the first recorded frame); score effect unmeasured."
+    },
+    {
+      "id": "F3",
+      "benchmark": "LIBERO (Spatial, Goal, 10, 90)",
+      "title": "Fixed init states do not pin fixture poses: every reset re-draws cabinet/stove/rack/caddy/microwave placement from the global NumPy RNG",
+      "kind": "evaluation-protocol / hidden randomization",
+      "status": "NEW-QUANTIFICATION",
+      "prior": "Comment 'seed seems to affect object positions even when using fixed initial state' copied into >=20 VLA repos (undiagnosed; misattributed to objects)",
+      "severity": "low-medium",
+      "confidence": "high (mechanism); score impact unmeasured",
+      "evidence": {
+        "fixture_span_per_axis_mm_over_50_episodes": 20.0,
+        "tasks_with_fixtures": {"libero_spatial": "10/10", "libero_goal": "10/10", "libero_10": "5/10", "libero_90": "46/90", "libero_object": "0/10"},
+        "same_init_state_10_seeds": {"object_start_spread_mm": 0.0, "fixture_spread_mm": "16-19", "target_bowl_relative_to_supporting_fixture_spread_mm": "up to 22.6 x 15.6"},
+        "files": ["data/fixture_seed.csv", "data/initscan_*.csv (fixture_xy)", "figures/fig3_spatial9_init0_two_seeds_top_view.png"],
+        "code": ["libero/libero/envs/problems/libero_tabletop_manipulation.py:48-52 (fixtures joints=None)", "libero/libero/envs/bddl_base_domain.py:604-616, 773-777", "libero/libero/envs/regions/base_region_sampler.py:80,94 (np.random.uniform)", "libero/libero/envs/env_wrapper.py:136-145", "robosuite/environments/base.py:554-563 (deterministic_reset only for reset_from_xml_string)"]
+      },
+      "repro": "python -I repro/fixture_seed.py data/fixture_seed.csv 10 10 3 libero_spatial:4:akita_black_bowl_1:wooden_cabinet_1 libero_spatial:7:akita_black_bowl_1:flat_stove_1 libero_spatial:9:akita_black_bowl_1:wooden_cabinet_1",
+      "relevance": "'50 fixed initial states' are not the same scenes across codebases/seeds; fixture-attached goals shift up to 2 cm; affects cross-paper comparability, magnitude unknown."
+    }
+  ],
+  "negative_results": [
+    {"id": "N1", "title": "No initial-state or hold-still success", "evidence": "0/2000 headline episodes at t=0, during 15-step wait, 0/80 after 200 steps; LIBERO-90 0/4500 at t=0 and during 12-step wait", "files": ["data/initscan_*.csv"]},
+    {"id": "N2", "title": "LIBERO-Goal cross-task: no demo of task A satisfies goal of task B != A", "evidence": "0/4500 off-diagonal pairs at any frame (saved and pre-integration configuration); diagonal 500/500", "files": ["data/crosstask_goal.csv"]},
+    {"id": "N3", "title": "Open/TurnOn thresholds strict; under() transform bug (PR #153) dormant for the stock wine-rack goal", "evidence": "rack site world rotation symmetric (R=R^T); 50/50 demos identical verdicts; Close/TurnOff need over-travel past 0 (hypothesis of false negatives not verified)", "files": ["data/winerack_demos.csv"]}
+  ],
+  "simplerenv": {
+    "pins": {"SimplerEnv": "eddb5690749a1e34267807c0f7b5eede323918d7", "ManiSkill2_real2sim": "ef7a4d4fdf4b69f2c2154db5b15b9ac8dfe10682"},
+    "install": "native Windows impossible (sapien 2.2.2 manylinux-only); ran under WSL2 with the renderer stubbed (physics, evaluate(), controllers unmodified); official episode function not executed, loop rule from source",
+    "scoring": "maniskill2_evaluator.py:110,126 - episode runs to TimeLimit (or model terminate); verdict = success flag at the last executed step; not latched",
+    "findings": [
+      {"id": "S1", "title": "Success credited while the object is still clamped in the gripper, hovering above the target", "status": "NEW-QUANTIFICATION", "prior": "SimplerEnv #113, #129", "severity": "high", "confidence": "high (physics); loop rule from source", "evidence": "hold-without-release 93/96 (carrot 24/24, spoon 21/24, eggplant 24/24, stack 24/24), median air gap 1.0/1.7/4.3/1.4 cm; press-while-grasped 95/96; counting robot links in the contact filter rejects 16/16", "code": "put_on_in_scene.py:121 (success = src_on_target), :98-100 (robot links ignored), :276-278 and :452-455 (contact clause off for spoon/eggplant)", "files": ["simplerenv/hover_episodes.csv", "simplerenv/audit_hover.py"]},
+      {"id": "S2", "title": "Spoon lying on the table beside the towel (no towel contact) counts as on the towel", "status": "NEW", "severity": "medium", "confidence": "high", "evidence": "4/8 settled placements 2 mm outside the towel edge credited; xy circle of bbox half-diagonal + 3 mm (:84-87)", "design_intent": "spoon task intentionally allows partial placement on the cloth (:277); this case has no cloth contact", "files": ["simplerenv/resting.csv", "simplerenv/audit_resting.py"]},
+      {"id": "S3", "title": "Carrot held beside the plate (0.41 cm outside the rim) counts as on the plate", "status": "NEW", "severity": "medium", "confidence": "high", "evidence": "24/24 credited", "files": ["simplerenv/beside_held.csv", "simplerenv/audit_beside_held.py"]},
+      {"id": "S4", "title": "Acceptance region extends 0.9-3.7 cm outside the target footprint and 1.6-4.8 cm above it", "status": "NEW", "severity": "medium", "confidence": "high", "files": ["simplerenv/geometry.csv", "simplerenv/audit_geometry.py"]},
+      {"id": "S5", "title": "No consecutive-success requirement; shipped metric uses single-step grasp", "status": "NEW (minor)", "severity": "low", "code": "put_on_in_scene.py:67-73; tools/calc_metrics_evaluation_videos.py:930-931"}
+    ]
+  }
+}
+
+
+

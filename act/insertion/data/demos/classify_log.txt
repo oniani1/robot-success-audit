@@ -1,0 +1,68 @@
+{
+ "episodes": 50,
+ "seeds": [
+  0,
+  49
+ ],
+ "steps_simulated": 500,
+ "success_400": 14,
+ "success_400_pct": 28.0,
+ "success_400_wilson95": [
+  17.5,
+  41.7
+ ],
+ "success_500": 20,
+ "success_500_pct": 40.0,
+ "success_500_wilson95": [
+  27.6,
+  53.8
+ ],
+ "categories_500_among_success_500": {
+  "sustained insertion": 20
+ },
+ "categories_400_among_success_400": {
+  "sustained insertion": 11,
+  "transient touch (never 0.5 s at depth)": 3
+ },
+ "categories_500_among_success_400": {
+  "sustained insertion": 14
+ },
+ "max_reward_hist_400": {
+  "0": 0,
+  "1": 4,
+  "2": 1,
+  "3": 31,
+  "4": 14
+ },
+ "pin_contacts_missed_by_ordered_check": 0,
+ "max_peg_speed_m_s": 1.172,
+ "deep_without_credit": [],
+ "sustained_500": 20,
+ "sustained_500_pct_of_success": 100.0,
+ "sustained_500_wilson95": [
+  83.9,
+  100.0
+ ],
+ "at_first4_depth_mm_median": 20.35,
+ "at_first4_misalign_deg": {
+  "median": 20.740000000000002,
+  "max": 44.02
+ },
+ "at_first4_table": 0,
+ "at_first4_both_held": 18,
+ "any_table_while_4": 0,
+ "frac4_after_first_median": 0.9339999999999999,
+ "steps_first4_to_dwell": {
+  "n": 20,
+  "median": 0.0,
+  "max": 0
+ },
+ "end_reward_4": 16,
+ "end_inserted": 20,
+ "pin_touch_bouts_median": 5.5,
+ "sustained_500_corner_depth_threshold_10mm": 20,
+ "sustained_500_corner_depth_threshold_15mm": 20,
+ "sustained_500_corner_depth_threshold_19mm": 19,
+ "sustained_500_centre_depth_threshold_10mm": 20,
+ "sustained_500_centre_depth_threshold_15mm": 15
+}

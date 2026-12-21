@@ -1,0 +1,10 @@
+env_id,n,exact_goal_rejected,exact_goal_rejected_pct,shortest_rotation_rejected,shortest_rotation_rejected_pct,dot_negative
+HandManipulateBlockRotateZ-v1,2000,0,0.0,501,25.05,501
+HandManipulateBlockRotateParallel-v1,2000,0,0.0,888,44.4,888
+HandManipulateBlockRotateXYZ-v1,2000,0,0.0,359,17.95,359
+HandManipulateBlock-v1,2000,0,0.0,348,17.4,348
+HandManipulateEggRotate-v1,2000,0,0.0,357,17.85,357
+HandManipulateEgg-v1,2000,0,0.0,343,17.15,343
+HandManipulatePenRotate-v1,2000,163,8.15,163,8.15,241
+HandManipulatePen-v1,2000,160,8.0,160,8.0,257
+HandManipulatePenRotate_BooleanTouchSensors-v1,2000,163,8.15,163,8.15,241

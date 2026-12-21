@@ -1,0 +1,45 @@
+PR#166	OPEN	2026-12-14	fix(env): propagate unexpected errors from ControlEnv.reset
+PR#165	CLOSED	2026-12-10	chore: bump version to 0.1.6 + add authors
+PR#162	OPEN	2026-10-07	Keep fully masked attention rows finite
+PR#161	OPEN	2026-10-07	Honor the GMM feature width with zero or one hidden layer
+PR#160	OPEN	2026-10-07	Preserve the requested width for odd sinusoidal position embeddings
+PR#159	OPEN	2026-10-02	Bound replay memory datasets by the available task samples
+PR#158	OPEN	2026-10-02	Apply decoder stochastic depth to attention residuals during training
+PR#156	OPEN	2026-09-19	fix: evaluate rotated site containment in local coordinates
+PR#155	OPEN	2026-09-19	feat: support optional per-object density overrides
+PR#153	OPEN	2026-09-14	Fix site-local transform in SiteObject.under
+PR#147	OPEN	2026-08-17	docs: fix README syntax errors
+PR#146	OPEN	2026-08-09	Support robosuite 1.5.2 / MuJoCo 3.x
+PR#143	OPEN	2026-06-25	Add Python 3.11 support
+PR#140	OPEN	2026-04-14	Pin MuJoCo for LIBERO rendering compatibility
+PR#137	OPEN	2026-01-30	fix: Fix editable install: Inclulde packages for PEP660 (pip>=25)
+PR#135	CLOSED	2026-01-29	Ignore
+PR#132	CLOSED	2026-01-18	fix: minor changes
+PR#130	CLOSED	2026-01-17	add pyyaml in requirements.txt
+PR#127	OPEN	2025-12-30	exploration of the libero spatial dataset notebook
+PR#126	OPEN	2025-12-26	fix: fix libero_utils to correct libero asset paths too
+PR#124	OPEN	2025-12-20	docs: Add get_libero_path import to README example
+PR#118	CLOSED	2025-11-24	added libero tests and improved torch compatibility
+PR#117	CLOSED	2025-11-22	Create __init__.py in libero/
+PR#114	CLOSED	2025-11-03	Fetch dataset not model
+PR#113	CLOSED	2025-11-03	Feat - LeRobot
+PR#111	OPEN	2025-10-11	Fix: torch >= 2.6 compatibility & multi-instance file contention
+PR#110	CLOSED	2025-10-11	fix: torch >= 2.6 compatibility
+PR#105	OPEN	2025-09-11	To know dataset format
+PR#104	CLOSED	2025-09-10	Misc fixes
+PR#102	OPEN	2025-08-31	Add support for custom controller config selection
+PR#94	CLOSED	2025-07-14	merge upstream main
+PR#84	OPEN	2025-05-21	Fix: Modernize Packaging to Resolve Editable Install Issues with pyproject.toml
+PR#81	OPEN	2025-04-30	Task agnostic lifelong learning
+PR#80	OPEN	2025-04-30	Rwl awith lifelong
+PR#51	MERGED	2024-12-10	add robosuite version control
+PR#47	OPEN	2024-11-16	Update README.md
+PR#15	OPEN	2024-02-20	add __init__ file so import from robosuite works
+PR#10	CLOSED	2023-10-08	fix custom_object_example.ipynb
+PR#9	MERGED	2023-10-02	Update jupyter notebook with correct output
+PR#8	MERGED	2023-10-02	Add a jupyter notebook example to add custom objects
+PR#7	MERGED	2023-09-23	Update video visualization
+PR#6	MERGED	2023-09-23	Fix jupyternotebook
+PR#5	MERGED	2023-08-28	Update data collection script
+PR#4	MERGED	2023-08-28	Update README.md
+PR#1	MERGED	2023-06-18	Fix instructions and notebook tutorials

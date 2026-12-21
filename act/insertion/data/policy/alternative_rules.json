@@ -1,0 +1,229 @@
+{
+ "alternative_rules": {
+  "any_step_reward4 (official) @ 400 steps": {
+   "success": 92,
+   "pct": 18.4
+  },
+  "final_step_reward4 @ 400 steps": {
+   "success": 81,
+   "pct": 16.2
+  },
+  ">=10_consecutive_reward4 @ 400 steps": {
+   "success": 87,
+   "pct": 17.4
+  },
+  ">=25_consecutive_reward4 @ 400 steps": {
+   "success": 50,
+   "pct": 10.0
+  },
+  "reward4_any_and_peg>=10mm_deep_at_end @ 400 steps": {
+   "success": 92,
+   "pct": 18.4
+  },
+  "reward4_any_and_peg>=15mm_deep_at_end @ 400 steps": {
+   "success": 92,
+   "pct": 18.4
+  },
+  "any_step_reward4 (official) @ 500 steps": {
+   "success": 104,
+   "pct": 20.8
+  },
+  "final_step_reward4 @ 500 steps": {
+   "success": 72,
+   "pct": 14.4
+  },
+  ">=10_consecutive_reward4 @ 500 steps": {
+   "success": 99,
+   "pct": 19.8
+  },
+  ">=25_consecutive_reward4 @ 500 steps": {
+   "success": 86,
+   "pct": 17.2
+  },
+  "reward4_any_and_peg>=10mm_deep_at_end @ 500 steps": {
+   "success": 103,
+   "pct": 20.6
+  },
+  "reward4_any_and_peg>=15mm_deep_at_end @ 500 steps": {
+   "success": 103,
+   "pct": 20.6
+  }
+ },
+ "events": {
+  "1158": {
+   "success": true,
+   "first4": 393,
+   "max_speed_m_s": 0.68,
+   "max_speed_step": 4,
+   "peg_z_mm_around_max_speed": [
+    47.9,
+    41.9,
+    32.1,
+    18.5,
+    5.3,
+    6.5
+   ],
+   "last_right_arm_contact_step": 462,
+   "first_peg_table_after_first4": 495,
+   "rewards_400_500_hist": {
+    "0": 18,
+    "1": 0,
+    "2": 1,
+    "3": 24,
+    "4": 57
+   },
+   "steps_over_2m_s": []
+  },
+  "1243": {
+   "success": false,
+   "first4": null,
+   "max_speed_m_s": 57.55,
+   "max_speed_step": 500,
+   "peg_z_mm_around_max_speed": [
+    -167976.6,
+    -169114.9,
+    -170257.0,
+    -171403.0
+   ],
+   "last_right_arm_contact_step": 200,
+   "first_peg_table_after_first4": null,
+   "rewards_400_500_hist": {
+    "0": 100,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0
+   },
+   "steps_over_2m_s": [
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221
+   ]
+  }
+ },
+ "credited": 104,
+ "longest_consecutive_reward4_after_credit": [
+  3,
+  4,
+  5,
+  7,
+  9,
+  12,
+  12,
+  13,
+  15,
+  16,
+  16,
+  19,
+  20,
+  22,
+  22,
+  22,
+  23,
+  24,
+  25,
+  25,
+  26,
+  27,
+  27,
+  27,
+  27,
+  28,
+  28,
+  29,
+  30,
+  31,
+  32,
+  32,
+  33,
+  33,
+  35,
+  35,
+  36,
+  37,
+  37,
+  37,
+  38,
+  39,
+  39,
+  40,
+  40,
+  41,
+  43,
+  43,
+  43,
+  44,
+  45,
+  47,
+  48,
+  49,
+  49,
+  49,
+  50,
+  50,
+  50,
+  51,
+  52,
+  52,
+  52,
+  55,
+  55,
+  56,
+  58,
+  59,
+  60,
+  60,
+  60,
+  63,
+  65,
+  65,
+  68,
+  69,
+  70,
+  71,
+  73,
+  74,
+  75,
+  75,
+  76,
+  76,
+  76,
+  77,
+  77,
+  78,
+  83,
+  83,
+  85,
+  86,
+  86,
+  89,
+  91,
+  91,
+  94,
+  94,
+  96,
+  97,
+  101,
+  111,
+  116,
+  127
+ ],
+ "credited_with_final_reward4": 72
+}

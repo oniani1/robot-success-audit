@@ -1,0 +1,118 @@
+{
+ "sha256_matches_pin": true,
+ "keys": {
+  "observations": [
+   [
+    2000000,
+    1,
+    39
+   ],
+   "float32"
+  ],
+  "next_observations": [
+   [
+    2000000,
+    1,
+    39
+   ],
+   "float32"
+  ],
+  "actions": [
+   [
+    2000000,
+    1,
+    4
+   ],
+   "float32"
+  ],
+  "rewards": [
+   [
+    2000000,
+    1
+   ],
+   "float32"
+  ],
+  "dones": [
+   [
+    2000000,
+    1
+   ],
+   "float32"
+  ]
+ },
+ "n_transitions": 2000000,
+ "done_positions_every_200": true,
+ "within_episode_continuity": true,
+ "boundary_resets": 9999,
+ "first_obs_ball_z_min_max": [
+  0.029872164130210876,
+  0.029872164130210876
+ ],
+ "first_obs_ball_x_range": [
+  0.0,
+  0.0
+ ],
+ "first_obs_ball_y_range": [
+  0.6000000238418579,
+  0.6000000238418579
+ ],
+ "slot7_11_unit_quaternion_maxdev": 4.8804167152027844e-08,
+ "slots11_18_all_zero": true,
+ "frame_stack_prev_ball_matches": true,
+ "frame_stack_prev_hand_matches": true,
+ "goal_constant_within_episode": true,
+ "goal_z_values": [
+  0.25
+ ],
+ "goal_xy_range": [
+  -0.09999522566795349,
+  0.09997215121984482,
+  0.7670062184333801,
+  0.816990077495575
+ ],
+ "reward10_matches_distance_lt_0.08": true,
+ "reward10_count": 418611,
+ "reward10_matches_if_hand_used": false,
+ "hand_vs_ball_slot_agreement_fraction": 0.904906,
+ "top1000_return_cutoff": 1503.306712161313,
+ "return_at_rank_1001": 1503.2345997652155,
+ "downward_crossings_episodes": {
+  "site_0.250": {
+   "all": 756,
+   "top1000": 0,
+   "ever10": 208
+  },
+  "capsule_0.249": {
+   "all": 754,
+   "top1000": 0,
+   "ever10": 205
+  },
+  "capsule_top_0.259": {
+   "all": 774,
+   "top1000": 0,
+   "ever10": 238
+  },
+  "zone_bottom_0.260": {
+   "all": 776,
+   "top1000": 1,
+   "ever10": 238
+  }
+ },
+ "top1000_min_height_above_0.250_after_first_above_mm": {
+  "n": 1000,
+  "min": 0.013232231140136719,
+  "p1": 0.09065955877304077,
+  "median": 3.9792805910110474,
+  "n_below_0": 0
+ },
+ "top1000_final_below_plane": 0,
+ "top1000_steps_at_10_median": 138.0,
+ "max_downward_step_near_rim_mm": 54.37666177749634,
+ "sac_csv_returns_match": true,
+ "sac_csv_top1000_finite_nearest": 0,
+ "best_rank_of_any_crossing_episode": 1537,
+ "crossing_episode_return_max": 1480.0547260838212,
+ "crossings_within_80mm": 43,
+ "best_rank_crossing_within_80mm": 2464,
+ "return_of_best_crossing_within_80mm": 1402.7309228241502
+}

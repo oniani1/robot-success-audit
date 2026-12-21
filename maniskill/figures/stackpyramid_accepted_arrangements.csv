@@ -1,0 +1,5 @@
+config,seed,success,C_minus_A_xy_cm,C_minus_B_xy_cm,A_minus_B_xy_cm,z_A,z_B,z_C
+true_pyramid (C bridges A and B),0,1,2.1,2.1,4.2,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",0,1,0.0,4.5,4.5,0.02,0.02,0.06
+"tower B-A-C (A on B, C on A)",0,1,0.0,0.0,0.0,0.06,0.02,0.1
+tower A-C-B (C sandwiched),0,1,0.0,0.0,0.0,0.02,0.1,0.06

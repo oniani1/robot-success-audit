@@ -1,0 +1,61 @@
+[
+  {
+    "id": "GR-1",
+    "title": "Shadow Hand rotation check scores the goal orientation itself as a failure (quaternion sign)",
+    "claim": "The 2*arccos(w) rotation error without abs() makes about 8% of HandManipulatePen goals unreachable (the pen placed exactly on its goal pose fails, d_rot = 2*pi, because the ignore-z Euler round trip fixes the quaternion sign). In Block/Egg tasks, the shortest rotation onto the goal is scored a failure in 25% (RotateZ), 44% (Parallel), 18% (XYZ), 17% (Full) and 17-18% (Egg) of episodes, so the verdict depends on which way the object was turned.",
+    "task": "HandManipulatePen*/Block*/Egg* incl. touch-sensor, sparse and dense variants (v0 and v1)",
+    "version": "gymnasium-robotics 1.4.2 (unchanged in 1.4.3 and main 600a0b4; identical in openai/gym since #912, 2018)",
+    "severity": "high (Pen: ~92% success cap, dense reward minimal at those goals); medium (Block/Egg)",
+    "confidence": "high",
+    "novelty": "NEW-QUANTIFICATION (root cause reported in Gymnasium-Robotics issue #359 / PR #360, open; Pen mechanism, rates and path dependence not documented)",
+    "evidence_paths": [
+      "data/hand_rotation_sign_summary.csv",
+      "data/hand_rotation_sign_per_seed.csv",
+      "data/hand_rotation_sign_physics.txt",
+      "data/pen_neighbourhood.csv"
+    ],
+    "repro": "python repro/hand_rotation_sign.py 2000 data; python repro/pen_neighbourhood.py 400 300 data/pen_neighbourhood.csv",
+    "figure_paths": [
+      "figures/fig1_hand_block_same_pose_two_verdicts.png",
+      "figures/fig2_hand_pen_exact_goal_rejected.png"
+    ]
+  },
+  {
+    "id": "GR-2",
+    "title": "FrankaKitchen credits a slide cabinet opened 7 cm (goal 37 cm)",
+    "claim": "The unit-agnostic 0.3 joint-norm tolerance credits 'slide cabinet' from 0.071 m of a 0.37 m goal (19% of the motion). Human demos from Minari D4RL kitchen complete/partial, replayed to the first credited step and then given zero actions, stay credited in 43/43 episodes with the door 3.0-17.0 cm open (median 6.9 cm), against 30.8-44.5 cm (median 37.2 cm) in the unmodified demos. Microwave (26-60 deg) and burner knobs (33-67 / 36-70 deg) have credit windows that exclude full opening or turning.",
+    "task": "FrankaKitchen-v1; D4RL/Minari kitchen-partial-v2, kitchen-complete-v2 (and D4RL v0/v1)",
+    "version": "gymnasium-robotics 1.4.2 (unchanged in 1.4.3 and main; same constants in D4RL kitchen_envs.py)",
+    "severity": "medium",
+    "confidence": "high",
+    "novelty": "NEW (closest: Gupta et al. 2019 App. B defines eps=0.3; general remark in arXiv 2503.06814; this project's kettle finding)",
+    "evidence_paths": [
+      "data/kitchen_threshold_summary.csv",
+      "data/kitchen_threshold_sweep.csv",
+      "data/kitchen_stop_at_credit_slide_cabinet.csv",
+      "data/kitchen_stop_at_credit_stdout.txt",
+      "data/kitchen_minari_credit_per_episode.csv"
+    ],
+    "repro": "python repro/kitchen_thresholds.py data; python -I repro/kitchen_stop_at_credit.py <data>/downloads/gymrobotics-discover/minari data \"slide cabinet\" 25 episode_0",
+    "figure_paths": [
+      "figures/fig3_kitchen_slide_cabinet_6cm_credited.png"
+    ]
+  },
+  {
+    "id": "GR-3",
+    "title": "About half of FetchSlide's goals are inside the arm's reach",
+    "claim": "Contrary to the task specification ('target position is outside of the robot's reach'), the blocked gripper can itself be driven within 3 cm of the goal at puck height for 143/300 (47.7%) sampled FetchSlide-v4 goals; all goals with x < 1.370 m are reachable.",
+    "task": "FetchSlide(-Dense)-v1/v4",
+    "version": "gymnasium-robotics 1.4.2",
+    "severity": "low-medium",
+    "confidence": "high for the geometry; pushing exploit not re-verified (reported for the RL Zoo TQC policy in PR #348)",
+    "novelty": "NEW-QUANTIFICATION (PR #348 remarks in passing that a learned policy pushes the puck onto reachable goals in 8 of 14 successful candidate episodes)",
+    "evidence_paths": [
+      "data/fetchslide_reach.csv",
+      "data/fetch_baselines_stdout.txt",
+      "data/fetch_trivial_policies.csv"
+    ],
+    "repro": "python repro/fetchslide_reach.py 300 data/fetchslide_reach.csv",
+    "figure_paths": []
+  }
+]

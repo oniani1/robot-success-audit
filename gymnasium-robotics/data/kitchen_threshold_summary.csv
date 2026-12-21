@@ -1,0 +1,7 @@
+task,joint,joint_range,reset_value,goal_value,first_credited_value,credited_interval,fraction_of_goal_displacement,site,site_move_at_first_credit_cm,site_move_at_goal_cm,full_travel_credited
+slide cabinet,slide_cabinet,"[0.000, 0.440]",-0.0005,0.37,0.071,"[0.071, 0.440]",0.193,slide_site,7.1,37.0,1
+microwave,microwave,"[-2.094, 0.000]",0.0011,-0.75,-0.4521,"[-1.047, -0.452]",0.603,microhandle_site,21.9,35.7,0
+hinge cabinet,right_hinge_cabinet,"[0.000, 1.570]",-0.0018,1.45,1.1525,"[1.153, 1.570]",0.795,hinge_site2,35.8,43.5,1
+light switch,light_switch,"[-0.700, 0.000]",0.0005,-0.69,-0.3913,"[-0.700, -0.391]",0.567,light_site,3.2,5.5,1
+bottom burner,knob_Joint_2,"[-1.570, 0.000]",0.0,-0.88,-0.5816,"[-1.177, -0.582]",0.661,knob2_site,0.0,0.0,0
+top burner,knob_Joint_4,"[-1.570, 0.000]",0.0001,-0.92,-0.6208,"[-1.217, -0.621]",0.675,knob4_site,0.0,0.0,0

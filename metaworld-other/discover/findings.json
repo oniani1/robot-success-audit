@@ -1,0 +1,78 @@
+[
+  {
+    "id": "MW-F1",
+    "title": "Lever Pull credits a lever pose 82-97 degrees beyond its own joint stop, in the forbidden direction",
+    "claim": "lever-pull-v3 scores success only for LeverAxis q in [-1.70, -1.44] rad (lever up), but the scene declares the hinge limited to [0, +1.57] rad (lever down, matching the documented 'pull a lever down 90 degrees'); the scripted expert reaches success only by overpowering the soft joint limit (100/100 any-step, 0/100 final-step, median excursion 5.20 rad, 79/100 layouts wound past -4 rad), and with the lever's limit stiffened it scores 0/100.",
+    "task": "lever-pull",
+    "version": "v3 (metaworld 3.1.2, b9839f6); identical joint and target in v2 since PR #117/#265 (2020)",
+    "severity": "high",
+    "confidence": "high",
+    "novelty": "NEW",
+    "evidence_paths": [
+      "out/limit_dependence_part2.csv",
+      "scripts/limit_dependence.py",
+      "figures/raw/lever_trace.csv",
+      "figures/fig4_stiff_limit_success.csv"
+    ],
+    "repro": "python repro/repro_joint_stop.py 20",
+    "figure_paths": [
+      "figures/fig1_lever_pull.png",
+      "figures/fig2_lever_trace.png",
+      "figures/fig4_stiff_limit_success.png"
+    ]
+  },
+  {
+    "id": "MW-F2",
+    "title": "All four Button Press tasks put the success threshold 3-13 mm beyond the button's end stop",
+    "claim": "btnbox_joint is limited to [-0.060, 0] m but success needs q <= -0.0730 (button-press), -0.0691 (topdown, topdown-wall) or -0.0631 m (wall); a button posed at its stop scores 0; the expert overdrives the button a median 24-32 mm through the stop (100/97/100/100 of 100), and stiffening only that joint's limit drops all four tasks to 0/100; halving the timestep changes nothing.",
+    "task": "button-press, button-press-wall, button-press-topdown (MT10), button-press-topdown-wall",
+    "version": "v3 (metaworld 3.1.2); identical button joint in v2 assets at 04be337",
+    "severity": "medium-high",
+    "confidence": "high",
+    "novelty": "NEW",
+    "evidence_paths": [
+      "out/limit_dependence_part1.csv",
+      "out/limit_dependence_part2.csv",
+      "figures/raw/button_trace.csv",
+      "figures/fig4_stiff_limit_success.csv"
+    ],
+    "repro": "python repro/repro_joint_stop.py 20",
+    "figure_paths": [
+      "figures/fig3_button_press.png",
+      "figures/fig4_stiff_limit_success.png"
+    ]
+  },
+  {
+    "id": "MW-F3",
+    "title": "Coffee Button: soft-stop overdrive makes the expert's success transient (final-step 0/100; 100/100 with a rigid stop)",
+    "claim": "The coffee button's success band [0.010, 0.050] m overlaps its 0-0.03 m travel, but the scripted expert pushes it to 0.063 m (33 mm past the stop) and out of the band: any-step 100/100, final-step 0/100 as shipped; with the limit stiffened, final-step 100/100.",
+    "task": "coffee-button",
+    "version": "v3 (metaworld 3.1.2)",
+    "severity": "medium",
+    "confidence": "high",
+    "novelty": "NEW-QUANTIFICATION",
+    "evidence_paths": [
+      "out/limit_dependence_part2.csv",
+      "figures/fig4_stiff_limit_success.csv"
+    ],
+    "repro": "python scripts/limit_dependence.py out.csv coffee-button-v3 default,stiff 100 1",
+    "figure_paths": [
+      "figures/fig4_stiff_limit_success.png"
+    ]
+  },
+  {
+    "id": "MW-F4",
+    "title": "Dial Turn: 'rotate a dial 180 degrees' is checked as 'rotate at least 78.5 degrees'; the expert does a quarter turn",
+    "claim": "The 7 cm success sphere exceeds the 5 cm pointer radius, so any |angle| >= 78.5 deg is credited (56.6% of a full turn); across 50 layouts the scripted expert first succeeds at a median -83 deg and ends at -86 to -94 deg, never near 180 deg, with 50/50 success.",
+    "task": "dial-turn",
+    "version": "v3 (metaworld 3.1.2); same 0.07 threshold in v2 since PR #267 (2020)",
+    "severity": "medium",
+    "confidence": "high",
+    "novelty": "NEW",
+    "evidence_paths": [
+      "repro/repro_dial_turn.py"
+    ],
+    "repro": "python repro/repro_dial_turn.py 50",
+    "figure_paths": []
+  }
+]

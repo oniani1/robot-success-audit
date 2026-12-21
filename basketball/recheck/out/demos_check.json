@@ -1,0 +1,26 @@
+{
+ "script": {
+  "x_identical": true,
+  "a_identical": true,
+  "x_maxdiff": 0.0,
+  "a_maxdiff": 0.0,
+  "first_success": [
+   81,
+   91.5,
+   110,
+   4624
+  ]
+ },
+ "center": {
+  "x_identical": true,
+  "a_identical": true,
+  "x_maxdiff": 0.0,
+  "a_maxdiff": 0.0,
+  "first_success": [
+   81,
+   91.5,
+   110,
+   4624
+  ]
+ }
+}

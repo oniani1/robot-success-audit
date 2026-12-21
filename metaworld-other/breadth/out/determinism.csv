@@ -1,0 +1,13 @@
+task,source_tape_identical,episodes,replay_flags_equal,replay_rewards_equal,live_flags_equal,live_rewards_equal
+door-close-v3,1,20,20,20,20,20
+drawer-close-v3,1,20,20,20,20,20
+faucet-open-v3,1,20,20,20,20,20
+plate-slide-side-v3,1,20,20,20,20,20
+stick-push-v3,1,20,20,20,20,20
+basketball-v3,1,20,20,20,20,20
+door-open-v3,1,20,20,20,20,20
+faucet-close-v3,1,20,20,20,20,20
+handle-press-v3,1,20,20,20,20,20
+shelf-place-v3,1,20,20,20,20,20
+pick-place-v3,1,20,20,20,20,20
+hammer-v3,1,20,20,20,20,20

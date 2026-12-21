@@ -1,0 +1,1118 @@
+side,demo,frame,goal,on,inside,xy_mm,dz_mm,tray,robot,other,gap_mm
+left,0,186,1,1,1,3.581,22.059,,finger1_pad finger2_pad,,36.91661
+left,0,195,1,1,1,5.574,19.97,g5,finger1_pad,,
+left,0,196,1,1,1,5.196,20.082,g5,,,
+left,0,197,1,1,1,5.115,20.111,g5,hand,,
+left,0,198,1,1,1,5.332,20.062,g5,hand,,
+left,0,199,1,1,1,5.134,20.132,,,,0.15612
+left,0,200,1,1,1,5.313,20.094,g5,hand,,
+left,0,201,1,1,1,5.569,20.031,,hand,,0.24544
+left,0,202,1,1,1,5.248,20.124,g5,,,
+left,0,203,1,1,1,5.271,20.123,g5,,,
+left,0,204,1,1,1,5.249,20.133,g5,,,
+left,0,205,1,1,1,5.246,20.138,g5,,,
+left,1,217,1,1,1,17.868,28.736,,finger1 finger1_pad finger2 finger2_pad,,47.29392
+left,1,218,1,1,1,17.533,28.963,,finger1 finger1_pad finger2 finger2_pad,,39.15568
+left,1,219,1,1,1,17.227,29.168,,finger1 finger1_pad finger2 finger2_pad,,31.21541
+left,1,220,1,1,1,16.958,29.347,,finger1 finger1_pad finger2 finger2_pad,,24.09503
+left,1,221,1,1,1,16.722,29.505,,finger1 finger1_pad finger2 finger2_pad,,19.14398
+left,1,222,1,1,1,16.501,29.65,,finger1 finger1_pad finger2 finger2_pad,,16.00128
+left,1,223,1,1,1,16.317,29.775,,finger1 finger1_pad finger2 finger2_pad,,13.15256
+left,1,224,1,1,1,16.134,30.051,,finger1 finger1_pad finger2 finger2_pad,,11.43653
+left,1,225,1,1,1,16.008,30.19,,finger1 finger1_pad finger2 finger2_pad,,11.61654
+left,1,226,1,1,1,15.91,30.164,,finger1 finger1_pad finger2 finger2_pad,,11.81303
+left,1,227,1,1,1,15.731,30.064,,finger1 finger2_pad,,12.02601
+left,2,217,1,1,1,9.908,19.58,,finger1_pad finger2 finger2_pad,,39.63955
+left,2,218,1,1,1,9.871,19.605,,finger1_pad finger2 finger2_pad,,35.07356
+left,2,219,1,1,1,9.836,19.629,,finger1_pad finger2 finger2_pad,,30.4653
+left,2,220,1,1,1,9.803,19.651,,finger1_pad finger2 finger2_pad,,24.18145
+left,2,221,1,1,1,9.776,19.67,,finger1_pad finger2 finger2_pad,,18.93594
+left,2,222,1,1,1,9.761,19.684,,finger1_pad finger2 finger2_pad,,13.91355
+left,2,223,1,1,1,9.743,19.698,,finger1_pad finger2 finger2_pad,,9.47543
+left,2,224,1,1,1,9.717,19.717,,finger1_pad finger2 finger2_pad,,5.54282
+left,2,225,1,1,1,9.708,19.731,,finger1_pad finger2,,2.10708
+left,2,226,1,1,1,8.929,20.103,,finger1_pad,,0.05105
+left,2,227,1,1,1,8.082,20.36,g5,hand,,
+left,3,188,1,1,1,2.012,17.774,,finger1_pad finger2 finger2_pad,,45.16669
+left,3,189,1,1,1,1.879,17.791,,finger1_pad finger2 finger2_pad,,39.40498
+left,3,190,1,1,1,1.788,17.803,,finger1_pad finger2 finger2_pad,,30.40574
+left,3,191,1,1,1,1.718,17.812,,finger1_pad finger2 finger2_pad,,23.67358
+left,3,192,1,1,1,1.657,17.82,,finger1_pad finger2 finger2_pad,,17.50188
+left,3,193,1,1,1,1.598,17.828,,finger1_pad finger2 finger2_pad,,12.07969
+left,3,194,1,1,1,1.533,17.836,,finger1_pad finger2 finger2_pad,,7.41056
+left,3,195,1,1,1,1.455,17.844,,finger1_pad finger2 finger2_pad,,3.7921
+left,3,196,1,1,1,1.369,17.853,,finger1_pad finger2 finger2_pad,,0.36063
+left,3,197,1,1,1,2.251,17.769,g5,finger1_pad finger2_pad hand,,
+left,3,198,1,1,1,2.794,17.694,g5,finger1_pad,,
+left,4,188,1,1,1,14.188,20.265,,finger1 finger1_pad finger2 finger2_pad,,29.29248
+left,4,189,1,1,1,14.23,20.236,,finger1 finger1_pad finger2 finger2_pad,,18.33344
+left,4,190,1,1,1,14.273,20.206,,finger1 finger1_pad finger2 finger2_pad,,10.31475
+left,4,191,1,1,1,14.315,20.177,,finger1 finger1_pad finger2 finger2_pad,,3.00402
+left,4,192,1,1,1,12.946,21.06,,finger1_pad finger2 finger2_pad,,0.02316
+left,4,193,1,1,1,10.755,22.277,,finger1_pad finger2,,0.05722
+left,4,194,1,1,1,10.315,22.313,,finger1_pad finger2 hand,,0.68563
+left,4,195,1,1,1,9.769,21.656,g3 g5,finger2 hand,,
+left,4,196,1,1,1,9.638,21.564,g3 g5,finger1_pad finger2 finger2_pad hand,,
+left,4,197,1,1,1,9.702,21.373,g3 g5,finger1_pad finger2 finger2_pad hand,,
+left,4,198,1,1,1,9.769,21.258,g3 g5,finger1_pad finger2 finger2_pad hand,,
+left,5,179,1,1,1,2.403,16.178,,finger1_pad finger2_pad,,31.48979
+left,5,180,1,1,1,2.425,16.177,,finger1_pad finger2_pad,,26.68802
+left,5,181,1,1,1,2.439,16.177,,finger1_pad finger2_pad,,16.3426
+left,5,182,1,1,1,2.454,16.177,,finger1_pad finger2_pad,,7.48869
+left,5,183,1,1,1,2.461,16.179,,finger1_pad finger2_pad,,3.62449
+left,5,184,1,1,1,2.387,16.196,g3,finger1_pad,,
+left,5,185,1,1,1,1.03,16.345,,finger1_pad,,0.18449
+left,5,186,1,1,1,0.929,16.359,g5,,,
+left,5,187,1,1,1,1.193,16.348,g5,,,
+left,5,188,1,1,1,0.868,16.376,g5,hand,,
+left,5,189,1,1,1,0.875,16.39,g5,hand,,
+left,6,206,1,1,1,9.379,17.721,,finger1_pad finger2_pad,,34.45836
+left,6,207,1,1,1,9.427,17.699,,finger1_pad finger2_pad,,23.73813
+left,6,208,1,1,1,9.488,17.669,,finger1_pad finger2_pad,,13.25882
+left,6,209,1,1,1,9.543,17.642,,finger1_pad finger2_pad,,3.88608
+left,6,210,1,1,1,9.59,17.619,,finger1_pad finger2_pad,,2.34679
+left,6,211,1,1,1,9.634,17.598,,finger1_pad finger2_pad,,0.7381
+left,6,212,1,1,1,11.194,16.666,,finger1_pad finger2 hand,,0.50832
+left,6,213,1,1,1,10.987,16.797,g5,finger1_pad finger2 hand,,
+left,6,214,1,1,1,10.454,17.138,g5,finger1_pad finger2,,
+left,6,215,1,1,1,10.573,17.066,g5,finger1_pad finger2,,
+left,6,216,1,1,1,10.14,17.329,g5,,,
+left,7,307,1,1,1,3.442,21.016,,finger1_pad finger2_pad,,27.7157
+left,7,316,1,1,1,5.679,15.894,,finger1 finger1_pad finger2,,0.14361
+left,7,317,1,1,1,5.406,15.992,g5,finger1 finger1_pad finger2,,
+left,7,318,1,1,1,5.134,16.086,g5,,,
+left,7,319,1,1,1,4.285,16.337,g5,,,
+left,7,320,1,1,1,3.498,16.528,g5,,,
+left,7,321,1,1,1,3.409,16.55,g3 g5,,,
+left,7,322,1,1,1,3.403,16.554,g3 g5,,,
+left,7,323,1,1,1,3.428,16.552,g5,,,
+left,7,324,1,1,1,3.51,16.539,g5,,,
+left,7,325,1,1,1,3.27,16.591,,,,0.04148
+left,7,326,1,1,1,3.194,16.608,g3 g5,,,
+left,8,191,1,1,1,6.214,17.632,,finger1_pad finger2 finger2_pad,,33.80328
+left,8,192,1,1,1,6.169,17.661,,finger1_pad finger2 finger2_pad,,23.13637
+left,8,193,1,1,1,6.098,17.703,,finger1_pad finger2 finger2_pad,,16.27768
+left,8,194,1,1,1,6.012,17.749,,finger1_pad finger2 finger2_pad,,7.84967
+left,8,195,1,1,1,5.884,17.808,,finger1_pad finger2 finger2_pad,,3.95411
+left,8,196,1,1,1,5.821,17.862,,finger1_pad finger2 finger2_pad,,4.26091
+left,8,197,1,1,1,5.964,17.824,,finger1_pad finger2 finger2_pad,,5.21688
+left,8,198,1,1,1,5.996,17.83,,finger1_pad finger2 finger2_pad,,6.15184
+left,8,199,1,1,1,4.559,18.394,,,,1.89139
+left,8,200,1,1,1,3.479,18.608,g5,,,
+left,8,201,1,1,1,3.501,18.65,g5,finger2 hand,,
+left,9,190,1,1,1,21.993,28.171,,finger1 finger2 finger2_pad,,39.08592
+left,9,191,1,1,1,22.063,28.117,,finger1 finger2 finger2_pad,,27.6651
+left,9,192,1,1,1,22.13,28.066,,finger1 finger2 finger2_pad,,17.9659
+left,9,193,1,1,1,22.195,28.016,,finger1 finger2 finger2_pad,,9.92963
+left,9,194,1,1,1,22.264,27.963,,finger1 finger2 finger2_pad,,2.54329
+left,9,195,1,1,1,21.022,28.969,,finger1 finger2 finger2_pad,,0.05213
+left,9,196,1,1,1,20.569,29.295,,finger1 finger1_pad finger2 finger2_pad,,0.18928
+left,9,197,1,1,1,20.761,29.173,,finger1 finger1_pad finger2 finger2_pad,,0.5751
+left,9,198,1,1,1,20.928,29.06,,finger1 finger1_pad finger2 finger2_pad,,0.52303
+left,9,199,1,1,1,21.065,28.966,,finger1 finger1_pad finger2 finger2_pad,,0.52367
+left,9,200,1,1,1,21.427,28.738,g3,finger1,,
+left,10,184,1,1,1,10.152,23.507,,finger1 finger1_pad finger2_pad,,27.85371
+left,10,185,1,1,1,10.449,23.378,,finger1 finger1_pad finger2_pad,,20.59952
+left,10,186,1,1,1,10.734,23.25,,finger1 finger1_pad finger2_pad,,17.17272
+left,10,187,1,1,1,10.993,23.13,,finger1 finger1_pad finger2_pad,,11.96963
+left,10,188,1,1,1,11.23,23.017,,finger1 finger1_pad finger2_pad,,13.27242
+left,10,189,1,1,1,11.418,22.926,,finger1 finger1_pad finger2_pad,,10.25004
+left,10,190,1,1,1,11.58,22.846,g5,finger1 finger1_pad finger2_pad,,
+left,10,191,1,1,1,8.413,24.265,,finger1_pad finger2,,0.43092
+left,10,192,1,1,1,6.698,24.62,g5,finger1_pad finger2,,
+left,10,193,1,1,1,7.022,24.577,g5,finger1_pad finger2 finger2_pad,,
+left,10,194,1,1,1,6.849,24.787,g5,finger1_pad finger2 finger2_pad,,
+left,11,207,1,1,1,1.67,29.052,,finger1_pad finger2 finger2_pad,,37.15007
+left,11,208,1,1,1,1.685,29.051,,finger1_pad finger2 finger2_pad,,29.41997
+left,11,209,1,1,1,1.685,29.051,,finger1_pad finger2 finger2_pad,,23.10329
+left,11,210,1,1,1,1.656,29.054,,finger1_pad finger2 finger2_pad,,19.83433
+left,11,211,1,1,1,1.606,29.056,,finger1_pad finger2 finger2_pad,,17.88326
+left,11,212,1,1,1,1.551,29.058,,finger1_pad finger2 finger2_pad,,16.3384
+left,11,213,1,1,1,1.53,29.057,,finger1_pad finger2 finger2_pad,,15.0427
+left,11,214,1,1,1,1.562,29.055,,finger1_pad finger2 finger2_pad,,11.03142
+left,11,215,1,1,1,1.48,29.144,,finger1_pad finger2_pad,,5.02147
+left,11,216,1,1,1,1.279,27.051,,finger1 finger1_pad finger2,,0.01221
+left,11,217,0,0,1,3.534,20.689,g5,finger1_pad,,
+left,12,215,1,1,1,7.143,37.116,,finger1 finger1_pad finger2 finger2_pad,,37.46271
+left,12,225,1,1,1,9.92,19.17,g5,finger1 finger1_pad finger2_pad,,
+left,12,226,1,1,1,10.186,19.04,g5,finger1 finger1_pad finger2_pad,,
+left,12,227,1,1,1,10.24,19.017,g5,finger1 finger1_pad finger2_pad,,
+left,12,228,1,1,1,10.19,19.048,g5,finger1 finger1_pad finger2_pad,,
+left,12,229,1,1,1,10.128,19.086,g5,finger1 finger1_pad finger2_pad,,
+left,12,230,1,1,1,10.058,19.127,g5,finger1 finger1_pad finger2_pad,,
+left,12,231,1,1,1,9.97,19.179,g5,finger1 finger1_pad finger2_pad,,
+left,12,232,1,1,1,9.99,19.172,,finger1 finger1_pad finger2_pad,,0.36128
+left,12,233,1,1,1,9.962,19.19,,finger1_pad finger2_pad,,1.27902
+left,12,234,1,1,1,9.025,19.654,g5,,,
+left,12,235,1,1,1,7.924,20.129,g5,,,
+left,13,248,1,1,1,2.865,32.616,,finger1 finger1_pad finger2_pad,,37.98393
+left,13,255,1,1,1,7.26,19.079,g5,finger1 finger1_pad finger2_pad,,
+left,13,256,1,1,1,7.291,19.066,g5,finger1_pad finger2_pad,,
+left,13,257,1,1,1,6.118,19.476,g5,finger2_pad,,
+left,13,258,1,1,1,5.733,19.596,g5,,,
+left,13,259,1,1,1,5.709,19.605,g5,,,
+left,13,260,1,1,1,5.707,19.608,g5,,,
+left,13,261,1,1,1,5.703,19.611,g5,,,
+left,13,262,1,1,1,5.709,19.612,g5,,,
+left,13,263,1,1,1,5.699,19.618,g5,,,
+left,13,264,1,1,1,5.701,19.62,g5,,,
+left,13,265,1,1,1,5.699,19.623,g5,,,
+left,14,203,1,1,1,7.509,20.715,,finger1 finger1_pad finger2_pad,,42.86183
+left,14,204,1,1,1,7.572,20.694,,finger1 finger1_pad finger2_pad,,38.21945
+left,14,205,1,1,1,7.62,20.679,,finger1 finger1_pad finger2_pad,,34.18768
+left,14,206,1,1,1,7.664,20.664,,finger1 finger1_pad finger2_pad,,31.15806
+left,14,207,1,1,1,7.715,20.647,,finger1 finger1_pad finger2_pad,,29.44289
+left,14,208,1,1,1,7.782,20.624,,finger1 finger1_pad finger2_pad,,29.52589
+left,14,209,1,1,1,7.851,20.599,,finger1 finger1_pad finger2_pad,,28.81234
+left,14,210,1,1,1,7.91,20.578,,finger1 finger1_pad finger2_pad,,27.87431
+left,14,211,1,1,1,7.962,20.56,,finger1 finger1_pad finger2_pad,,22.03011
+left,14,212,1,1,1,8.025,20.537,,finger1 finger1_pad finger2_pad,,17.27164
+left,14,213,1,1,1,8.1,20.51,,finger1 finger1_pad finger2_pad,,13.2987
+left,14,214,1,1,1,8.204,20.47,,finger1 finger1_pad finger2_pad,,10.26411
+left,15,269,1,1,1,12.933,21.038,,finger1_pad finger2 finger2_pad,,41.39412
+left,15,270,1,1,1,12.698,21.181,,finger1_pad finger2 finger2_pad,,33.1351
+left,15,271,1,1,1,12.412,21.35,,finger1_pad finger2 finger2_pad,,25.48035
+left,15,272,1,1,1,12.094,21.531,,finger1_pad finger2 finger2_pad,,18.73553
+left,15,273,1,1,1,11.763,21.714,,finger1_pad finger2 finger2_pad,,12.77491
+left,15,274,1,1,1,11.419,21.896,,finger1_pad finger2 finger2_pad,,7.56698
+left,15,275,1,1,1,11.054,22.082,,finger1_pad finger2 finger2_pad,,3.94015
+left,15,276,1,1,1,9.844,22.998,g5,finger1_pad finger2 finger2_pad,,
+left,15,277,1,1,1,7.806,23.851,g5,finger1_pad hand,,
+left,15,278,1,1,1,7.826,23.84,g5,finger1_pad finger2,,
+left,15,279,1,1,1,8.331,23.671,g5,finger1_pad hand,,
+left,16,251,1,1,1,7.429,20.623,,finger1 finger1_pad finger2 finger2_pad,,42.0728
+left,16,252,1,1,1,7.434,20.622,,finger1 finger1_pad finger2 finger2_pad,,34.68408
+left,16,253,1,1,1,7.444,20.62,,finger1 finger1_pad finger2 finger2_pad,,30.1433
+left,16,254,1,1,1,7.464,20.613,,finger1 finger1_pad finger2 finger2_pad,,28.99406
+left,16,255,1,1,1,7.496,20.602,,finger1 finger1_pad finger2 finger2_pad,,20.60399
+left,16,256,1,1,1,7.544,20.586,,finger1 finger1_pad finger2 finger2_pad,,9.71312
+left,16,257,1,1,1,7.444,20.628,,finger1 finger1_pad finger2 finger2_pad,,0.01101
+left,16,258,1,1,1,6.215,20.469,,finger1_pad finger2 hand,,0.06125
+left,16,259,1,1,1,6.146,20.499,g5,finger2 hand,,
+left,16,260,1,1,1,6.23,20.477,g5,finger2 hand,,
+left,16,261,1,1,1,6.287,20.463,g5,finger2 hand,,
+left,17,198,1,1,1,13.879,28.809,,finger1_pad finger2 finger2_pad,,24.30674
+left,17,204,1,1,1,13.013,22.069,g5,finger1 finger1_pad,,
+left,17,205,1,1,1,10.045,23.51,g5,finger1 finger1_pad hand,,
+left,17,206,1,1,1,10.679,23.215,g5,finger1_pad hand,,
+left,17,207,1,1,1,11.273,22.964,g5,finger1_pad hand,,
+left,17,208,1,1,1,11.617,22.826,g5,finger1_pad hand,,
+left,17,209,1,1,1,11.723,22.802,g5,finger1_pad hand,,
+left,17,210,1,1,1,11.723,22.822,g5,finger1_pad hand,,
+left,17,211,1,1,1,11.796,22.803,,finger1_pad hand,,0.03987
+left,17,212,1,1,1,12.562,22.41,g5,finger1_pad,,
+left,17,213,1,1,1,13.535,21.857,g5,finger1_pad,,
+left,17,214,1,1,1,13.585,21.84,g5,,,
+left,18,169,1,1,1,8.541,35.605,,finger1 finger1_pad finger2 finger2_pad,,42.90183
+left,18,177,1,1,1,4.19,23.727,,finger1_pad finger2_pad,,0.30828
+left,18,178,0,0,1,4.947,23.5,g5,finger1_pad finger2_pad,,
+left,18,179,1,1,1,5.923,20.691,g5,,,
+left,18,180,1,1,1,6.04,20.665,g5,,,
+left,18,181,1,1,1,5.643,20.779,g5,,,
+left,18,182,1,1,1,5.729,20.757,g5,,,
+left,18,183,1,1,1,5.723,20.759,g5,,,
+left,18,184,1,1,1,5.722,20.76,g5,,,
+left,18,185,1,1,1,5.721,20.761,g5,,,
+left,18,186,1,1,1,5.72,20.762,g5,,,
+left,18,187,1,1,1,5.719,20.763,g5,,,
+left,19,187,1,1,1,17.582,27.108,,finger1 finger2 finger2_pad,,39.33747
+left,19,188,1,1,1,17.594,27.101,,finger1 finger2 finger2_pad,,30.56979
+left,19,189,1,1,1,17.607,27.094,,finger1 finger2 finger2_pad,,21.59009
+left,19,190,1,1,1,17.644,27.071,,finger1 finger2 finger2_pad,,13.61725
+left,19,191,1,1,1,17.712,27.029,,finger1 finger2 finger2_pad,,6.71392
+left,19,192,1,1,1,17.794,26.976,,finger1 finger2 finger2_pad,,0.7569
+left,19,193,1,1,1,20.086,25.328,,finger1 finger2_pad,,0.00605
+left,19,194,1,1,1,20.708,24.827,g4,finger1 finger2_pad,,
+left,19,195,1,1,1,20.596,24.925,g4,finger1 finger2_pad,,
+left,19,196,1,1,1,20.311,25.159,g4,finger1 finger2_pad,,
+left,19,197,1,1,1,20.649,24.885,g4,finger2_pad,,
+left,20,208,1,1,1,14.213,22.85,,finger1 finger1_pad finger2 finger2_pad,,38.44949
+left,20,209,1,1,1,14.23,22.844,,finger1 finger1_pad finger2 finger2_pad,,30.08399
+left,20,210,1,1,1,14.236,22.843,,finger1 finger1_pad finger2 finger2_pad,,23.52981
+left,20,211,1,1,1,14.231,22.85,,finger1 finger1_pad finger2 finger2_pad,,18.19373
+left,20,212,1,1,1,14.222,22.859,,finger1 finger1_pad finger2 finger2_pad,,13.25613
+left,20,213,1,1,1,14.221,22.863,,finger1 finger1_pad finger2 finger2_pad,,9.31449
+left,20,214,1,1,1,14.227,22.862,,finger1 finger1_pad finger2 finger2_pad,,6.04683
+left,20,215,1,1,1,14.249,22.852,,finger1 finger1_pad finger2 finger2_pad,,3.17361
+left,20,216,1,1,1,14.289,22.83,,finger1 finger1_pad finger2 finger2_pad,,3.10956
+left,20,217,1,1,1,14.325,22.81,,finger1 finger1_pad finger2 finger2_pad,,0.14192
+left,20,218,1,1,1,12.945,23.068,g7,finger1_pad,,
+left,21,180,1,1,1,4.796,19.831,,finger1 finger1_pad finger2_pad,,37.3799
+left,21,181,1,1,1,4.857,19.818,,finger1 finger1_pad finger2_pad,,28.85047
+left,21,182,1,1,1,4.94,19.799,,finger1 finger1_pad finger2_pad,,24.09641
+left,21,183,1,1,1,5.033,19.777,,finger1 finger1_pad finger2 finger2_pad,,19.58321
+left,21,184,1,1,1,5.123,19.756,,finger1 finger1_pad finger2_pad,,15.43662
+left,21,185,1,1,1,5.191,19.74,,finger1 finger1_pad finger2_pad,,5.24586
+left,21,186,1,1,1,2.89,20.155,,finger1_pad finger2 finger2_pad hand,,2.22664
+left,21,187,1,1,1,3.177,20.15,g5,finger1_pad finger2 hand,,
+left,21,188,1,1,1,3.139,20.033,g5,finger1_pad finger2 finger2_pad hand,,
+left,21,189,1,1,1,3.072,20.061,g5,finger1_pad finger2 hand,,
+left,21,190,1,1,1,3.034,20.086,g5,hand,,
+left,22,225,1,1,1,17.213,22.214,,finger1 finger1_pad finger2 finger2_pad,,29.57634
+left,22,226,1,1,1,17.205,22.222,,finger1 finger1_pad finger2 finger2_pad,,27.55804
+left,22,227,1,1,1,17.196,22.229,,finger1 finger1_pad finger2_pad,,25.96162
+left,22,228,1,1,1,17.191,22.234,,finger1 finger1_pad finger2_pad,,23.66576
+left,22,229,1,1,1,17.189,22.236,,finger1 finger1_pad finger2_pad,,19.38305
+left,22,230,1,1,1,17.19,22.236,,finger1 finger1_pad finger2_pad,,11.47586
+left,22,231,1,1,1,17.19,22.237,,finger1 finger1_pad finger2_pad,,0.96288
+left,22,232,1,1,1,15.121,24.284,g5,finger1_pad finger2,,
+left,22,233,1,1,1,13.064,24.567,g5,finger2 hand,,
+left,22,234,1,1,1,12.992,24.589,g5,finger1_pad finger2 hand,,
+left,22,235,1,1,1,12.96,24.606,g5,finger1_pad finger2 hand,,
+left,23,192,1,1,1,14.528,21.425,,finger1 finger1_pad finger2_pad,,23.64246
+left,23,193,1,1,1,14.558,21.398,,finger1 finger1_pad finger2_pad,,14.40216
+left,23,194,1,1,1,14.572,21.384,,finger1 finger1_pad finger2_pad,,8.60281
+left,23,195,1,1,1,14.574,21.378,,finger1 finger1_pad finger2_pad,,2.82722
+left,23,196,1,1,1,13.957,22.207,g3,finger1 finger1_pad finger2_pad,,
+left,23,197,1,1,1,11.885,23.192,g3,finger1_pad finger2,,
+left,23,198,1,1,1,11.294,23.605,,finger1_pad finger2,,0.07916
+left,23,199,1,1,1,11.094,23.994,,finger1_pad finger2,,0.00872
+left,23,200,1,1,1,10.713,24.293,g3,finger1_pad finger2,,
+left,23,201,1,1,1,10.162,24.285,,finger1_pad finger2 hand,,0.01462
+left,23,202,1,1,1,10.232,24.041,g3 g5,finger2 hand,,
+left,24,232,1,1,1,7.591,20.812,,finger1_pad finger2_pad,,30.24817
+left,24,233,1,1,1,7.596,20.812,,finger1_pad finger2_pad,,22.24203
+left,24,234,1,1,1,7.596,20.813,,finger1_pad finger2_pad,,17.97391
+left,24,235,1,1,1,7.602,20.811,,finger1_pad finger2_pad,,14.03097
+left,24,236,1,1,1,7.613,20.808,,finger1_pad finger2_pad,,10.64231
+left,24,237,1,1,1,7.621,20.805,,finger1_pad finger2_pad,,7.49783
+left,24,238,1,1,1,7.625,20.805,,finger1_pad finger2_pad,,2.303
+left,24,239,1,1,1,6.052,22.507,g5,finger1_pad finger2 finger2_pad,,
+left,24,240,1,1,1,3.217,21.3,g5,finger2 hand,,
+left,24,241,1,1,1,2.965,20.491,g5,finger1_pad finger2 hand,,
+left,24,242,1,1,1,3.018,20.51,g5,finger1_pad finger2 hand,,
+left,25,212,1,1,1,17.424,26.839,,finger1_pad finger2 finger2_pad,,38.65276
+left,25,213,1,1,1,17.551,26.754,,finger1_pad finger2 finger2_pad,,30.93454
+left,25,214,1,1,1,17.675,26.668,,finger1_pad finger2 finger2_pad,,25.51966
+left,25,215,1,1,1,17.787,26.59,,finger1_pad finger2 finger2_pad,,23.95185
+left,25,216,1,1,1,17.886,26.52,,finger1_pad finger2 finger2_pad,,25.4916
+left,25,217,1,1,1,17.97,26.459,,finger1_pad finger2 finger2_pad,,21.66386
+left,25,218,1,1,1,18.045,26.403,,finger1_pad finger2 finger2_pad,,13.14329
+left,25,219,1,1,1,18.115,26.351,,finger1_pad finger2 finger2_pad,,5.35352
+left,25,220,1,1,1,17.478,26.736,,finger1_pad finger2 hand,,0.17462
+left,25,221,1,1,1,17.373,26.486,g5,finger1_pad finger2 finger2_pad hand,,
+left,25,222,1,1,1,17.524,26.47,g5,finger1_pad finger2 finger2_pad hand,,
+left,26,222,1,1,1,15.661,21.91,,finger1 finger1_pad finger2 finger2_pad,,34.40498
+left,26,223,1,1,1,15.743,21.844,,finger1 finger1_pad finger2 finger2_pad,,28.5633
+left,26,224,1,1,1,15.822,21.78,,finger1 finger1_pad finger2 finger2_pad,,24.31289
+left,26,225,1,1,1,15.899,21.718,,finger1 finger1_pad finger2 finger2_pad,,20.8279
+left,26,226,1,1,1,15.983,21.649,,finger1 finger1_pad finger2 finger2_pad,,17.50313
+left,26,227,1,1,1,16.08,21.571,,finger1 finger1_pad finger2 finger2_pad,,14.39553
+left,26,228,1,1,1,16.19,21.482,,finger1 finger1_pad finger2 finger2_pad,,11.60631
+left,26,229,1,1,1,16.341,21.361,,finger1 finger1_pad finger2 finger2_pad,,9.57916
+left,26,230,1,1,1,16.548,21.195,,finger1 finger1_pad finger2 finger2_pad,,9.4925
+left,26,231,1,1,1,16.794,20.994,,finger1 finger1_pad finger2 finger2_pad,,6.36548
+left,26,232,1,1,1,17.421,20.127,g5,finger1,,
+left,27,180,1,1,1,8.591,22.753,,finger1 finger1_pad finger2_pad,,43.01186
+left,27,181,1,1,1,8.739,22.699,,finger1 finger1_pad finger2_pad,,39.05994
+left,27,182,1,1,1,8.864,22.654,,finger1 finger1_pad finger2_pad,,34.43921
+left,27,183,1,1,1,8.957,22.62,,finger1 finger1_pad finger2 finger2_pad,,32.35223
+left,27,184,1,1,1,9.003,22.604,,finger1 finger1_pad finger2 finger2_pad,,27.50061
+left,27,185,1,1,1,8.998,22.608,,finger1 finger1_pad finger2 finger2_pad,,19.08012
+left,27,186,1,1,1,8.995,22.612,,finger1 finger1_pad finger2 finger2_pad,,9.26001
+left,27,187,1,1,1,9.016,22.606,,finger1 finger1_pad finger2 finger2_pad,,0.6907
+left,27,188,1,1,1,8.068,23.02,g5,finger1_pad finger2_pad,,
+left,27,189,1,1,1,7.594,23.329,g5,finger2 finger2_pad,,
+left,27,190,1,1,1,7.577,23.335,g5,finger2_pad,,
+left,28,191,1,1,1,10.079,19.766,,finger1_pad finger2 finger2_pad,,34.84956
+left,28,192,1,1,1,10.069,19.774,,finger1_pad finger2 finger2_pad,,27.93897
+left,28,193,1,1,1,10.072,19.776,,finger1_pad finger2 finger2_pad,,23.28586
+left,28,194,1,1,1,10.087,19.772,,finger1_pad finger2 finger2_pad,,18.87206
+left,28,195,1,1,1,10.105,19.766,,finger1_pad finger2 finger2_pad,,14.98739
+left,28,196,1,1,1,10.124,19.759,,finger1_pad finger2 finger2_pad,,11.49214
+left,28,197,1,1,1,10.144,19.752,,finger1_pad finger2 finger2_pad,,6.72659
+left,28,198,1,1,1,9.707,19.959,,finger1_pad,,0.44839
+left,28,199,1,1,1,8.006,20.648,,finger1_pad finger2,,0.19942
+left,28,200,1,1,1,7.077,21.014,g5,finger2 hand,,
+left,28,201,1,1,1,7.37,20.908,g5,finger2 hand,,
+left,29,191,1,1,1,4.304,23.165,,finger1 finger1_pad finger2 finger2_pad,,41.73946
+left,29,192,1,1,1,4.506,23.123,,finger1 finger1_pad finger2 finger2_pad,,32.19377
+left,29,193,1,1,1,4.732,23.074,,finger1 finger1_pad finger2 finger2_pad,,24.71598
+left,29,194,1,1,1,4.985,23.016,,finger1 finger1_pad finger2 finger2_pad,,21.78132
+left,29,195,1,1,1,5.257,22.951,,finger1 finger1_pad finger2 finger2_pad,,19.29219
+left,29,196,1,1,1,5.527,22.884,,finger1 finger1_pad finger2 finger2_pad,,14.00389
+left,29,197,1,1,1,6.008,22.71,,finger1 finger1_pad finger2_pad,,10.97494
+left,29,198,1,1,1,6.339,22.65,,finger1 finger1_pad finger2_pad,,11.04804
+left,29,199,1,1,1,6.64,22.569,,finger1 finger1_pad finger2 finger2_pad,,10.7199
+left,29,200,1,1,1,6.967,22.412,,finger1 finger1_pad finger2_pad,,10.11973
+left,29,201,1,1,1,7.562,22.061,,finger1 finger2_pad,,7.59236
+left,30,196,1,1,1,9.978,24.77,,finger1_pad finger2 finger2_pad hand,,40.22063
+left,30,203,1,1,1,9.417,22.76,,,,0.04194
+left,30,204,1,1,1,9.655,23.507,g5,finger2 hand,,
+left,30,205,1,1,1,9.427,23.475,g5,finger2 hand,,
+left,30,206,1,1,1,9.403,23.244,g5,hand,,
+left,30,207,1,1,1,9.398,23.129,g5,hand,,
+left,30,208,1,1,1,9.454,23.102,g5 g7,hand,,
+left,30,209,1,1,1,9.623,23.073,g7,hand,,
+left,30,210,1,1,1,9.748,23.137,g7,hand,,
+left,30,211,1,1,1,9.849,23.201,g7,hand,,
+left,30,212,1,1,1,9.9,23.247,g7,hand,,
+left,30,213,1,1,1,9.912,23.263,g7,hand,,
+left,31,173,1,1,1,2.305,16.398,,finger1 finger1_pad finger2 hand,,40.26979
+left,31,174,1,1,1,2.263,16.398,,finger1 finger1_pad finger2 finger2_pad hand,,39.82309
+left,31,175,1,1,1,2.213,16.401,,finger1 finger1_pad finger2 finger2_pad hand,,34.29902
+left,31,176,1,1,1,2.151,16.406,,finger1 finger1_pad finger2 finger2_pad hand,,24.6821
+left,31,177,1,1,1,2.063,16.415,,finger1 finger1_pad finger2 finger2_pad hand,,21.03699
+left,31,178,1,1,1,1.948,16.427,,finger1 finger1_pad finger2 finger2_pad hand,,8.92863
+left,31,179,1,1,1,1.923,16.428,,finger1 finger1_pad finger2 finger2_pad hand,,6.56724
+left,31,180,1,1,1,1.863,16.434,,finger1 finger1_pad finger2 finger2_pad hand,,7.22756
+left,31,181,1,1,1,1.723,16.45,,finger1 finger1_pad finger2 finger2_pad hand,,5.60681
+left,31,182,1,1,1,1.521,16.472,,finger1 finger2 hand,,2.66178
+left,31,183,1,1,1,1.279,16.494,g5,,,
+left,32,205,1,1,1,12.553,20.733,,finger1 finger1_pad finger2_pad,,38.55399
+left,32,206,1,1,1,12.556,20.739,,finger1 finger1_pad finger2_pad,,39.20963
+left,32,207,1,1,1,12.551,20.75,,finger1 finger1_pad finger2_pad,,37.09117
+left,32,208,1,1,1,12.515,20.778,,finger1 finger1_pad finger2_pad,,29.90482
+left,32,209,1,1,1,12.448,20.824,,finger1 finger1_pad finger2_pad,,21.56937
+left,32,210,1,1,1,12.362,20.881,,finger1 finger1_pad finger2_pad,,14.42595
+left,32,211,1,1,1,12.257,20.948,,finger1 finger1_pad finger2_pad,,9.43536
+left,32,212,1,1,1,12.137,21.022,,finger1 finger1_pad finger2_pad,,4.60055
+left,32,213,1,1,1,11.44,21.792,,finger1_pad finger2 finger2_pad,,1.09176
+left,32,214,1,1,1,10.206,22.64,g5 g7,finger1_pad,,
+left,32,215,1,1,1,9.301,22.856,g5 g7,finger1_pad finger2,,
+left,33,208,1,1,1,22.626,34.806,,finger1 finger1_pad finger2,,35.20108
+left,33,209,1,1,1,22.706,34.756,,finger1 finger1_pad finger2,,32.94951
+left,33,210,1,1,1,22.796,34.7,,finger1 finger1_pad finger2,,33.48915
+left,33,211,1,1,1,22.874,34.652,,finger1 finger1_pad finger2,,28.38778
+left,33,212,1,1,1,22.944,34.608,,finger1 finger1_pad finger2,,23.25955
+left,33,213,1,1,1,23.036,34.549,,finger1 finger1_pad finger2,,15.86968
+left,33,214,1,1,1,23.332,34.353,,finger1 finger1_pad finger2,,4.52696
+left,33,215,1,1,1,18.722,37.381,,hand,,0.16958
+left,33,216,1,1,1,23.049,34.638,g5,,,
+left,33,217,1,1,1,25.767,32.629,g5,,,
+left,33,218,1,1,1,25.351,32.955,g5,,,
+left,34,187,1,1,1,11.148,24.152,,finger1 finger1_pad finger2 finger2_pad,,41.67728
+left,34,188,1,1,1,11.244,24.11,,finger1 finger1_pad finger2 finger2_pad,,41.94349
+left,34,189,1,1,1,11.318,24.077,,finger1_pad finger2_pad,,41.22469
+left,34,190,1,1,1,11.379,24.051,,finger1_pad finger2_pad,,32.47478
+left,34,191,1,1,1,11.437,24.025,,finger1_pad finger2_pad,,23.92495
+left,34,192,1,1,1,11.491,24.001,,finger1_pad finger2_pad,,15.32803
+left,34,193,1,1,1,11.529,23.985,,finger1_pad finger2_pad,,7.05152
+left,34,194,1,1,1,11.525,23.989,g3,finger1_pad finger2_pad,,
+left,34,195,1,1,1,10.267,24.561,g3,finger2 finger2_pad hand,,
+left,34,196,1,1,1,9.566,24.865,g3,finger1_pad finger2 hand,,
+left,34,197,1,1,1,9.627,24.682,g3 g5,finger2 hand,,
+left,35,205,1,1,1,10.657,22.195,,finger1 finger1_pad finger2 finger2_pad,,45.56355
+left,35,206,1,1,1,10.628,22.21,,finger1 finger1_pad finger2 finger2_pad,,37.13693
+left,35,207,1,1,1,10.61,22.221,,finger1 finger1_pad finger2 finger2_pad,,30.86004
+left,35,208,1,1,1,10.614,22.221,,finger1 finger1_pad finger2 finger2_pad,,27.5599
+left,35,209,1,1,1,10.632,22.214,,finger1 finger1_pad finger2_pad,,27.39092
+left,35,210,1,1,1,10.649,22.208,,finger1 finger1_pad finger2_pad,,23.1245
+left,35,211,1,1,1,10.657,22.206,,finger1 finger1_pad finger2_pad,,14.43222
+left,35,212,1,1,1,10.666,22.204,,finger1 finger1_pad finger2_pad,,5.90052
+left,35,213,1,1,1,10.177,22.492,g5,finger1 finger1_pad finger2 finger2_pad,,
+left,35,214,1,1,1,9.081,23.039,,finger1_pad finger2 finger2_pad,,0.13992
+left,35,215,1,1,1,8.835,23.257,g5,finger1_pad finger2,,
+left,36,198,1,1,1,13.247,23.439,,finger1 finger2_pad,,37.53017
+left,36,199,1,1,1,13.363,23.376,,finger1 finger2_pad,,30.98003
+left,36,200,1,1,1,13.449,23.329,,finger1 finger2_pad,,24.1186
+left,36,201,1,1,1,13.509,23.297,,finger1 finger2_pad,,17.91827
+left,36,202,1,1,1,13.553,23.274,,finger1 finger2_pad,,14.75694
+left,36,203,1,1,1,13.577,23.262,,finger1 finger2_pad,,14.7188
+left,36,204,1,1,1,13.597,23.253,,finger1 finger2_pad,,13.45705
+left,36,205,1,1,1,13.62,23.241,,finger1 finger2_pad,,8.8349
+left,36,206,1,1,1,13.646,23.245,,finger1 finger2_pad,,2.20791
+left,36,207,1,1,1,13.706,23.242,g5,finger1 finger2_pad,,
+left,36,208,1,1,1,13.214,23.57,,,,0.1747
+left,37,210,1,1,1,11.085,19.134,,finger1_pad finger2 finger2_pad,,28.74469
+left,37,211,1,1,1,11.02,19.172,,finger1_pad finger2 finger2_pad,,18.26282
+left,37,212,1,1,1,10.964,19.204,,finger1_pad finger2 finger2_pad,,12.07121
+left,37,213,1,1,1,10.924,19.228,,finger1_pad finger2 finger2_pad,,9.95826
+left,37,214,1,1,1,10.904,19.239,,finger1_pad finger2 finger2_pad,,7.03203
+left,37,215,1,1,1,10.902,19.241,,finger1_pad finger2 finger2_pad,,3.04792
+left,37,216,1,1,1,11.332,18.595,g5,finger2 finger2_pad hand,,
+left,37,217,1,1,1,11.098,18.425,g5,finger2 hand,,
+left,37,218,1,1,1,10.825,18.462,g5,finger2 hand,,
+left,37,219,1,1,1,10.443,18.675,g5,hand,,
+left,37,220,1,1,1,10.043,18.895,g5,hand,,
+left,38,198,1,1,1,17.537,23.833,,finger1 finger1_pad finger2 finger2_pad,,1.80504
+left,38,199,1,1,1,17.558,23.817,,finger1 finger1_pad finger2 finger2_pad,,1.1959
+left,38,200,1,1,1,17.599,23.786,,finger1 finger1_pad finger2 finger2_pad,,0.00542
+left,38,201,1,1,1,16.513,24.536,,finger1 finger1_pad finger2,,0.25221
+left,38,202,1,1,1,16.608,25.21,g12,finger1_pad finger2 hand,,
+left,38,203,1,1,1,18.128,25.116,,finger1 finger1_pad finger2,,0.95106
+left,38,204,1,1,1,17.949,22.607,,finger1 finger1_pad finger2 finger2_pad hand,,5.06533
+left,38,205,1,1,1,18.024,22.561,,finger1 finger1_pad finger2 finger2_pad hand,,6.94543
+left,38,206,1,1,1,18.066,22.537,,finger1 finger1_pad finger2 finger2_pad hand,,2.47577
+left,38,207,1,1,1,16.738,22.808,,finger1_pad finger2 finger2_pad hand,,0.01126
+left,38,208,1,1,1,15.091,23.634,g3,finger1_pad finger2 finger2_pad,,
+left,39,186,1,1,1,14.948,28.779,,finger1 finger1_pad finger2 finger2_pad,,48.87984
+left,39,187,1,1,1,14.738,28.884,,finger1 finger1_pad finger2 finger2_pad,,37.79972
+left,39,188,1,1,1,14.493,29.005,,finger1 finger1_pad finger2 finger2_pad,,28.60715
+left,39,189,1,1,1,14.204,29.147,,finger1 finger1_pad finger2 finger2_pad,,22.26597
+left,39,190,1,1,1,13.818,29.435,,finger1 finger1_pad finger2 finger2_pad,,16.60798
+left,39,191,1,1,1,13.458,30.076,,finger1 finger1_pad finger2 finger2_pad,,11.43983
+left,39,192,1,1,1,13.349,30.23,,finger1 finger1_pad finger2 finger2_pad,,7.6897
+left,39,193,1,1,1,12.518,28.612,,finger1_pad,,1.69951
+left,39,194,1,1,1,11.741,30.23,g5,finger2 finger2_pad hand,,
+left,39,195,1,1,1,10.69,28.412,g5,finger2 finger2_pad hand,,
+left,39,196,1,1,1,9.529,27.648,g5,finger1_pad finger2 finger2_pad hand,,
+left,40,233,1,1,1,6.112,18.54,,finger1_pad finger2 finger2_pad,,40.33661
+left,40,234,1,1,1,6.098,18.544,,finger1_pad finger2 finger2_pad,,35.49092
+left,40,235,1,1,1,7.188,18.136,,finger1 finger2,,29.05541
+left,40,236,1,1,1,8.625,17.513,,,,7.3984
+left,40,237,1,1,1,7.899,17.699,,finger1 finger1_pad,,0.00903
+left,40,238,1,1,1,7.612,17.708,g5,finger1 finger1_pad,,
+left,40,239,1,1,1,7.868,17.604,g5,finger1_pad,,
+left,40,240,1,1,1,7.418,17.878,g5,finger1_pad,,
+left,40,241,1,1,1,5.806,18.509,g5,finger1_pad,,
+left,40,242,1,1,1,3.759,19.041,g5,,,
+left,40,243,1,1,1,4.302,18.931,,finger1_pad,,0.02302
+left,41,188,1,1,1,8.501,21.376,,finger1_pad finger2_pad,,31.20591
+left,41,189,1,1,1,8.516,21.373,,finger1_pad finger2_pad,,30.8523
+left,41,190,1,1,1,8.525,21.372,,finger1_pad finger2_pad,,29.19658
+left,41,191,1,1,1,8.526,21.374,,finger1_pad finger2_pad,,27.18742
+left,41,192,1,1,1,8.515,21.382,,finger1_pad finger2_pad,,26.31466
+left,41,193,1,1,1,8.485,21.397,,finger1_pad finger2_pad,,27.17827
+left,41,194,1,1,1,8.442,21.416,,finger1_pad finger2_pad,,25.28202
+left,41,195,1,1,1,8.395,21.438,,finger1_pad finger2_pad,,24.81136
+left,41,196,1,1,1,8.343,21.461,,finger1_pad finger2_pad,,17.27982
+left,41,197,1,1,1,8.251,21.498,,finger1_pad finger2_pad,,11.67375
+left,41,198,1,1,1,8.121,21.55,,finger1_pad finger2_pad,,10.71305
+left,42,209,1,1,1,16.804,29.862,,finger1 finger1_pad finger2 finger2_pad,,33.30937
+left,42,210,1,1,1,16.685,29.928,,finger1 finger1_pad finger2 finger2_pad,,26.47387
+left,42,211,1,1,1,16.528,30.015,,finger1 finger1_pad finger2 finger2_pad,,19.87258
+left,42,212,1,1,1,16.373,30.099,,finger1 finger1_pad finger2 finger2_pad,,15.4115
+left,42,213,1,1,1,16.255,30.162,,finger1 finger1_pad finger2 finger2_pad,,16.82533
+left,42,214,1,1,1,16.184,30.2,,finger1 finger1_pad finger2 finger2_pad,,11.15116
+left,42,215,1,1,1,16.224,30.179,,finger1 finger1_pad finger2 finger2_pad,,5.7825
+left,42,216,1,1,1,16.535,30.007,,finger1_pad finger2 finger2_pad,,2.77205
+left,42,217,1,1,1,18.975,28.627,g5,,,
+left,42,218,1,1,1,19.884,28.011,g5,,,
+left,42,219,1,1,1,20.449,27.606,g5,,,
+left,43,195,1,1,1,9.967,18.548,,finger1 finger1_pad finger2_pad,,47.76008
+left,43,196,1,1,1,9.929,18.571,,finger1 finger1_pad finger2_pad,,41.97148
+left,43,197,1,1,1,9.863,18.609,,finger1 finger1_pad finger2_pad,,36.04416
+left,43,198,1,1,1,9.792,18.649,,finger1 finger1_pad finger2_pad,,30.40535
+left,43,199,1,1,1,9.735,18.682,,finger1 finger1_pad finger2_pad,,25.2477
+left,43,200,1,1,1,9.702,18.701,,finger1 finger1_pad finger2_pad,,16.44482
+left,43,201,1,1,1,9.689,18.71,,finger1 finger1_pad finger2_pad,,7.28579
+left,43,202,1,1,1,9.619,18.734,g5,finger1 finger1_pad,,
+left,43,203,1,1,1,7.364,19.69,,finger1_pad,,0.05498
+left,43,204,1,1,1,7.026,19.816,g5,finger1_pad,,
+left,43,205,1,1,1,6.38,20.036,g5,,,
+left,44,192,1,1,1,5.3,18.155,,finger1 finger1_pad finger2_pad,,33.33943
+left,44,193,1,1,1,5.279,18.161,,finger1 finger1_pad finger2_pad,,21.69312
+left,44,194,1,1,1,5.261,18.166,,finger1 finger1_pad finger2_pad,,12.36619
+left,44,195,1,1,1,5.242,18.17,,finger1 finger1_pad finger2_pad,,7.91337
+left,44,196,1,1,1,5.224,18.175,,finger1 finger1_pad finger2_pad,,3.27322
+left,44,197,1,1,1,4.891,18.401,g3,finger1_pad finger2_pad,,
+left,44,198,1,1,1,3.353,18.732,g3,finger1_pad finger2,,
+left,44,199,1,1,1,2.349,18.798,,finger1_pad finger2,,0.08339
+left,44,200,1,1,1,2.543,19.264,g5,finger1_pad finger2,,
+left,44,201,1,1,1,2.611,19.207,g5,finger1_pad finger2,,
+left,44,202,1,1,1,2.493,18.79,g5,finger1_pad finger2,,
+left,44,203,1,1,1,2.614,18.615,g5,finger1_pad finger2,,
+left,45,215,1,1,1,1.865,16.856,,finger1_pad finger2_pad,,40.76732
+left,45,216,1,1,1,1.505,16.894,,finger1_pad finger2_pad,,35.30528
+left,45,217,1,1,1,1.166,16.923,,finger1_pad finger2_pad,,31.42736
+left,45,218,1,1,1,0.865,16.944,,finger1_pad finger2_pad,,29.8278
+left,45,219,1,1,1,0.622,16.957,,finger1_pad finger2_pad,,28.28864
+left,45,220,1,1,1,0.449,16.964,,finger1_pad finger2_pad,,23.03462
+left,45,221,1,1,1,0.38,16.968,,finger1_pad finger2_pad,,16.94019
+left,45,222,1,1,1,0.454,16.968,,finger1_pad finger2_pad,,11.20021
+left,45,223,1,1,1,0.624,16.965,,finger1_pad finger2_pad,,5.67101
+left,45,224,1,1,1,0.831,16.958,,finger1_pad finger2_pad,,0.45671
+left,45,225,1,1,1,0.56,16.977,g5,finger1_pad,,
+left,46,154,1,1,1,13.262,22.944,,finger1 finger1_pad finger2 finger2_pad,,0.89907
+left,46,155,1,1,1,12.582,23.28,,finger1_pad finger2,,0.22449
+left,46,156,1,1,1,11.473,23.85,,finger1_pad finger2 hand,,0.56309
+left,46,157,1,1,1,11.278,23.944,,finger1_pad finger2 hand,,0.04297
+left,46,158,1,1,1,11.226,24.048,,finger1_pad finger2 hand,,0.10424
+left,46,159,1,1,1,10.997,24.156,,finger1_pad finger2 hand,,0.14024
+left,46,160,1,1,1,10.751,24.272,,finger1_pad finger2 hand,,0.14687
+left,46,161,1,1,1,10.48,24.402,,finger1_pad finger2 hand,,0.16006
+left,46,162,1,1,1,10.266,24.51,,finger1_pad finger2 hand,,1.02161
+left,46,163,1,1,1,10.209,24.539,,finger1 finger1_pad finger2 hand,,3.44396
+left,46,164,1,1,1,10.139,24.574,,finger1 finger1_pad finger2 hand,,5.00147
+left,47,177,1,1,1,10.441,23.832,,finger1 finger1_pad finger2_pad,,41.52904
+left,47,178,1,1,1,10.66,23.736,,finger1 finger1_pad finger2_pad,,30.10411
+left,47,179,1,1,1,10.866,23.644,,finger1 finger1_pad finger2_pad,,23.39723
+left,47,180,1,1,1,11.08,23.546,,finger1 finger1_pad finger2_pad,,18.54742
+left,47,181,1,1,1,11.309,23.439,,finger1 finger1_pad finger2_pad,,15.20162
+left,47,182,1,1,1,11.559,23.318,,finger1 finger1_pad finger2_pad,,7.98113
+left,47,183,1,1,1,11.818,23.189,,finger1 finger1_pad finger2_pad,,0.95871
+left,47,184,1,1,1,11.138,23.529,g5,,,
+left,47,185,1,1,1,10.4,23.868,g5,,,
+left,47,186,1,1,1,10.671,23.75,g5,,,
+left,47,187,1,1,1,10.586,23.79,g5,,,
+left,48,200,1,1,1,1.595,17.247,,finger1_pad finger2_pad,,25.0936
+left,48,201,1,1,1,1.519,17.257,,finger1_pad finger2_pad,,15.14215
+left,48,202,1,1,1,1.443,17.266,,finger1_pad finger2_pad,,9.51622
+left,48,203,1,1,1,1.359,17.276,,finger1_pad finger2_pad,,3.92146
+left,48,204,1,1,1,1.351,17.281,g3,finger1_pad finger2_pad,,
+left,48,205,1,1,1,2.612,17.14,,finger1_pad finger2 finger2_pad hand,,0.0465
+left,48,206,1,1,1,3.175,17.045,,finger1_pad finger2 finger2_pad hand,,0.01611
+left,48,207,1,1,1,4.033,16.86,g3,finger1_pad finger2 hand,,
+left,48,208,1,1,1,4.165,16.577,g5,finger2 finger2_pad hand,,
+left,48,209,1,1,1,3.958,16.55,g5,finger2 hand,,
+left,48,210,1,1,1,3.78,16.59,g5,finger2 hand,,
+left,49,190,1,1,1,17.503,29.136,,finger1_pad finger2_pad,,36.66169
+left,49,201,1,1,1,16.074,28.805,g5,,,
+left,49,202,1,1,1,16.341,28.813,g5,,,
+left,49,203,1,1,1,17.135,28.226,g5,,,
+left,49,204,1,1,1,17.485,27.923,g5 g6,,,
+left,49,205,1,1,1,17.612,27.908,g5 g6,,,
+left,49,206,1,1,1,17.625,27.946,g5 g6,,,
+left,49,207,1,1,1,17.634,27.975,g5 g6,,,
+left,49,208,1,1,1,17.64,27.997,g5 g6,,,
+left,49,209,1,1,1,17.646,28.015,g5 g6,,,
+left,49,210,1,1,1,17.65,28.03,g5 g6,,,
+left,49,211,1,1,1,17.66,28.033,g5 g6,,,
+right,0,220,1,1,1,5.178,25.896,,finger1 finger1_pad finger2_pad,,42.86616
+right,0,221,1,1,1,5.363,25.864,,finger1 finger1_pad finger2_pad,,38.07551
+right,0,222,1,1,1,5.542,25.832,,finger1 finger1_pad finger2_pad,,30.15253
+right,0,223,1,1,1,5.709,25.802,,finger1 finger1_pad finger2_pad,,24.61281
+right,0,224,1,1,1,5.864,25.775,,finger1 finger1_pad finger2_pad,,18.67177
+right,0,225,1,1,1,6.017,25.747,,finger1 finger1_pad finger2_pad,,13.16651
+right,0,226,1,1,1,6.19,25.714,,finger1 finger1_pad finger2_pad,,8.5664
+right,0,227,1,1,1,6.401,25.671,,finger1 finger1_pad finger2_pad,,2.02724
+right,0,228,1,1,1,3.536,23.328,,finger1_pad finger2_pad,,0.35721
+right,0,229,1,1,1,3.473,21.626,g5,finger1_pad,,
+right,0,230,1,1,1,3.793,21.515,g5,,,
+right,1,207,1,1,1,23.802,33.423,,finger1 finger2 finger2_pad,,38.89707
+right,1,208,1,1,1,24.232,33.114,,finger1 finger2 finger2_pad,,24.41157
+right,1,209,1,1,1,24.615,32.832,,finger1 finger2 finger2_pad,,10.85961
+right,1,210,1,1,1,24.97,32.564,,finger1 finger2 finger2_pad,,2.86208
+right,1,211,1,1,1,24.906,32.992,,finger1 finger2,,0.15565
+right,1,212,1,1,1,24.979,33.239,,finger1 finger2,,0.04033
+right,1,213,1,1,1,25.371,33.01,,finger1 finger2,,0.01983
+right,1,214,1,1,1,25.744,32.934,,finger1 finger2,,0.01029
+right,1,215,1,1,1,26.113,32.901,g3,finger1 finger2,,
+right,1,216,1,1,1,26.565,32.658,,finger1 finger1_pad finger2,,0.00173
+right,1,217,1,1,1,27.143,32.176,,finger1 finger2,,0.02364
+right,2,229,1,1,1,29.289,22.734,,finger1 finger2 finger2_pad,,48.75137
+right,2,230,1,1,1,29.204,22.845,,finger1 finger2 finger2_pad,,40.16396
+right,2,231,1,1,1,29.024,23.076,,finger1 finger2 finger2_pad,,32.11832
+right,2,232,1,1,1,28.791,23.367,,finger1 finger2 finger2_pad,,24.65507
+right,2,233,1,1,1,28.539,23.675,,finger1 finger2 finger2_pad,,18.59654
+right,2,234,1,1,1,28.286,23.979,,finger1 finger2 finger2_pad,,11.20882
+right,2,235,1,1,1,28.027,24.282,,finger1 finger2 finger2_pad,,0.69957
+right,2,236,1,1,1,25.366,27.086,,,,0.52299
+right,2,237,1,1,1,23.04,29.101,,finger1 finger1_pad,,0.21825
+right,2,238,1,1,1,20.096,31.174,g5,,,
+right,2,239,1,1,1,20.59,30.898,g5,,,
+right,3,222,1,1,1,27.942,30.414,g5,finger1 finger1_pad,,
+right,3,223,1,1,1,22.125,34.903,g5,finger2,,
+right,3,224,1,1,1,21.056,35.827,g5,finger1_pad finger2,,
+right,3,225,1,1,1,21.386,35.576,,finger1_pad finger2,,0.02982
+right,3,226,1,1,1,21.874,35.295,,finger1_pad finger2,,0.01773
+right,3,227,1,1,1,22.255,35.07,,finger1_pad finger2,,0.00613
+right,3,228,1,1,1,22.453,34.993,,finger1_pad finger2,,0.00461
+right,3,229,1,1,1,22.723,34.765,,finger1_pad finger2,,0.00831
+right,3,230,1,1,1,22.894,34.7,,finger1_pad finger2,,0.00363
+right,3,231,1,1,1,22.999,34.634,g5,finger2,,
+right,3,232,1,1,1,23.13,34.554,g5,finger2,,
+right,4,202,1,1,1,25.115,25.849,,finger1 finger1_pad finger2 finger2_pad,,40.30064
+right,4,203,1,1,1,25.103,25.857,,finger1 finger1_pad finger2 finger2_pad,,30.80096
+right,4,204,1,1,1,25.029,25.926,,finger1 finger1_pad finger2 finger2_pad,,22.41583
+right,4,205,1,1,1,24.909,26.039,,finger1 finger1_pad finger2 finger2_pad,,15.28184
+right,4,206,1,1,1,24.732,26.204,,finger1 finger1_pad finger2 finger2_pad,,8.96337
+right,4,207,1,1,1,24.509,26.41,,finger1 finger1_pad finger2 finger2_pad,,5.29959
+right,4,208,1,1,1,22.045,28.473,,finger1 finger1_pad finger2,,0.02719
+right,4,209,1,1,1,19.768,29.665,,finger1 finger1_pad finger2,,1.87336
+right,4,210,1,1,1,19.662,29.736,,finger1 finger1_pad finger2,,3.04564
+right,4,211,1,1,1,19.632,29.757,,finger1 finger1_pad finger2,,3.62153
+right,4,212,1,1,1,19.688,29.723,,finger1_pad finger2,,3.78077
+right,5,218,1,1,1,10.463,26.869,,finger1 finger1_pad finger2 finger2_pad,,29.80675
+right,5,229,1,1,1,10.019,22.309,g5,finger1_pad,,
+right,5,230,1,1,1,9.22,22.653,g3 g5,,,
+right,5,231,1,1,1,9.341,22.605,g3 g5,,,
+right,5,232,1,1,1,9.237,22.648,g3 g5,,,
+right,5,233,1,1,1,9.304,22.621,g3 g5,,,
+right,5,234,1,1,1,9.29,22.628,g3 g5,,,
+right,5,235,1,1,1,9.282,22.631,g3 g5,,,
+right,5,236,1,1,1,9.281,22.632,g3 g5,,,
+right,5,237,1,1,1,9.258,22.642,g3 g5,,,
+right,5,238,1,1,1,9.257,22.643,g3 g5,,,
+right,5,239,1,1,1,9.256,22.643,g3 g5,,,
+right,6,203,1,1,1,13.56,24.757,,finger1 finger1_pad finger2 finger2_pad,,30.51494
+right,6,204,1,1,1,13.742,24.656,,finger1 finger1_pad finger2 finger2_pad,,28.72575
+right,6,205,1,1,1,13.924,24.554,,finger1 finger1_pad finger2 finger2_pad,,26.26638
+right,6,206,1,1,1,14.107,24.45,,finger1 finger1_pad finger2 finger2_pad,,26.24228
+right,6,207,1,1,1,14.288,24.344,,finger1 finger1_pad finger2 finger2_pad,,28.51262
+right,6,208,1,1,1,14.458,24.245,,finger1 finger1_pad finger2 finger2_pad,,21.24228
+right,6,209,1,1,1,14.606,24.156,,finger1 finger1_pad finger2 finger2_pad,,9.53287
+right,6,210,1,1,1,13.879,23.307,,,,0.74207
+right,6,211,1,1,1,12.052,24.511,g5,finger1_pad finger2 finger2_pad,,
+right,6,212,1,1,1,12.507,24.353,g5,finger1 finger1_pad finger2 finger2_pad,,
+right,6,213,1,1,1,12.741,24.287,g5,finger1 finger1_pad finger2 finger2_pad,,
+right,7,234,1,1,1,14.86,29.295,,finger1 finger2 finger2_pad,,38.92997
+right,7,235,1,1,1,14.907,29.276,,finger1 finger2 finger2_pad,,27.00767
+right,7,236,1,1,1,14.942,29.257,,finger1 finger2 finger2_pad,,16.23527
+right,7,237,1,1,1,14.953,29.255,,finger1 finger2 finger2_pad,,9.4961
+right,7,238,1,1,1,14.935,29.267,,finger1 finger2 finger2_pad,,5.62819
+right,7,239,1,1,1,14.938,29.714,,finger1 finger2_pad,,3.03471
+right,7,240,1,1,1,14.108,31.133,,finger1 finger2_pad,,0.51526
+right,7,241,1,1,1,13.466,29.863,,finger1 finger2_pad,,0.37344
+right,7,242,1,1,1,12.913,29.33,g3,finger1 finger2_pad,,
+right,7,243,1,1,1,13.174,29.19,g3,finger1 finger2_pad,,
+right,7,244,1,1,1,13.295,28.884,g3,finger1 finger2_pad,,
+right,8,196,1,1,1,20.092,25.797,,finger1_pad finger2_pad,,26.14967
+right,8,197,1,1,1,20.122,25.8,,finger1_pad finger2_pad,,19.85541
+right,8,198,1,1,1,20.143,25.81,,finger1_pad finger2_pad,,17.77822
+right,8,199,1,1,1,20.159,25.824,,finger1_pad finger2_pad,,21.42735
+right,8,200,1,1,1,20.173,25.84,,finger1_pad finger2 finger2_pad,,14.10683
+right,8,201,1,1,1,20.187,25.857,,finger1_pad finger2 finger2_pad,,1.87902
+right,8,202,0,0,1,20.15,25.719,g5,finger1_pad hand,,
+right,8,203,1,1,1,19.392,23.429,g5,finger1_pad hand,,
+right,8,204,1,1,1,18.303,24.276,g5,finger1_pad hand,,
+right,8,205,1,1,1,17.347,24.961,g5,hand,,
+right,8,206,1,1,1,16.502,25.525,g5,finger1_pad hand,,
+right,9,247,1,1,1,10.721,22.914,,finger1 finger1_pad finger2 finger2_pad,,42.19884
+right,9,248,1,1,1,10.748,22.901,,finger1 finger1_pad finger2 finger2_pad,,37.24891
+right,9,249,1,1,1,10.777,22.888,,finger1 finger1_pad finger2 finger2_pad,,33.95083
+right,9,250,1,1,1,10.806,22.874,,finger1 finger1_pad finger2 finger2_pad,,27.44825
+right,9,251,1,1,1,10.829,22.863,,finger1 finger1_pad finger2 finger2_pad,,21.03994
+right,9,252,1,1,1,10.832,22.862,,finger1 finger1_pad finger2 finger2_pad,,9.34107
+right,9,253,1,1,1,9.903,23.053,,finger1 finger1_pad,,0.7383
+right,9,254,1,1,1,7.441,22.98,g5,finger1_pad finger2,,
+right,9,255,1,1,1,5.625,23.502,g5,finger2 hand,,
+right,9,256,1,1,1,5.914,23.414,g5,finger2 hand,,
+right,9,257,1,1,1,6.007,23.394,g5,hand,,
+right,10,207,1,1,1,21.792,32.071,,finger1 finger1_pad finger2 finger2_pad,,34.35249
+right,10,208,1,1,1,21.914,31.995,,finger1 finger1_pad finger2 finger2_pad,,35.2968
+right,10,209,1,1,1,22.004,31.939,,finger1 finger1_pad finger2 finger2_pad,,38.5026
+right,10,210,1,1,1,22.088,31.885,,finger1 finger1_pad finger2 finger2_pad,,31.48806
+right,10,211,1,1,1,22.176,31.828,,finger1 finger1_pad finger2 finger2_pad,,20.58032
+right,10,212,1,1,1,22.265,31.768,,finger1 finger1_pad finger2 finger2_pad,,11.43279
+right,10,213,1,1,1,22.346,31.713,,finger1 finger1_pad finger2 finger2_pad,,5.08436
+right,10,214,1,1,1,22.396,31.665,,finger1 finger1_pad finger2 finger2_pad,,0.23658
+right,10,215,1,1,1,22.424,31.73,g3,finger1 finger1_pad finger2 finger2_pad,,
+right,10,216,1,1,1,22.603,31.345,g3,finger1 finger2,,
+right,10,217,1,1,1,23.19,30.954,,finger1,,0.06413
+right,11,234,1,1,1,9.146,24.511,,finger1 finger1_pad finger2 finger2_pad,,35.86179
+right,11,235,1,1,1,9.209,24.533,,finger1 finger1_pad finger2 finger2_pad,,31.8329
+right,11,236,1,1,1,9.264,24.593,,finger1 finger1_pad finger2 finger2_pad,,30.27155
+right,11,237,1,1,1,9.351,24.681,,finger1 finger1_pad finger2 finger2_pad,,27.80038
+right,11,238,1,1,1,9.377,24.68,,finger1 finger1_pad finger2 finger2_pad,,16.05764
+right,11,239,1,1,1,9.473,24.786,,finger1 finger1_pad finger2 finger2_pad,,3.7514
+right,11,240,1,1,1,7.425,30.862,,finger2 finger2_pad,,1.00255
+right,11,241,0,0,1,8.31,29.643,,finger1_pad finger2 finger2_pad,,0.07446
+right,11,242,1,1,1,8.345,28.986,,finger1_pad finger2 finger2_pad,,0.66683
+right,11,243,1,1,1,8.339,29.052,,finger1_pad finger2 finger2_pad,,0.38896
+right,11,244,1,1,1,8.27,29.09,g5,finger1_pad finger2 finger2_pad,,
+right,12,183,1,1,1,5.162,27.854,,finger1_pad finger2_pad,,32.43795
+right,12,184,1,1,1,5.183,27.819,,finger1_pad finger2_pad,,25.02936
+right,12,185,1,1,1,5.2,27.786,,finger1_pad finger2_pad,,19.77831
+right,12,186,1,1,1,5.222,27.752,,finger1_pad finger2_pad,,22.11761
+right,12,187,1,1,1,5.258,27.715,,finger1_pad finger2_pad,,20.4164
+right,12,188,1,1,1,5.306,27.692,,finger1_pad finger2_pad,,7.4042
+right,12,189,1,1,1,6.817,25.406,g5,finger1_pad finger2_pad,,
+right,12,190,1,1,1,6.0,20.278,g5,finger1_pad finger2,,
+right,12,191,1,1,1,5.483,20.717,g5,finger1_pad finger2 hand,,
+right,12,192,1,1,1,5.497,20.732,g5,finger1_pad finger2 hand,,
+right,12,193,1,1,1,5.486,20.742,g5,finger2 hand,,
+right,13,222,1,1,1,3.701,22.906,,finger1_pad finger2_pad,,40.16438
+right,13,229,1,1,1,4.811,15.332,g5,finger2,,
+right,13,230,1,1,1,5.358,15.156,g5,finger1_pad finger2,,
+right,13,231,1,1,1,5.646,15.056,g5,finger1_pad finger2,,
+right,13,232,1,1,1,6.241,14.826,g5,,,
+right,13,233,1,1,1,5.719,15.041,g5,,,
+right,13,234,1,1,1,4.037,15.587,g5,,,
+right,13,235,1,1,1,2.529,15.91,g5,,,
+right,13,236,1,1,1,1.68,16.029,g5,,,
+right,13,237,1,1,1,1.914,16.007,g5,hand,,
+right,13,238,1,1,1,1.746,16.03,g5,hand,,
+right,13,239,1,1,1,1.534,16.056,,hand,,0.0463
+right,14,211,1,1,1,12.355,25.916,,finger1 finger1_pad finger2_pad,,33.4943
+right,14,217,1,1,1,10.82,23.429,,finger1_pad finger2 finger2_pad,,0.00394
+right,14,218,1,1,1,10.128,20.208,g3,finger1_pad,,
+right,14,219,1,1,1,9.306,19.139,g3,finger1_pad,,
+right,14,220,1,1,1,8.194,19.649,,,,0.04
+right,14,221,1,1,1,7.07,20.087,g3,,,
+right,14,222,1,1,1,6.277,20.355,g3 g5,,,
+right,14,223,1,1,1,6.727,20.214,g3 g5,,,
+right,14,224,1,1,1,6.596,20.26,g3 g5,,,
+right,14,225,1,1,1,6.554,20.277,,,,0.005
+right,14,226,1,1,1,6.511,20.293,g3 g5,,,
+right,14,227,1,1,1,6.427,20.322,g5,,,
+right,15,231,1,1,1,20.384,25.747,,finger1_pad finger2,,33.16343
+right,15,247,1,1,1,29.38,32.291,g5,,,
+right,15,248,1,1,1,26.907,34.4,g5,,,
+right,15,249,1,1,1,27.273,34.117,g5 g6,,,
+right,15,250,1,1,1,27.303,34.099,g5 g6,,,
+right,15,251,1,1,1,27.305,34.104,g5 g6,,,
+right,15,252,1,1,1,27.307,34.108,g5 g6,,,
+right,15,253,1,1,1,27.31,34.112,g5 g6,,,
+right,15,254,1,1,1,27.312,34.116,g5 g6,,,
+right,15,255,1,1,1,27.314,34.12,g5 g6,,,
+right,15,256,1,1,1,27.316,34.123,g5 g6,,,
+right,15,257,1,1,1,27.318,34.127,g5 g6,,,
+right,16,201,1,1,1,14.701,18.539,,finger1_pad finger2 finger2_pad hand,,45.3982
+right,16,202,1,1,1,14.586,18.631,,finger1_pad finger2 finger2_pad hand,,40.19221
+right,16,203,1,1,1,14.433,18.751,,finger1_pad finger2 finger2_pad hand,,29.25566
+right,16,204,1,1,1,14.247,18.894,,finger1_pad finger2 finger2_pad hand,,19.31902
+right,16,205,1,1,1,14.037,19.052,,finger1_pad finger2 finger2_pad hand,,14.07061
+right,16,206,1,1,1,13.804,19.222,,finger1_pad finger2 finger2_pad hand,,2.13152
+right,16,207,1,1,1,14.116,18.91,g5,finger2 hand,,
+right,16,208,1,1,1,14.882,18.256,g5,finger2 hand,,
+right,16,209,1,1,1,15.341,17.871,g5,finger1_pad finger2 hand,,
+right,16,210,1,1,1,15.281,17.904,g5,finger1_pad finger2 hand,,
+right,16,211,1,1,1,15.379,17.765,g5,finger1_pad finger2 hand,,
+right,17,256,1,1,1,9.383,17.8,,finger1 finger1_pad finger2_pad,,33.96956
+right,17,257,1,1,1,9.489,17.753,,finger1 finger1_pad finger2_pad,,24.93938
+right,17,258,1,1,1,9.562,17.724,,finger1 finger1_pad finger2_pad,,16.94569
+right,17,259,1,1,1,9.607,17.709,,finger1 finger1_pad finger2_pad,,9.75604
+right,17,260,1,1,1,9.628,17.707,,finger1 finger1_pad finger2_pad,,3.47987
+right,17,261,1,1,1,9.632,17.714,,finger1 finger1_pad finger2_pad,,1.4954
+right,17,262,1,1,1,7.511,18.066,,finger1_pad,,0.83003
+right,17,263,1,1,1,6.845,18.392,,finger1_pad finger2,,0.21237
+right,17,264,1,1,1,7.165,18.24,g5,finger2 finger2_pad hand,,
+right,17,265,1,1,1,6.982,18.255,g5,finger2 hand,,
+right,17,266,1,1,1,6.523,18.187,g5,finger1_pad finger2 finger2_pad hand,,
+right,18,221,1,1,1,5.049,18.278,,finger1_pad finger2_pad,,36.35591
+right,18,222,1,1,1,5.185,18.242,,finger1_pad finger2_pad,,37.50964
+right,18,223,1,1,1,5.321,18.205,,finger1_pad finger2_pad,,34.54135
+right,18,224,1,1,1,5.457,18.167,,finger1_pad finger2_pad,,26.55658
+right,18,225,1,1,1,5.595,18.127,,finger1_pad finger2_pad,,22.29823
+right,18,226,1,1,1,5.741,18.082,,finger1_pad finger2_pad,,13.52344
+right,18,227,1,1,1,5.962,18.012,,finger1_pad finger2 finger2_pad,,6.88762
+right,18,228,1,1,1,6.111,17.964,,finger1_pad finger2_pad,,6.39761
+right,18,229,1,1,1,6.226,17.924,,finger1_pad finger2_pad,,6.10924
+right,18,230,1,1,1,6.279,17.906,,finger1_pad finger2_pad,,5.60995
+right,18,231,1,1,1,6.284,17.903,,finger1_pad finger2_pad,,5.30674
+right,19,248,1,1,1,11.936,24.387,,finger1 finger2,,39.71192
+right,19,249,1,1,1,11.955,24.379,,finger1 finger2,,33.42562
+right,19,250,1,1,1,11.976,24.37,,finger1 finger2,,28.35456
+right,19,251,1,1,1,11.974,24.372,,finger1 finger2,,26.96786
+right,19,252,1,1,1,11.923,24.398,,finger1 finger2,,26.74095
+right,19,253,1,1,1,11.843,24.471,,finger1 finger2 finger2_pad,,18.51382
+right,19,254,1,1,1,11.641,24.551,,finger1 finger2 finger2_pad,,14.86808
+right,19,255,1,1,1,11.34,24.635,,finger1 finger2 finger2_pad,,11.90409
+right,19,256,1,1,1,11.198,24.679,,finger1 finger2 finger2_pad,,12.37343
+right,19,257,1,1,1,11.095,24.71,,finger1 finger2 finger2_pad,,12.85463
+right,19,258,1,1,1,11.083,24.711,,finger1 finger2 finger2_pad,,13.00306
+right,20,198,1,1,1,25.804,31.163,,finger1 finger2 finger2_pad,,27.75752
+right,20,199,1,1,1,25.932,31.056,,finger1 finger2 finger2_pad,,22.86558
+right,20,200,1,1,1,26.026,30.978,,finger1 finger2 finger2_pad,,15.79582
+right,20,201,1,1,1,26.099,30.918,,finger1 finger2 finger2_pad,,8.28445
+right,20,202,1,1,1,26.144,30.88,,finger1 finger2 finger2_pad,,7.64918
+right,20,203,1,1,1,26.23,30.786,,finger1 finger2 finger2_pad,,6.76311
+right,20,204,1,1,1,26.406,30.549,,finger1 finger2 finger2_pad,,6.64951
+right,20,205,1,1,1,26.491,30.476,,finger1 finger1_pad finger2 finger2_pad,,6.49086
+right,20,206,1,1,1,26.505,30.466,,finger1 finger2 finger2_pad,,6.5302
+right,20,207,1,1,1,26.555,30.425,,finger1 finger2 finger2_pad,,6.47471
+right,20,208,1,1,1,26.648,30.345,,finger1 finger2 finger2_pad,,6.37125
+right,21,205,1,1,1,19.796,32.236,,finger1 finger1_pad finger2_pad,,16.12849
+right,21,206,1,1,1,19.67,32.347,,finger1 finger1_pad finger2_pad,,14.3722
+right,21,207,1,1,1,19.547,32.455,,finger1 finger1_pad finger2_pad,,12.00948
+right,21,208,1,1,1,19.425,32.557,,finger1 finger1_pad finger2_pad,,11.65765
+right,21,209,1,1,1,19.294,32.662,,finger1 finger1_pad finger2_pad,,10.72008
+right,21,210,1,1,1,19.141,32.773,,finger1 finger1_pad finger2_pad,,9.17924
+right,21,211,1,1,1,18.978,32.883,,finger1 finger1_pad finger2_pad,,14.20092
+right,21,212,1,1,1,18.843,32.971,,finger1 finger1_pad finger2_pad,,17.62481
+right,21,213,1,1,1,18.763,33.026,,finger1 finger1_pad finger2_pad,,11.54234
+right,21,214,1,1,1,18.734,33.057,g5,finger1 finger1_pad finger2_pad,,
+right,21,215,1,1,1,18.943,24.592,g5,finger1_pad finger2_pad,,
+right,22,303,1,1,1,8.408,19.333,,finger1 finger1_pad finger2 finger2_pad,,36.23634
+right,22,304,1,1,1,8.489,19.294,,finger1 finger1_pad finger2 finger2_pad,,26.77264
+right,22,305,1,1,1,8.558,19.259,,finger1 finger1_pad finger2 finger2_pad,,19.66824
+right,22,306,1,1,1,8.597,19.239,,finger1 finger1_pad finger2 finger2_pad,,14.80059
+right,22,307,1,1,1,8.6,19.235,,finger1 finger1_pad finger2 finger2_pad,,9.65206
+right,22,308,1,1,1,8.582,19.241,,finger1 finger1_pad finger2 finger2_pad,,4.76061
+right,22,309,1,1,1,8.556,19.25,,finger1 finger1_pad finger2 finger2_pad,,2.05678
+right,22,310,1,1,1,7.551,19.307,g7,finger1_pad,,
+right,22,311,1,1,1,7.723,19.18,,finger1_pad finger2,,0.02392
+right,22,312,1,1,1,7.512,19.244,g7,finger1_pad,,
+right,22,313,1,1,1,6.977,19.447,g7,,,
+right,23,203,1,1,1,15.941,29.479,,finger1 finger2 finger2_pad,,26.91141
+right,23,204,1,1,1,16.132,29.372,,finger1 finger2 finger2_pad,,24.53712
+right,23,205,1,1,1,16.293,29.28,,finger1 finger2 finger2_pad,,19.6266
+right,23,206,1,1,1,16.426,29.203,,finger1 finger2 finger2_pad,,18.16713
+right,23,207,1,1,1,16.539,29.136,,finger1 finger2 finger2_pad,,19.71718
+right,23,208,1,1,1,16.543,29.037,,finger1 finger2 finger2_pad,,21.64746
+right,23,209,1,1,1,16.588,29.004,,finger1 finger1_pad finger2 finger2_pad,,18.63676
+right,23,210,1,1,1,16.601,28.959,,finger1 finger1_pad finger2 finger2_pad,,15.42501
+right,23,211,1,1,1,16.646,28.922,,finger1 finger1_pad finger2 finger2_pad,,13.56378
+right,23,212,1,1,1,16.694,28.888,,finger1 finger1_pad finger2 finger2_pad,,12.15306
+right,23,213,1,1,1,16.775,28.837,,finger1 finger2 finger2_pad,,10.71532
+right,24,231,1,1,1,16.911,33.249,,finger1 finger1_pad finger2_pad,,40.74272
+right,24,237,1,1,1,19.724,25.38,g3,finger1_pad finger2 finger2_pad,,
+right,24,238,1,1,1,19.95,21.845,,finger1_pad finger2 finger2_pad,,0.00763
+right,24,239,0,0,1,20.122,20.289,,finger1 finger1_pad finger2 finger2_pad,,0.29209
+right,24,240,1,1,1,20.24,17.89,g5,finger1 finger1_pad finger2 hand,,
+right,24,241,1,1,1,20.173,17.746,,finger1_pad finger2 hand,,0.00851
+right,24,242,1,1,1,19.879,17.002,g5,finger1_pad,,
+right,24,243,1,1,1,19.157,16.139,g5,,,
+right,24,244,1,1,1,18.752,16.609,g5,hand,,
+right,24,245,1,1,1,17.814,17.616,g3 g5,,,
+right,24,246,1,1,1,17.61,17.829,g3 g5,,,
+right,24,247,1,1,1,17.814,17.627,g3 g5,,,
+right,25,219,1,1,1,16.57,28.567,,finger1 finger1_pad finger2 finger2_pad,,44.60652
+right,25,220,1,1,1,16.546,28.579,,finger1 finger1_pad finger2 finger2_pad,,35.09893
+right,25,221,1,1,1,16.493,28.606,,finger1 finger1_pad finger2 finger2_pad,,26.9978
+right,25,222,1,1,1,16.425,28.643,,finger1 finger1_pad finger2 finger2_pad,,20.79465
+right,25,223,1,1,1,16.34,28.689,,finger1 finger1_pad finger2 finger2_pad,,14.76437
+right,25,224,1,1,1,16.243,28.741,,finger1 finger1_pad finger2 finger2_pad,,9.61287
+right,25,225,1,1,1,16.135,28.799,,finger1 finger1_pad finger2 finger2_pad,,5.12549
+right,25,226,1,1,1,16.22,28.749,,finger1 finger1_pad finger2 finger2_pad,,4.00666
+right,25,227,1,1,1,16.404,28.642,,finger1 finger1_pad finger2 finger2_pad,,4.35577
+right,25,228,1,1,1,16.6,28.526,,finger1 finger1_pad finger2 finger2_pad,,4.53475
+right,25,229,1,1,1,16.83,28.388,,finger1 finger1_pad finger2 finger2_pad,,4.76503
+right,26,298,1,1,1,15.256,23.868,,finger1 finger2 finger2_pad,,45.68589
+right,26,299,1,1,1,15.289,23.845,,finger1 finger2 finger2_pad,,35.62564
+right,26,300,1,1,1,15.309,23.83,,finger1 finger2 finger2_pad,,26.21124
+right,26,301,1,1,1,15.321,23.822,,finger1 finger2 finger2_pad,,20.63431
+right,26,302,1,1,1,15.324,23.819,,finger1 finger2 finger2_pad,,15.51415
+right,26,303,1,1,1,15.326,23.817,,finger1 finger2 finger2_pad,,7.63603
+right,26,304,1,1,1,14.102,24.457,,finger1 finger1_pad,,1.3355
+right,26,305,1,1,1,12.175,25.071,,finger1_pad finger2,,0.01102
+right,26,306,1,1,1,11.486,25.469,,finger1_pad finger2 finger2_pad,,0.01417
+right,26,307,1,1,1,11.605,25.442,g5,,,
+right,26,308,1,1,1,11.907,25.31,g5,,,
+right,27,243,1,1,1,22.996,28.052,,finger1 finger1_pad finger2 finger2_pad,,43.6436
+right,27,244,1,1,1,23.055,28.005,,finger1 finger1_pad finger2 finger2_pad,,40.80191
+right,27,245,1,1,1,23.076,27.992,,finger1 finger1_pad finger2 finger2_pad,,31.88034
+right,27,246,1,1,1,23.048,28.02,,finger1 finger1_pad finger2 finger2_pad,,23.75586
+right,27,247,1,1,1,22.984,28.093,,finger1 finger1_pad finger2 finger2_pad,,16.96446
+right,27,248,1,1,1,22.931,28.248,,finger1 finger1_pad finger2 finger2_pad,,10.88483
+right,27,249,1,1,1,22.765,28.315,,finger1 finger2 finger2_pad,,3.48726
+right,27,250,1,1,1,22.828,28.072,,finger1 finger1_pad finger2 finger2_pad,,2.79072
+right,27,251,1,1,1,22.997,27.931,,finger1 finger1_pad finger2 finger2_pad,,3.10443
+right,27,252,1,1,1,23.162,27.794,,finger1 finger1_pad finger2 finger2_pad,,3.06237
+right,27,253,1,1,1,23.346,27.639,,finger1 finger2 finger2_pad,,2.94491
+right,28,224,1,1,1,15.454,26.843,,finger1 finger2 hand,,40.52089
+right,28,225,1,1,1,15.511,26.826,,finger1 finger2 hand,,31.71516
+right,28,226,1,1,1,15.555,26.815,,finger1 finger2 hand,,24.99303
+right,28,227,1,1,1,15.588,26.81,,finger1 finger2 hand,,21.80399
+right,28,228,1,1,1,15.618,26.804,,finger1 finger2 hand,,18.67573
+right,28,229,1,1,1,15.659,26.793,,finger1 finger2 hand,,16.02693
+right,28,230,1,1,1,15.689,26.786,,finger1 finger2 hand,,13.43183
+right,28,231,1,1,1,15.701,26.797,,finger1 finger2 hand,,5.79922
+right,28,232,1,1,1,15.823,26.718,g5,finger1 finger2 hand,,
+right,28,233,1,1,1,16.062,25.856,g5,finger2 hand,,
+right,28,234,1,1,1,16.164,25.85,g5,hand,,
+right,29,200,1,1,1,3.256,19.716,,finger1_pad finger2 finger2_pad,,43.41364
+right,29,201,1,1,1,3.247,19.718,,finger1_pad finger2 finger2_pad,,32.56305
+right,29,202,1,1,1,3.233,19.72,,finger1_pad finger2 finger2_pad,,22.62743
+right,29,203,1,1,1,3.238,19.72,,finger1_pad finger2 finger2_pad,,15.60522
+right,29,204,1,1,1,3.273,19.715,,finger1_pad finger2 finger2_pad,,10.88746
+right,29,205,1,1,1,3.33,19.706,,finger1_pad finger2 finger2_pad,,6.42916
+right,29,206,1,1,1,3.405,19.694,,finger1_pad finger2 finger2_pad,,2.53974
+right,29,207,1,1,1,6.159,18.964,g5,finger1_pad,,
+right,29,208,1,1,1,7.445,18.308,g5,finger2 hand,,
+right,29,209,1,1,1,7.577,18.068,g5,finger1_pad finger2 hand,,
+right,29,210,1,1,1,8.348,17.689,g5,finger2 hand,,
+right,30,217,1,1,1,6.601,21.729,,finger1 finger1_pad finger2 finger2_pad,,36.83922
+right,30,218,1,1,1,6.578,21.723,,finger1 finger1_pad finger2 finger2_pad,,28.20635
+right,30,219,1,1,1,6.551,21.716,,finger1 finger1_pad finger2_pad,,23.09391
+right,30,220,1,1,1,6.523,21.674,,finger1 finger1_pad finger2_pad,,21.05686
+right,30,221,1,1,1,6.417,21.523,,finger1 finger1_pad finger2_pad,,19.01673
+right,30,222,1,1,1,6.387,21.476,,finger1 finger2_pad,,7.10526
+right,30,223,1,1,1,6.152,21.145,,finger1 finger2_pad,,1.1382
+right,30,224,1,1,1,6.629,20.348,g5,,,
+right,30,225,1,1,1,6.663,20.339,g5,,,
+right,30,226,1,1,1,6.78,20.301,g5,,,
+right,30,227,1,1,1,6.768,20.306,g5,,,
+right,31,208,1,1,1,8.721,19.067,,finger1 finger1_pad finger2 finger2_pad,,48.69373
+right,31,209,1,1,1,8.724,19.071,,finger1 finger1_pad finger2 finger2_pad,,40.08422
+right,31,210,1,1,1,8.728,19.074,,finger1 finger1_pad finger2 finger2_pad,,31.30904
+right,31,211,1,1,1,8.733,19.075,,finger1 finger1_pad finger2 finger2_pad,,22.37868
+right,31,212,1,1,1,8.738,19.076,,finger1 finger1_pad finger2 finger2_pad,,13.98322
+right,31,213,1,1,1,8.751,19.072,,finger1 finger1_pad finger2 finger2_pad,,6.23201
+right,31,214,1,1,1,8.765,19.067,,finger1 finger1_pad finger2 finger2_pad,,1.22013
+right,31,215,1,1,1,7.209,19.067,,finger1_pad,,1.38586
+right,31,216,1,1,1,4.869,19.921,g5,finger1_pad,,
+right,31,217,1,1,1,4.652,19.579,g5,finger2 finger2_pad hand,,
+right,31,218,1,1,1,4.803,19.858,g5,finger2,,
+right,32,226,1,1,1,10.787,15.959,,finger1 finger1_pad finger2_pad,,43.73264
+right,32,227,1,1,1,10.701,16.014,,finger1 finger1_pad finger2_pad,,32.26757
+right,32,228,1,1,1,10.563,16.102,,finger1 finger1_pad finger2_pad,,22.78926
+right,32,229,1,1,1,10.373,16.224,,finger1 finger1_pad finger2_pad,,14.45337
+right,32,230,1,1,1,10.149,16.362,,finger1 finger1_pad finger2_pad,,7.64909
+right,32,231,1,1,1,9.909,16.507,,finger1 finger1_pad finger2_pad,,3.13213
+right,32,232,1,1,1,7.626,17.71,,finger1_pad finger2 finger2_pad,,2.26855
+right,32,233,1,1,1,6.333,17.973,g5,finger2 hand,,
+right,32,234,1,1,1,5.742,18.113,g5,finger1_pad finger2 hand,,
+right,32,235,1,1,1,4.996,18.129,g5,finger1_pad finger2 hand,,
+right,32,236,1,1,1,4.547,18.171,g5,finger1_pad finger2 hand,,
+right,33,240,1,1,1,14.975,37.956,g7,finger1 finger1_pad,,
+right,33,241,1,1,1,14.247,37.933,g5,finger1 finger1_pad,,
+right,33,242,1,1,1,14.893,37.005,g5,finger1 finger1_pad,,
+right,33,243,1,1,1,15.223,37.254,g5,finger1 finger1_pad,,
+right,33,244,1,1,1,15.521,37.734,g5,finger1 finger1_pad,,
+right,33,245,1,1,1,15.553,38.176,g5,finger1,,
+right,33,246,1,1,1,15.169,38.404,,finger1,,0.01667
+right,33,247,1,1,1,15.421,38.338,g7,finger1 finger1_pad,,
+right,33,248,1,1,1,15.884,38.272,g7,finger1 finger1_pad,,
+right,33,249,1,1,1,15.78,38.047,g3 g7,finger1 finger1_pad finger2,,
+right,33,250,1,1,1,16.48,38.73,g7,finger1_pad,,
+right,34,213,1,1,1,11.181,19.213,,finger1_pad finger2_pad,,33.92402
+right,34,214,1,1,1,11.092,19.268,,finger1_pad finger2_pad,,25.36982
+right,34,215,1,1,1,10.998,19.325,,finger1_pad finger2_pad,,17.21873
+right,34,216,1,1,1,10.905,19.38,,finger1_pad finger2_pad,,12.84506
+right,34,217,1,1,1,10.812,19.435,,finger1_pad finger2_pad,,5.0199
+right,34,218,1,1,1,11.727,18.91,,finger1 finger1_pad,,0.14047
+right,34,219,1,1,1,13.318,17.886,g5,finger1_pad finger2 finger2_pad,,
+right,34,220,1,1,1,13.504,17.483,g5,finger1 finger1_pad finger2,,
+right,34,221,1,1,1,13.39,17.458,g5,finger1 finger1_pad finger2 finger2_pad hand,,
+right,34,222,1,1,1,13.16,17.522,g5,finger1 finger1_pad finger2 finger2_pad hand,,
+right,34,223,1,1,1,12.868,17.666,g5,finger1 finger1_pad finger2 finger2_pad hand,,
+right,35,274,1,1,1,16.305,29.156,,finger1 finger2 finger2_pad,,33.55068
+right,35,275,1,1,1,16.462,29.067,,finger1 finger2 finger2_pad,,28.32088
+right,35,276,1,1,1,16.611,28.981,,finger1 finger2 finger2_pad,,22.09865
+right,35,277,1,1,1,16.753,28.898,,finger1 finger2 finger2_pad,,15.20585
+right,35,278,1,1,1,16.871,28.826,,finger1 finger2 finger2_pad,,9.5868
+right,35,279,1,1,1,16.882,28.734,,finger1 finger2 finger2_pad,,5.42348
+right,35,280,1,1,1,16.625,28.672,,finger1 finger2 finger2_pad,,3.73714
+right,35,281,1,1,1,16.79,28.603,,finger1 finger2 finger2_pad,,2.01612
+right,35,282,1,1,1,17.068,28.421,,finger1 finger2_pad,,1.11579
+right,35,283,1,1,1,17.475,28.174,g5,finger1 finger2_pad,,
+right,35,284,1,1,1,17.269,28.301,g5,finger1,,
+right,36,222,1,1,1,5.219,33.441,,finger1 finger1_pad finger2 finger2_pad hand,,34.00955
+right,36,223,1,1,1,3.997,31.248,,finger1 finger1_pad finger2_pad hand,,32.37625
+right,36,224,1,1,1,4.255,31.333,,finger1 finger1_pad finger2_pad hand,,28.1443
+right,36,225,1,1,1,4.35,31.309,,finger1 finger1_pad finger2 finger2_pad hand,,20.43857
+right,36,226,1,1,1,4.48,31.287,,finger1 finger1_pad finger2 finger2_pad hand,,11.19929
+right,36,227,1,1,1,4.645,31.26,,finger1 finger1_pad finger2 finger2_pad hand,,2.77628
+right,36,228,1,1,1,5.094,26.618,,finger1_pad finger2_pad hand,,0.46588
+right,36,229,1,1,1,6.599,20.942,g5,finger2_pad hand,,
+right,36,230,1,1,1,6.474,19.738,g5,hand,,
+right,36,231,1,1,1,5.654,19.672,g5,hand,,
+right,36,232,1,1,1,5.137,19.812,g5,hand,,
+right,36,233,1,1,1,4.721,19.914,g5,hand,,
+right,37,207,1,1,1,13.137,21.911,,finger1 finger1_pad finger2_pad,,40.00976
+right,37,208,1,1,1,12.96,22.015,,finger1 finger1_pad finger2_pad,,34.27958
+right,37,209,1,1,1,12.762,22.128,,finger1 finger1_pad finger2_pad,,30.77815
+right,37,210,1,1,1,12.546,22.249,,finger1 finger1_pad finger2_pad,,30.57515
+right,37,211,1,1,1,12.316,22.375,,finger1 finger1_pad finger2_pad,,23.51936
+right,37,212,1,1,1,12.079,22.502,,finger1 finger1_pad finger2_pad,,12.83445
+right,37,213,1,1,1,11.866,22.568,,finger1 finger1_pad finger2 finger2_pad,,5.88275
+right,37,214,1,1,1,11.726,22.63,,finger1 finger1_pad finger2 finger2_pad,,1.91498
+right,37,215,1,1,1,11.684,22.652,,finger1 finger1_pad finger2 finger2_pad,,2.49079
+right,37,216,1,1,1,11.63,22.681,,finger1 finger2_pad,,2.73096
+right,37,217,1,1,1,12.279,22.349,,finger1 finger2_pad,,0.41322
+right,38,202,1,1,1,17.484,25.386,,finger1 finger2 finger2_pad,,41.57683
+right,38,203,1,1,1,17.681,25.253,,finger1 finger2 finger2_pad,,38.339
+right,38,204,1,1,1,17.856,25.132,,finger1 finger2 finger2_pad,,32.53336
+right,38,205,1,1,1,18.0,25.031,,finger1 finger2 finger2_pad,,27.73675
+right,38,206,1,1,1,18.101,24.961,,finger1 finger2 finger2_pad,,26.03042
+right,38,207,1,1,1,18.171,24.911,,finger1 finger2 finger2_pad,,21.7141
+right,38,208,1,1,1,18.222,24.872,,finger1 finger2 finger2_pad,,10.73336
+right,38,209,1,1,1,18.26,24.843,g5,finger1 finger2 finger2_pad,,
+right,38,210,1,1,1,16.395,26.308,g5,finger1 finger1_pad finger2 finger2_pad,,
+right,38,211,1,1,1,14.747,26.04,g5,finger1 finger1_pad finger2 finger2_pad,,
+right,38,212,1,1,1,14.697,25.918,g5,finger1 finger1_pad finger2 finger2_pad,,
+right,38,213,1,1,1,14.739,25.94,g5,finger1 finger1_pad finger2 finger2_pad,,
+right,39,210,1,1,1,8.996,21.46,,finger1 finger1_pad finger2,,37.59034
+right,39,211,1,1,1,8.958,21.498,,finger1 finger1_pad finger2,,32.46098
+right,39,212,1,1,1,8.904,21.542,,finger1 finger1_pad finger2,,29.71089
+right,39,213,1,1,1,8.852,21.585,,finger1 finger1_pad finger2,,25.44979
+right,39,214,1,1,1,8.81,21.622,,finger1 finger1_pad finger2,,23.31001
+right,39,215,1,1,1,8.756,21.663,,finger1 finger1_pad finger2,,12.08301
+right,39,216,1,1,1,8.636,21.875,g5,finger1 finger1_pad finger2,,
+right,39,217,1,1,1,9.737,20.406,g5,finger1 finger1_pad finger2,,
+right,39,218,1,1,1,10.812,19.851,g5,finger1 finger1_pad finger2 hand,,
+right,39,219,1,1,1,11.112,19.677,g5,finger1 finger1_pad finger2 hand,,
+right,39,220,1,1,1,11.215,19.618,g5,finger2 hand,,
+right,40,221,1,1,1,19.56,25.36,,finger1 finger1_pad finger2 finger2_pad,,41.20102
+right,40,222,1,1,1,19.562,25.358,,finger1 finger1_pad finger2 finger2_pad,,36.65861
+right,40,223,1,1,1,19.56,25.36,,finger1 finger1_pad finger2 finger2_pad,,31.93615
+right,40,224,1,1,1,19.543,25.373,,finger1 finger1_pad finger2 finger2_pad,,27.12453
+right,40,225,1,1,1,19.497,25.407,,finger1 finger1_pad finger2 finger2_pad,,24.36029
+right,40,226,1,1,1,19.425,25.462,,finger1 finger1_pad finger2 finger2_pad,,15.53052
+right,40,227,1,1,1,19.333,25.531,,finger1 finger1_pad finger2 finger2_pad,,4.61187
+right,40,228,1,1,1,19.037,28.779,g5,finger1 finger1_pad finger2 finger2_pad hand,,
+right,40,229,1,1,1,19.063,28.857,,finger1 finger1_pad finger2 finger2_pad hand,,0.03155
+right,40,230,1,1,1,19.29,28.715,,finger1 finger1_pad finger2 finger2_pad hand,,0.2038
+right,40,231,1,1,1,19.513,28.57,,finger1 finger1_pad finger2 finger2_pad hand,,0.57363
+right,41,223,1,1,1,5.893,17.212,,finger1_pad finger2 finger2_pad,,29.61201
+right,41,224,1,1,1,5.633,17.3,,finger1_pad finger2 finger2_pad,,26.86919
+right,41,225,1,1,1,5.401,17.375,,finger1_pad finger2 finger2_pad,,26.70564
+right,41,226,1,1,1,5.195,17.438,,finger1_pad finger2 finger2_pad,,27.86057
+right,41,227,1,1,1,5.012,17.492,,finger1_pad finger2 finger2_pad,,27.32561
+right,41,228,1,1,1,4.851,17.539,,finger1_pad finger2 finger2_pad,,22.57872
+right,41,229,1,1,1,4.706,17.579,,finger1_pad finger2 finger2_pad,,13.89273
+right,41,230,1,1,1,4.57,17.615,,finger1_pad finger2 finger2_pad,,6.19538
+right,41,231,1,1,1,4.438,17.65,,finger1_pad finger2 finger2_pad,,0.03209
+right,41,232,1,1,1,4.639,17.581,g5,hand,,
+right,41,233,1,1,1,4.222,17.662,g5,hand,,
+right,42,220,1,1,1,2.169,18.95,,finger1_pad finger2_pad,,39.3072
+right,42,221,1,1,1,2.174,18.947,,finger1_pad finger2_pad,,34.03601
+right,42,222,1,1,1,2.144,18.949,,finger1_pad finger2_pad,,31.3637
+right,42,223,1,1,1,2.075,18.957,,finger1_pad finger2_pad,,30.06826
+right,42,224,1,1,1,1.987,18.966,,finger1_pad finger2_pad,,28.08712
+right,42,225,1,1,1,1.892,18.975,,finger1_pad finger2_pad,,17.42323
+right,42,226,1,1,1,1.733,18.853,,finger1 finger1_pad finger2_pad,,7.06545
+right,42,227,1,1,1,1.737,18.875,g5,finger1_pad finger2_pad,,
+right,42,228,1,1,1,2.32,18.826,g5,finger1 finger1_pad finger2_pad,,
+right,42,229,1,1,1,2.374,18.826,,finger1 finger1_pad finger2_pad,,0.17956
+right,42,230,1,1,1,2.362,18.833,,finger1 finger1_pad finger2_pad,,0.58586
+right,43,256,1,1,1,17.21,22.089,,finger1 finger1_pad finger2_pad,,37.09011
+right,43,257,1,1,1,17.237,22.068,,finger1 finger1_pad finger2_pad,,29.1586
+right,43,258,1,1,1,17.268,22.043,,finger1 finger1_pad finger2_pad,,21.92265
+right,43,259,1,1,1,17.307,22.012,,finger1 finger1_pad finger2_pad,,18.62031
+right,43,260,1,1,1,17.356,21.973,,finger1 finger1_pad finger2_pad,,17.80979
+right,43,261,1,1,1,17.429,21.915,,finger1 finger1_pad finger2_pad,,7.37944
+right,43,262,1,1,1,16.769,22.333,g5,finger1 finger1_pad finger2 finger2_pad,,
+right,43,263,1,1,1,16.638,22.416,,finger1 finger1_pad finger2 finger2_pad,,0.0804
+right,43,264,1,1,1,15.484,24.162,g5,finger1_pad finger2 finger2_pad,,
+right,43,265,1,1,1,12.587,24.392,g5,,,
+right,43,266,1,1,1,11.176,25.337,g5,finger2,,
+right,44,191,1,1,1,6.603,19.587,,finger1 finger2 finger2_pad,,34.58915
+right,44,192,1,1,1,6.733,19.588,,finger1 finger2 finger2_pad,,30.00773
+right,44,193,1,1,1,6.85,19.591,,finger1 finger2 finger2_pad,,23.27566
+right,44,194,1,1,1,6.965,19.596,,finger1 finger2 finger2_pad,,19.6236
+right,44,195,1,1,1,7.069,19.603,,finger1 finger2 finger2_pad,,21.06505
+right,44,196,1,1,1,7.158,19.617,,finger1 finger2 finger2_pad,,14.88849
+right,44,197,1,1,1,7.27,19.765,,finger1 finger2_pad,,3.29762
+right,44,198,0,0,1,3.759,21.259,,finger2 finger2_pad,,3.48715
+right,44,199,1,1,1,4.296,19.327,,finger1 finger1_pad finger2 finger2_pad,,1.18988
+right,44,200,1,1,1,4.954,18.811,,finger1 finger1_pad finger2 finger2_pad,,0.0362
+right,44,201,1,1,1,5.331,18.38,,finger1 finger1_pad finger2 finger2_pad,,0.00983
+right,45,199,1,1,1,13.023,22.715,,finger1 finger2_pad,,35.33355
+right,45,200,1,1,1,13.147,22.645,,finger1 finger2_pad,,28.1029
+right,45,201,1,1,1,13.235,22.598,,finger1 finger2_pad,,24.96973
+right,45,202,1,1,1,13.292,22.573,,finger1 finger2_pad,,24.25409
+right,45,203,1,1,1,13.331,22.569,,finger1 finger2_pad,,16.61247
+right,45,204,1,1,1,13.371,22.566,,finger1 finger2_pad,,4.0426
+right,45,205,0,0,1,12.137,28.409,g5,finger1 finger1_pad finger2 finger2_pad,,
+right,45,206,1,1,1,5.947,22.783,g5,finger1 finger1_pad finger2,,
+right,45,207,1,1,1,3.806,22.729,g5,finger1_pad finger2,,
+right,45,208,1,1,1,3.475,22.997,g5,finger1_pad finger2,,
+right,45,209,1,1,1,3.622,22.007,g5,finger1_pad finger2,,
+right,46,204,1,1,1,14.868,23.128,,finger1 finger1_pad finger2 finger2_pad,,30.41921
+right,46,205,1,1,1,15.073,22.999,,finger1 finger1_pad finger2 finger2_pad,,30.99086
+right,46,206,1,1,1,15.289,22.858,,finger1 finger1_pad finger2 finger2_pad,,34.12791
+right,46,207,1,1,1,15.53,22.698,,finger1 finger1_pad finger2 finger2_pad,,36.2427
+right,46,208,1,1,1,15.799,22.514,,finger1 finger1_pad finger2 finger2_pad,,27.47572
+right,46,209,1,1,1,16.085,22.313,,finger1 finger1_pad finger2 finger2_pad,,15.98615
+right,46,210,1,1,1,16.355,22.119,,finger1 finger1_pad finger2 finger2_pad,,5.25763
+right,46,211,1,1,1,15.92,22.048,g3,finger1_pad,,
+right,46,212,1,1,1,15.36,23.147,,finger1_pad finger2 finger2_pad,,0.01502
+right,46,213,1,1,1,14.248,23.375,,finger1_pad finger2,,0.53873
+right,46,214,1,1,1,13.783,23.184,g5,finger2 hand,,
+right,47,214,1,1,1,17.089,23.139,,finger1 finger1_pad finger2 finger2_pad,,37.57676
+right,47,215,1,1,1,17.311,22.966,,finger1 finger1_pad finger2 finger2_pad,,32.86435
+right,47,216,1,1,1,17.516,22.803,,finger1 finger1_pad finger2 finger2_pad,,31.30799
+right,47,217,1,1,1,17.695,22.659,,finger1 finger1_pad finger2 finger2_pad,,30.62583
+right,47,218,1,1,1,17.842,22.539,,finger1 finger1_pad finger2 finger2_pad,,18.706
+right,47,219,1,1,1,17.961,22.439,,finger1 finger1_pad finger2 finger2_pad,,5.93018
+right,47,220,1,1,1,16.315,23.677,,finger1_pad finger2 finger2_pad,,0.81502
+right,47,221,1,1,1,16.684,23.416,,finger1_pad finger2 finger2_pad,,0.04559
+right,47,222,1,1,1,16.696,23.475,,finger1_pad finger2 finger2_pad,,0.00699
+right,47,223,1,1,1,16.868,23.432,g5,finger1_pad finger2,,
+right,47,224,1,1,1,17.009,23.434,g5,finger1_pad finger2 finger2_pad,,
+right,48,244,1,1,1,11.594,26.689,,finger1 finger2 finger2_pad,,39.86382
+right,48,245,1,1,1,11.689,26.649,,finger1 finger2 finger2_pad,,36.8636
+right,48,246,1,1,1,11.744,26.627,,finger1 finger2 finger2_pad,,32.02024
+right,48,247,1,1,1,11.74,26.63,,finger1 finger2 finger2_pad,,28.10736
+right,48,248,1,1,1,11.686,26.655,,finger1 finger2 finger2_pad,,22.7856
+right,48,249,1,1,1,11.724,26.624,,finger1 finger1_pad finger2 finger2_pad,,12.44577
+right,48,250,1,1,1,11.469,26.745,,finger1 finger2 finger2_pad,,8.60725
+right,48,251,1,1,1,11.474,26.742,,finger1 finger2 finger2_pad,,8.81583
+right,48,252,1,1,1,11.554,26.715,,finger1 finger2 finger2_pad,,8.75309
+right,48,253,1,1,1,11.682,26.655,,finger1 finger2_pad,,8.57172
+right,48,254,1,1,1,12.16,26.223,,finger1,,8.02039
+right,49,229,1,1,1,13.416,18.178,,finger1 finger1_pad finger2,,39.67437
+right,49,230,1,1,1,13.571,18.066,,finger1 finger1_pad finger2,,36.61238
+right,49,231,1,1,1,13.716,17.961,,finger1 finger1_pad finger2,,32.11668
+right,49,232,1,1,1,13.844,17.866,,finger1 finger1_pad finger2,,24.84937
+right,49,233,1,1,1,13.949,17.79,,finger1 finger1_pad finger2,,18.31892
+right,49,234,1,1,1,14.037,17.726,,finger1 finger1_pad finger2,,6.25808
+right,49,235,1,1,1,14.113,17.703,,finger1 finger1_pad,,0.44933
+right,49,236,1,1,1,14.381,17.535,,finger1_pad finger2 finger2_pad,,0.34219
+right,49,237,1,1,1,14.671,17.31,,finger1_pad finger2 finger2_pad,,0.67974
+right,49,238,1,1,1,14.95,17.08,,finger1_pad finger2 finger2_pad,,0.29973
+right,49,239,1,1,1,15.188,16.877,,finger1_pad finger2_pad,,0.05489

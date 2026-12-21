@@ -1,0 +1,72 @@
+[
+  {
+    "id": "F1",
+    "title": "ToolHang credits the instant the wrench crosses 5% of the hook",
+    "claim": "ToolHang's checker passes the first instant the wrench hole reaches 5% along the hook while the wrench is still dropping. robomimic (terminate_on_success) and Diffusion Policy (max reward over 700 steps) score that instant. All 200 PH first credits occur at 5.0-9.9% insertion; with the robot made non-colliding, 15/200 lose credit within 2 s (14 slide back below 5% while still on the hook), while 200/200 demo final states stay credited. 43/200 PH demos lose credit after first credit. The released BC-RNN checkpoint scores 9/50 any-step and 7/50 final-step.",
+    "task": "ToolHang (PH)",
+    "version": "robosuite 1.4.1 (branch v1.4.1 @c848ca8, PyPI identical for checker files), MuJoCo 2.3.7, robomimic 0.3.0 @40e427a, low_dim_v141 datasets, Diffusion Policy @5ba07ac",
+    "severity": "medium",
+    "confidence": "high (mechanism, demo counts); medium (policy-level magnitude: one v0.1 checkpoint, 50 episodes)",
+    "novelty": "NEW",
+    "evidence_paths": [
+      "results/tool_hang_demos.csv",
+      "results/tool_hang_states.npz",
+      "results/tool_hang_continue_first.csv",
+      "results/tool_hang_continue_final.csv",
+      "results/tool_hang_ghost_components.csv",
+      "results/policy_tool_hang_episodes.csv",
+      "results/policy_tool_hang_steps.npz",
+      "robosuite/environments/manipulation/tool_hang.py@c848ca8 L596-603, L660-669, L720-726",
+      "robomimic/config/base_config.py@v0.3.0 L123; robomimic/utils/train_utils.py@v0.3.0 L236-252",
+      "diffusion_policy/env_runner/robomimic_lowdim_runner.py@5ba07ac L331; robomimic_image_runner.py L338"
+    ],
+    "repro": "repro/reproduce.ps1 section F1: scan_demos.py tool_hang; continue_demos.py tool_hang first 2 hold,ghost; toolhang_components.py; continue_demos.py tool_hang final 2 ghost; policy_rollouts.py tool_hang <ckpt> 50 700 100000; replay_policy_episode.py tool_hang <ckpt> 13",
+    "figure_paths": [
+      "figures/toolhang_transient_raster.png",
+      "figures/toolhang_transient_raster.csv",
+      "figures/toolhang_demo_60_credit_then_slide.png",
+      "figures/policy_tool_hang_ep13_frames.png",
+      "figures/policy_tool_hang_ep13_trace.csv"
+    ]
+  },
+  {
+    "id": "F2",
+    "title": "Square: the 'released' proxy is defeated by the nut's handle",
+    "claim": "NutAssembly treats 'gripper site > 4.24 cm from the nut centre' (r_reach < 0.6) as released, but the handle is centred 5.4 cm from that centre. Lowering a held nut onto the peg without ever opening the gripper is credited while both fingerpads hold it in 44/50 constructed continuations from PH demos (gripper 5.5-8.7 cm from the nut centre). Latent in practice: 1/200 PH demos and 0/35 BC-RNN successes are held at first credit.",
+    "task": "Square (NutAssemblySquare, PH)",
+    "version": "robosuite 1.4.1 (@c848ca8); unchanged on master @5ce6643",
+    "severity": "low-medium",
+    "confidence": "high",
+    "novelty": "NEW (NutAssembly; same proxy documented for PickPlace in robosuite #830, fix PR #840 touches pick_place.py only)",
+    "evidence_paths": [
+      "results/square_never_release.csv",
+      "results/square_demos.csv",
+      "results/square_continue_first.csv",
+      "results/policy_square_episodes.csv",
+      "robosuite/environments/manipulation/nut_assembly.py@c848ca8 L366-379, L626-644 (r_reach < 0.6 at L640)",
+      "robosuite/models/assets/objects/square-nut.xml@c848ca8 L13-14"
+    ],
+    "repro": "repro/reproduce.ps1 section F2: scan_demos.py square; square_never_release.py 50; continue_demos.py square first 2; policy_rollouts.py square <ckpt> 50 400 100000; fig_square.py demo_43",
+    "figure_paths": [
+      "figures/square_demo_43_credited_while_held.png"
+    ]
+  },
+  {
+    "id": "F3",
+    "title": "ToolHang's 'robot not touching the tool' check ignores the palm and finger bodies",
+    "claim": "The docstring requires that the robot not touch the tool ('it is hanging on its own'), but the code tests only the two fingerpad geoms. At first credit, 52/200 PH demos have the palm (42), a finger body (8), finger+palm (1) or palm+link7 (1) in contact with the wrench, pushing it down with a median 12 N (6.9x its weight). Making the robot non-colliding leaves 46/52 credited after 2 s versus 139/148 without contact, so the measured effect is small. robosuite master (a5db306) added finger bodies but still not the palm.",
+    "task": "ToolHang (PH)",
+    "version": "robosuite 1.4.1 (@c848ca8); partially changed on master by a5db306",
+    "severity": "low",
+    "confidence": "high",
+    "novelty": "NEW",
+    "evidence_paths": [
+      "results/tool_hang_contacts_first.csv",
+      "results/tool_hang_continue_first.csv",
+      "results/policy_tool_hang_episodes.csv",
+      "robosuite/environments/manipulation/tool_hang.py@c848ca8 L660-680"
+    ],
+    "repro": "repro/reproduce.ps1 section F3: scan_demos.py tool_hang; toolhang_contacts.py; continue_demos.py tool_hang first 2 hold,ghost; summarize.py",
+    "figure_paths": []
+  }
+]

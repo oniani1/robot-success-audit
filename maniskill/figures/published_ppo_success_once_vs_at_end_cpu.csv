@@ -1,0 +1,11 @@
+env_id,sim,control,episodes,horizon,success_once,success_at_end,median_first_success_step,note
+LiftPegUpright-v1,physx_cpu,pd_joint_delta_pos,100,50,96,12,14.0,
+PickCube-v1,physx_cpu,pd_joint_delta_pos,50,50,49,49,20.0,
+PokeCube-v1,physx_cpu,pd_joint_delta_pos,50,50,45,40,18.0,
+PullCube-v1,physx_cpu,pd_joint_delta_pos,50,50,50,0,12.0,
+PushCube-v1,physx_cpu,pd_joint_delta_pos,50,50,50,0,13.0,
+PushT-v1,physx_cpu,pd_joint_delta_pos,50,100,49,29,33.0,
+RollBall-v1,physx_cpu,pd_joint_delta_pos,100,80,75,0,51.0,70 of 75 success_once episodes end with the ball off the table (z<-0.1 m)
+StackCube-v1,physx_cpu,pd_joint_delta_pos,50,50,44,15,18.0,
+TwoRobotPickCube-v1,physx_cpu,pd_joint_delta_pos,50,100,50,47,29.5,
+TwoRobotStackCube-v1,physx_cpu,pd_joint_delta_pos,50,100,50,25,17.0,

@@ -1,0 +1,205 @@
+{
+ "mismatch_vs_evaluation_csv": {},
+ "examples": [],
+ "mismatch_vs_reviewer_cache": {
+  "starts": 0,
+  "obs_xyz": 0,
+  "reward": 0,
+  "success": 0,
+  "pad_force_obs": 0
+ },
+ "script": {
+  "n": 500,
+  "success": 475,
+  "end": 357,
+  "basket": 0,
+  "clean_geom": 0,
+  "clean_4mm": 0,
+  "overlap": 0,
+  "assisted_before": 0,
+  "their_through": 0,
+  "their_clean": 0,
+  "down_any_episodes": 3,
+  "agree_basket_vs_through": {
+   "(0, 0)": 500
+  },
+  "agree_clean4mm_vs_clean": {
+   "(0, 0)": 500
+  },
+  "agree_cleangeom_vs_clean": {
+   "(0, 0)": 500
+  },
+  "basket_without_success": 0,
+  "credited_runs_with_tick_hold_gap": 0,
+  "credited_runs_with_obs_hold_gap": 0,
+  "tick_hold_gap_ticks_total": 0,
+  "by_fit": {
+   "0": {
+    "basket": 0,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 0
+   },
+   "1": {
+    "basket": 0,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 0
+   },
+   "2": {
+    "basket": 0,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 0
+   },
+   "3": {
+    "basket": 0,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 0
+   },
+   "4": {
+    "basket": 0,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 0
+   }
+  }
+ },
+ "center": {
+  "n": 500,
+  "success": 476,
+  "end": 0,
+  "basket": 475,
+  "clean_geom": 367,
+  "clean_4mm": 344,
+  "overlap": 108,
+  "assisted_before": 0,
+  "their_through": 475,
+  "their_clean": 344,
+  "down_any_episodes": 477,
+  "agree_basket_vs_through": {
+   "(1, 1)": 475,
+   "(0, 0)": 25
+  },
+  "agree_clean4mm_vs_clean": {
+   "(1, 1)": 344,
+   "(0, 0)": 156
+  },
+  "agree_cleangeom_vs_clean": {
+   "(1, 1)": 344,
+   "(1, 0)": 23,
+   "(0, 0)": 133
+  },
+  "basket_without_success": 0,
+  "cross_r_mm_max": 5.16216000985889,
+  "min_clear_mm_min": -4.001571061822811,
+  "delay_cross_minus_first_steps": [
+   6,
+   75,
+   100
+  ],
+  "credited_runs_with_tick_hold_gap": 476,
+  "credited_runs_with_obs_hold_gap": 476,
+  "tick_hold_gap_ticks_total": 814715,
+  "by_fit": {
+   "0": {
+    "basket": 95,
+    "clean_geom": 92,
+    "clean_4mm": 84,
+    "overlap": 3
+   },
+   "1": {
+    "basket": 95,
+    "clean_geom": 92,
+    "clean_4mm": 92,
+    "overlap": 3
+   },
+   "2": {
+    "basket": 93,
+    "clean_geom": 81,
+    "clean_4mm": 75,
+    "overlap": 12
+   },
+   "3": {
+    "basket": 96,
+    "clean_geom": 13,
+    "clean_4mm": 9,
+    "overlap": 83
+   },
+   "4": {
+    "basket": 96,
+    "clean_geom": 89,
+    "clean_4mm": 84,
+    "overlap": 7
+   }
+  }
+ },
+ "minari": {
+  "n": 500,
+  "success": 471,
+  "end": 377,
+  "basket": 1,
+  "clean_geom": 0,
+  "clean_4mm": 0,
+  "overlap": 1,
+  "assisted_before": 1,
+  "their_through": 1,
+  "their_clean": 0,
+  "down_any_episodes": 5,
+  "agree_basket_vs_through": {
+   "(0, 0)": 499,
+   "(1, 1)": 1
+  },
+  "agree_clean4mm_vs_clean": {
+   "(0, 0)": 500
+  },
+  "agree_cleangeom_vs_clean": {
+   "(0, 0)": 500
+  },
+  "basket_without_success": 0,
+  "cross_r_mm_max": 5.227666919402006,
+  "min_clear_mm_min": -2.436526589116873,
+  "delay_cross_minus_first_steps": [
+   58,
+   58,
+   58
+  ],
+  "credited_runs_with_tick_hold_gap": 3,
+  "credited_runs_with_obs_hold_gap": 3,
+  "tick_hold_gap_ticks_total": 5865,
+  "by_fit": {
+   "0": {
+    "basket": 0,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 0
+   },
+   "1": {
+    "basket": 0,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 0
+   },
+   "2": {
+    "basket": 0,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 0
+   },
+   "3": {
+    "basket": 0,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 0
+   },
+   "4": {
+    "basket": 1,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 1
+   }
+  }
+ },
+ "disagreement_rows": []
+}

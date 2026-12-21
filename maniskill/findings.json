@@ -1,0 +1,98 @@
+[
+  {
+    "id": "MS-F1",
+    "title": "RollBall: every official RL demonstration is a ball rolling through the goal and then off the table",
+    "claim": "RollBall-v1 success is an instantaneous 10 cm xy-disk test with no rest condition. All 830 official RL demos (generated on GPU by the published PPO checkpoint) end on their last in-disk frame with the ball moving 0.54-1.12 m/s (median 0.87). Continuing physics with the robot still, the ball leaves the disk on the next step in 830/830 and falls off the table in 828/830. The published checkpoint scores success_once 75/100 and success_at_end 0/100; 70 of the 75 successes end with the ball on the floor.",
+    "task": "RollBall-v1",
+    "version": "mani_skill 3.0.1 (logic unchanged on main @ 62ff3a5, 2026-08-02)",
+    "severity": "high",
+    "confidence": "high",
+    "novelty": "NEW",
+    "evidence_paths": [
+      "data/rollball_demos_forward.csv",
+      "data/rollball_ppo_steps.csv",
+      "figures/rollball_ppo_episode.csv",
+      "mani_skill/envs/tasks/tabletop/roll_ball.py:125-136",
+      "mani_skill/utils/scene_builder/table/scene_builder.py:33-34,71"
+    ],
+    "repro": [
+      "python -I repro/rollball_demo_forward.py <RollBall-v1/rl/trajectory.none.pd_joint_delta_pos.physx_cuda.h5> <...json> out.csv",
+      "python -I repro/run_published_ppo.py --env RollBall-v1 --ckpt <RollBall-v1/rl/ppo_pd_joint_delta_pos_ckpt.pt> --control pd_joint_delta_pos --seeds 100 --start 0 --csv out.csv"
+    ],
+    "figure_paths": [
+      "figures/rollball_pass_through.png",
+      "figures/rollball_distance_plot.png"
+    ]
+  },
+  {
+    "id": "MS-F2",
+    "title": "Published ManiSkill PPO checkpoints undo the task after succeeding; success_once hides it",
+    "claim": "Run for the full horizon with terminations ignored (CPU sim, deterministic), the ten published PPO checkpoints that generated ManiSkill's official RL demos give success_once vs success_at_end of: PushCube 50/50 vs 0/50; PullCube 50 vs 0; RollBall 75/100 vs 0; LiftPegUpright 96/100 vs 12; StackCube 44 vs 15; TwoRobotStackCube 50 vs 25; PushT 49 vs 29; PokeCube 45 vs 40; TwoRobotPickCube 50 vs 47; PickCube 49 vs 49. Training with partial resets terminates at the first success, and ManiSkill's IL guide calls success_once 'the only metric that matters'.",
+    "task": "PushCube-v1, PullCube-v1, RollBall-v1, LiftPegUpright-v1, StackCube-v1, TwoRobotStackCube-v1, PushT-v1, PokeCube-v1, TwoRobotPickCube-v1, PickCube-v1",
+    "version": "mani_skill 3.0.1; checkpoints from HF haosulab/ManiSkill_Demonstrations (generator commit baab60ede2e8)",
+    "severity": "high",
+    "confidence": "medium-high (CPU PhysX rollouts of GPU-trained policies; GPU re-check script provided but not runnable on Windows)",
+    "novelty": "NEW-QUANTIFICATION (qualitative maintainer remark in mani-skill/ManiSkill#874)",
+    "evidence_paths": [
+      "figures/published_ppo_success_once_vs_at_end_cpu.csv",
+      "data/published_ppo_PushCube-v1.csv",
+      "data/published_ppo_PullCube-v1.csv",
+      "data/liftpeg_ppo_steps.csv",
+      "data/rollball_ppo_steps.csv",
+      "mani_skill/envs/sapien_env.py:1054-1063",
+      "mani_skill/vector/wrappers/gymnasium.py:127-156",
+      "docs/source/user_guide/learning_from_demos/setup.md:105 (main @ 62ff3a5)",
+      "examples/baselines/ppo/ppo.py:60,212 (main @ 62ff3a5)"
+    ],
+    "repro": [
+      "python -I repro/run_published_ppo.py --env PushCube-v1 --ckpt <PushCube-v1/rl/ppo_pd_joint_delta_pos_ckpt.pt> --control pd_joint_delta_pos --seeds 50 --start 0 --csv out.csv",
+      "python -I repro/gpu_eval_published_ppo.py <ckpt_root> out.csv 256   (Linux + CUDA only)"
+    ],
+    "figure_paths": []
+  },
+  {
+    "id": "MS-F3",
+    "title": "LiftPegUpright certifies a horizontal peg held 12 cm above the table",
+    "claim": "The 'upright' test is |euler_XYZ[2]| within 0.08 rad of pi/2, i.e. atan2(-R01, R00), which ignores tilt toward world y. A scripted grasp-lift-yaw-roll policy holding the peg horizontally (89.2-90.0 deg from vertical, still grasped, centre 0.12 m) scores 100/100 success_once and success_at_end, at maximum normalized dense reward. The same test is anisotropic for real upright pegs: on the published PPO checkpoint it disagreed with 'axis within 0.08 rad of vertical and centre within 5 mm' on 223 (false success) + 185 (false failure) of 5,000 steps.",
+    "task": "LiftPegUpright-v1",
+    "version": "mani_skill 3.0.1 (evaluate unchanged since initial ManiSkill 3 merge #287, April 2024; same on main @ 62ff3a5)",
+    "severity": "medium-high",
+    "confidence": "high",
+    "novelty": "NEW",
+    "evidence_paths": [
+      "data/liftpeg_horizontal_steps_summary.csv",
+      "data/liftpeg_horizontal_steps.csv",
+      "data/liftpeg_ppo_steps.csv",
+      "figures/liftpeg_upright_vs_horizontal.csv",
+      "mani_skill/envs/tasks/tabletop/lift_peg_upright.py:89-99",
+      "mani_skill/utils/geometry/rotation_conversions.py:226-256,269-310"
+    ],
+    "repro": [
+      "python -I repro/liftpeg_horizontal.py --seeds 100 --start 1000 --csv out.csv"
+    ],
+    "figure_paths": [
+      "figures/liftpeg_upright_vs_horizontal.png"
+    ]
+  },
+  {
+    "id": "MS-F4",
+    "title": "StackPyramid accepts towers and a top cube resting on only one cube",
+    "claim": "StackPyramid's checker uses a 6.16 cm xy tolerance (documented: half a 4 cm cube), an absolute |dz| > 2 cm test for 'on top', no height test for 'next to', and never checks the green cube's grasp. Physically settled arrangements pass 50/50 seeds each: blue on red only with green 4.5 cm away, blue on green only, and all three 3-cube tower orders including blue sandwiched in the middle; controls pass 0/50.",
+    "task": "StackPyramid-v1",
+    "version": "mani_skill 3.0.1 (unchanged since #1088, July 2025; same on main @ 62ff3a5)",
+    "severity": "medium",
+    "confidence": "high (checker logic, settled-state test; no policy reaching these states was run)",
+    "novelty": "NEW",
+    "evidence_paths": [
+      "data/stackpyramid_configs.csv",
+      "figures/stackpyramid_accepted_arrangements.csv",
+      "mani_skill/envs/tasks/tabletop/stack_pyramid.py:140-180"
+    ],
+    "repro": [
+      "python -I repro/stackpyramid_configs.py --seeds 50 --csv out.csv"
+    ],
+    "figure_paths": [
+      "figures/stackpyramid_accepted_arrangements.png"
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+{
+ "('script', 0, 9017)": {
+  "qpos_mismatch": 0,
+  "obs_mismatch": 0,
+  "reward_mismatch": 0,
+  "tick_pos_mismatch": 0,
+  "labels_mismatch": 0
+ },
+ "('script', 3, 9017)": {
+  "qpos_mismatch": 0,
+  "obs_mismatch": 0,
+  "reward_mismatch": 0,
+  "tick_pos_mismatch": 0,
+  "labels_mismatch": 0
+ },
+ "('center', 0, 9017)": {
+  "qpos_mismatch": 0,
+  "obs_mismatch": 0,
+  "reward_mismatch": 0,
+  "tick_pos_mismatch": 0,
+  "labels_mismatch": 0
+ },
+ "('center', 3, 9017)": {
+  "qpos_mismatch": 0,
+  "obs_mismatch": 0,
+  "reward_mismatch": 0,
+  "tick_pos_mismatch": 0,
+  "labels_mismatch": 0
+ }
+}

@@ -1,0 +1,16 @@
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+{'env_id': 'FetchReach-v4', 'policy': 'zero', 'n': 300, 'success_at_reset_pct': 1.67, 'success_final_step_pct': 2.33, 'success_any_step_pct': 2.33}
+{'env_id': 'FetchReach-v4', 'policy': 'random', 'n': 300, 'success_at_reset_pct': 1.67, 'success_final_step_pct': 1.33, 'success_any_step_pct': 20.33}
+{'env_id': 'FetchPush-v4', 'policy': 'zero', 'n': 300, 'success_at_reset_pct': 7.0, 'success_final_step_pct': 7.0, 'success_any_step_pct': 7.0}
+{'env_id': 'FetchPush-v4', 'policy': 'random', 'n': 300, 'success_at_reset_pct': 7.0, 'success_final_step_pct': 7.33, 'success_any_step_pct': 7.67}
+{'env_id': 'FetchSlide-v4', 'policy': 'zero', 'n': 300, 'success_at_reset_pct': 0.0, 'success_final_step_pct': 0.33, 'success_any_step_pct': 0.33}
+{'env_id': 'FetchSlide-v4', 'policy': 'random', 'n': 300, 'success_at_reset_pct': 0.0, 'success_final_step_pct': 0.33, 'success_any_step_pct': 1.0}
+{'env_id': 'FetchPickAndPlace-v4', 'policy': 'zero', 'n': 300, 'success_at_reset_pct': 3.67, 'success_final_step_pct': 3.67, 'success_any_step_pct': 3.67}
+{'env_id': 'FetchPickAndPlace-v4', 'policy': 'random', 'n': 300, 'success_at_reset_pct': 3.67, 'success_final_step_pct': 3.33, 'success_any_step_pct': 3.67}
+initial gripper [0.993 0.749 0.413]
+  drive +x    for 50 steps -> gripper [1.424 0.746 0.565]
+  drive +x+y  for 50 steps -> gripper [1.187 1.448 0.616]
+  drive +x-y  for 50 steps -> gripper [1.188 0.042 0.616]
+  drive +y    for 50 steps -> gripper [0.713 1.713 0.521]
+  drive -y    for 50 steps -> gripper [ 0.665 -0.255  0.523]
+FetchSlide goals with x below the farthest straight-ahead gripper x (1.424): 53.7% (goal x range 1.094..1.693)

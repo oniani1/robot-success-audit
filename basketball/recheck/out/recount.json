@@ -1,0 +1,295 @@
+{
+ "clock": {
+  "center": {
+   "success": 476,
+   "through": 475,
+   "clean": 344,
+   "end": 0,
+   "first_held": 414,
+   "last_held": 0,
+   "n": 500,
+   "mean_return": 711.3438257194774,
+   "by_fit_through": [
+    95,
+    95,
+    93,
+    96,
+    96
+   ],
+   "by_fit_clean": [
+    84,
+    92,
+    75,
+    9,
+    84
+   ],
+   "by_fit_success": [
+    96,
+    95,
+    93,
+    96,
+    96
+   ]
+  },
+  "minari": {
+   "success": 471,
+   "through": 1,
+   "clean": 0,
+   "end": 377,
+   "first_held": 469,
+   "last_held": 469,
+   "n": 500,
+   "mean_return": 3869.7035887426196,
+   "by_fit_through": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "by_fit_clean": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "by_fit_success": [
+    94,
+    95,
+    94,
+    93,
+    95
+   ]
+  },
+  "script": {
+   "success": 475,
+   "through": 0,
+   "clean": 0,
+   "end": 357,
+   "first_held": 475,
+   "last_held": 478,
+   "n": 500,
+   "mean_return": 3834.5566322059,
+   "by_fit_through": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "by_fit_clean": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "by_fit_success": [
+    94,
+    96,
+    96,
+    95,
+    94
+   ]
+  }
+ },
+ "noclock": {
+  "center": {
+   "success": 479,
+   "through": 437,
+   "clean": 279,
+   "end": 3,
+   "first_held": 432,
+   "last_held": 51,
+   "n": 500,
+   "mean_return": 1216.6598107298278,
+   "by_fit_through": [
+    92,
+    91,
+    92,
+    68,
+    94
+   ],
+   "by_fit_clean": [
+    74,
+    72,
+    23,
+    63,
+    47
+   ],
+   "by_fit_success": [
+    96,
+    95,
+    96,
+    95,
+    97
+   ]
+  },
+  "script": {
+   "success": 474,
+   "through": 0,
+   "clean": 0,
+   "end": 271,
+   "first_held": 473,
+   "last_held": 487,
+   "n": 500,
+   "mean_return": 3847.5213756322505,
+   "by_fit_through": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "by_fit_clean": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "by_fit_success": [
+    98,
+    95,
+    94,
+    94,
+    93
+   ]
+  }
+ },
+ "demos": {
+  "changed_targets": 20376,
+  "total": 25000,
+  "changed_fraction": 0.81504,
+  "shared_prefix_actions": 4624,
+  "first_success_step_min_median_max": [
+   81,
+   91.5,
+   110
+  ],
+  "prefix_identical": true,
+  "all_suffix_actions_differ": true,
+  "center_constant_open_actions": 17376,
+  "center_constant_open_fraction": 0.69504,
+  "script_grip_closed_fraction_after_success": 0.9974479780133491
+ },
+ "pairs": {
+  "counts": {
+   "A1B1": 469,
+   "A0B0": 18,
+   "A0B1": 7,
+   "A1B0": 6
+  },
+  "joint": 469,
+  "b_cross_in_joint": 469,
+  "a_more_reward_on_b_cross": 469,
+  "a_ten_on_b_cross": 465,
+  "a_more_total": 469,
+  "a_any_downward_crossing_in_joint": 0,
+  "a_reward_on_b_cross_not10": [
+   [
+    1,
+    9018,
+    32,
+    2.7122187290358286,
+    0.09338394476188605
+   ],
+   [
+    2,
+    9017,
+    45,
+    6.988766049899652,
+    0.07744562456272862
+   ],
+   [
+    4,
+    9018,
+    22,
+    2.6639771100413565,
+    0.10144082512658538
+   ],
+   [
+    4,
+    9018,
+    38,
+    2.6394761245665914,
+    0.0960274617162861
+   ]
+  ],
+  "min_total_margin": 1235.3288461328034
+ },
+ "ties": {
+  "n": 83,
+  "layouts": 53,
+  "delay_min_median_max": [
+   62,
+   77.0,
+   86
+  ],
+  "first_tie": [
+   0,
+   9017,
+   12
+  ],
+  "ties_by_fit": {
+   "0": 16,
+   "1": 6,
+   "2": 26,
+   "3": 15,
+   "4": 20
+  }
+ },
+ "pad_claim": {
+  "credited_script_runs": 475,
+  "script_runs_with_gap": 0,
+  "examples": [],
+  "total_bad_steps": 0
+ },
+ "opening_example": {
+  "first_A": 93,
+  "first_B": 93,
+  "B_height_above_249_mm": {
+   "167": 28.715,
+   "168": 12.121,
+   "169": -6.005,
+   "170": -25.665
+  },
+  "reward_A": {
+   "168": 10.0,
+   "169": 10.0
+  },
+  "reward_B": {
+   "168": 10.0,
+   "169": 0.07936643627865303
+  },
+  "pads_A_169": [
+   228.09301658743726,
+   227.89396710959483
+  ],
+  "pads_B_93": [
+   245.8484353531435,
+   251.79080386740262
+  ],
+  "pads_A_93": [
+   218.68979603421909,
+   222.83409913369653
+  ],
+  "return_A": 4271.669843259644,
+  "return_B": 765.8683931505055
+ },
+ "pairs_csv": {
+  "n": 500,
+  "same_positive_step": 83,
+  "joint": 469,
+  "mismatch_vs_my_cross": 0
+ },
+ "tie_csv": {
+  "script_rewards_match_cache": false,
+  "center_rewards_match_cache": false,
+  "script_z_maxdiff_m": 0.0,
+  "center_z_maxdiff_m": 0.0,
+  "script_return": 4271.669843254863,
+  "center_return": 765.8683931374009
+ }
+}

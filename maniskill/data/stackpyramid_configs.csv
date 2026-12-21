@@ -1,0 +1,401 @@
+config,seed,success,C_minus_A_xy_cm,C_minus_B_xy_cm,A_minus_B_xy_cm,z_A,z_B,z_C
+true_pyramid (C bridges A and B),0,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),1,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),2,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),3,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),4,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),5,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),6,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),7,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),8,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),9,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),10,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),11,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),12,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),13,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),14,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),15,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),16,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),17,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),18,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),19,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),20,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),21,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),22,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),23,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),24,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),25,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),26,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),27,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),28,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),29,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),30,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),31,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),32,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),33,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),34,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),35,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),36,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),37,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),38,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),39,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),40,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),41,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),42,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),43,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),44,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),45,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),46,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),47,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),48,1,2.1,2.1,4.2,0.02,0.02,0.06
+true_pyramid (C bridges A and B),49,1,2.1,2.1,4.2,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",0,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",1,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",2,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",3,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",4,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",5,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",6,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",7,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",8,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",9,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",10,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",11,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",12,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",13,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",14,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",15,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",16,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",17,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",18,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",19,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",20,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",21,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",22,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",23,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",24,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",25,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",26,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",27,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",28,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",29,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",30,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",31,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",32,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",33,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",34,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",35,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",36,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",37,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",38,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",39,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",40,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",41,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",42,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",43,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",44,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",45,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",46,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",47,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",48,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on A only, B beside A (4.5 cm)",49,1,0.0,4.5,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",0,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",1,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",2,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",3,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",4,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",5,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",6,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",7,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",8,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",9,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",10,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",11,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",12,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",13,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",14,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",15,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",16,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",17,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",18,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",19,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",20,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",21,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",22,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",23,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",24,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",25,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",26,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",27,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",28,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",29,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",30,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",31,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",32,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",33,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",34,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",35,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",36,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",37,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",38,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",39,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",40,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",41,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",42,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",43,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",44,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",45,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",46,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",47,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",48,1,4.5,0.0,4.5,0.02,0.02,0.06
+"C on B only, A beside B (4.5 cm)",49,1,4.5,0.0,4.5,0.02,0.02,0.06
+"tower B-A-C (A on B, C on A)",0,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",1,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",2,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",3,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",4,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",5,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",6,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",7,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",8,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",9,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",10,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",11,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",12,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",13,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",14,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",15,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",16,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",17,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",18,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",19,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",20,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",21,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",22,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",23,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",24,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",25,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",26,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",27,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",28,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",29,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",30,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",31,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",32,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",33,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",34,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",35,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",36,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",37,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",38,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",39,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",40,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",41,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",42,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",43,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",44,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",45,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",46,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",47,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",48,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower B-A-C (A on B, C on A)",49,1,0.0,0.0,0.0,0.06,0.02,0.1
+"tower A-B-C (B on A, C on B)",0,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",1,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",2,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",3,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",4,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",5,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",6,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",7,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",8,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",9,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",10,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",11,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",12,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",13,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",14,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",15,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",16,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",17,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",18,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",19,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",20,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",21,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",22,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",23,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",24,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",25,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",26,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",27,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",28,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",29,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",30,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",31,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",32,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",33,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",34,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",35,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",36,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",37,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",38,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",39,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",40,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",41,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",42,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",43,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",44,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",45,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",46,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",47,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",48,1,0.0,0.0,0.0,0.02,0.06,0.1
+"tower A-B-C (B on A, C on B)",49,1,0.0,0.0,0.0,0.02,0.06,0.1
+tower A-C-B (C sandwiched),0,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),1,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),2,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),3,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),4,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),5,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),6,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),7,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),8,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),9,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),10,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),11,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),12,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),13,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),14,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),15,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),16,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),17,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),18,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),19,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),20,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),21,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),22,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),23,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),24,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),25,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),26,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),27,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),28,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),29,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),30,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),31,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),32,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),33,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),34,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),35,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),36,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),37,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),38,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),39,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),40,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),41,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),42,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),43,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),44,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),45,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),46,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),47,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),48,1,0.0,0.0,0.0,0.02,0.1,0.06
+tower A-C-B (C sandwiched),49,1,0.0,0.0,0.0,0.02,0.1,0.06
+control: all three apart on table,0,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,1,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,2,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,3,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,4,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,5,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,6,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,7,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,8,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,9,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,10,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,11,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,12,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,13,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,14,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,15,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,16,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,17,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,18,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,19,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,20,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,21,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,22,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,23,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,24,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,25,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,26,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,27,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,28,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,29,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,30,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,31,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,32,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,33,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,34,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,35,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,36,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,37,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,38,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,39,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,40,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,41,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,42,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,43,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,44,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,45,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,46,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,47,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,48,0,10.0,10.0,12.0,0.02,0.02,0.02
+control: all three apart on table,49,0,10.0,10.0,12.0,0.02,0.02,0.02
+"control: C on A, B 8 cm away",0,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",1,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",2,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",3,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",4,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",5,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",6,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",7,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",8,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",9,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",10,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",11,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",12,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",13,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",14,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",15,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",16,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",17,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",18,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",19,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",20,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",21,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",22,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",23,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",24,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",25,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",26,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",27,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",28,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",29,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",30,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",31,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",32,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",33,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",34,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",35,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",36,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",37,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",38,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",39,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",40,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",41,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",42,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",43,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",44,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",45,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",46,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",47,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",48,0,0.0,8.0,8.0,0.02,0.02,0.06
+"control: C on A, B 8 cm away",49,0,0.0,8.0,8.0,0.02,0.02,0.06

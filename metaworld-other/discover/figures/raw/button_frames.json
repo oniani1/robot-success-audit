@@ -1,0 +1,5 @@
+[
+ "posed at its stop q = -0.060 m: obj_to_target = 33.0 mm (needs <= 20), success = 0",
+ "expert, first success (step 62): q = -0.074 m (14.3 mm past stop)",
+ "expert, step 500: q = -0.083 m (23.3 mm past stop)"
+]

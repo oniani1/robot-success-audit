@@ -1,0 +1,15 @@
+layout 0 done
+layout 1 done
+layout 2 done
+layout 3 done
+layout 4 done
+layout 5 done
+layout 6 done
+layout 7 done
+layout 8 done
+layout 9 done
+layout 10 done
+layout 11 done
+layout 150 done
+rows reproduced bit-exactly on every field: 104/104
+EXIT 0

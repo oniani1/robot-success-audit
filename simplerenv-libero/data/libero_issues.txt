@@ -1,0 +1,118 @@
+#164	OPEN	2026-12-06	Request for an independent re-run: K9D-v2, 93.8% on LIBERO-PRO (built on LIBERO)
+#163	OPEN	2026-12-03	Question about using LIBERO simulation screenshots and videos in a non-commercial technical article
+#157	OPEN	2026-09-26	Success predicates: site-region In() skips contact, orientation unchecked, no dwell (audit of 130 tasks)
+#154	OPEN	2026-09-17	Question about object mass realism: low inferred masses from asset densities
+#152	OPEN	2026-09-12	Would you take a PR adding an optional control arm to the benchmark eval script?
+#150	OPEN	2026-08-22	Question: Data license discrepancy between README (CC BY 4.0) and dataset cards (Apache-2.0)
+#149	OPEN	2026-08-19	LIBERO-10 Task 6 can succeed before the chocolate pudding contacts the table
+#148	OPEN	2026-08-19	Data-quality audit on LIBERO (LeRobot format) — corrected: 920 readable / 773 missing (loader bug), action/tracking anomalies remain
+#145	OPEN	2026-07-10	SiteObject.in_box is not rotation-invariant and can cause false-negative results
+#144	OPEN	2026-06-30	Vulnerability Disclosure Contact Request
+#141	OPEN	2026-04-16	Bowl teleports off ramekin during eval (libero_spatial, on_ramekin task)
+#139	OPEN	2026-03-12	Cross-task experience retrieval for lifelong learning
+#138	OPEN	2026-02-26	How to open the wooden cabinet's bottom drawer?
+#136	OPEN	2026-01-30	The issues in building new scenarios for testing models.
+#134	OPEN	2026-01-27	The length of data collection is too long.
+#133	CLOSED	2026-01-24	1
+#131	OPEN	2026-01-18	Issues encountered during evaluation on Spatial Task_00
+#129	OPEN	2026-01-15	The rotation representation of "drotation" got from the device
+#128	OPEN	2026-01-07	HDF5 data collect
+#125	CLOSED	2025-12-22	how to get OSC_POSE from eef or joint action space
+#123	CLOSED	2025-12-10	ImportError: cannot import name 'SingleArm' from 'robosuite.robots'
+#122	OPEN	2025-12-03	Huggingface datasets not found
+#121	CLOSED	2025-11-28	How can I create a multitask environment with DummyVectorEnv or SubprocVectorEnv?
+#120	OPEN	2025-11-25	Data preprocessing for Libero-90
+#119	OPEN	2025-11-24	支持arm架构吗
+#116	OPEN	2025-11-14	GPU failure after creating too many parallel envs with SubProcEnv
+#115	OPEN	2025-11-09	EGL ERROR
+#112	OPEN	2025-10-24	LIBERO/libero/libero/../datasets: No such file or directory
+#109	OPEN	2025-10-09	Question about action-obs data alignment
+#107	OPEN	2025-10-07	Could you share the command and arguments to collect human demonstrations
+#106	OPEN	2025-09-16	Question about object in gripper
+#103	OPEN	2025-09-02	Problems about starting training task
+#101	CLOSED	2025-08-28	Point Cloud from Different Viewpoint Not Aligned
+#100	OPEN	2025-08-02	Regarding the issue of evaluation in a multi-process environment.
+#99	OPEN	2025-08-01	Compatibility Issue: LIBERO with Python ≥3.9 and RTX 5070 (CUDA 12.8 / PyTorch ≥2.7)
+#98	OPEN	2025-07-28	Can libero10 provide multi-stage rewards?
+#97	OPEN	2025-07-28	error while running "packnet"
+#96	OPEN	2025-07-23	Running demonstration with keyboard control
+#95	CLOSED	2025-07-15	Technical details Regarding LIBERO Dataset
+#93	OPEN	2025-07-10	How to access other camera perspectives apart from the eye-in-hand and agent views?
+#92	OPEN	2025-07-02	BrokenPipeError: [Errno 32] Broken pipe
+#91	OPEN	2025-06-29	AttributeError: 'NoneType' object has no attribute 'eglQueryString'
+#90	OPEN	2025-06-25	How to recreate datasets with segmentation mask and depth?
+#89	OPEN	2025-06-25	Accessing Camera Intrinsics/Extrinsics for libero_90 Wrist/Base Cameras
+#88	OPEN	2025-06-19	LIBERO-Object image rendering issue: darker floors
+#87	OPEN	2025-06-04	Image rendering issues
+#86	OPEN	2025-05-29	Evaluation questions
+#85	OPEN	2025-05-23	The planning with MoveIt failed
+#83	OPEN	2025-05-09	hang on libero`obs, reward, done, info = super().step(action)`
+#82	OPEN	2025-05-09	lebero spatial
+#79	OPEN	2025-04-28	robot0_eye_in_hand images never change
+#78	OPEN	2025-04-24	state dimension problem of franka panda robot
+#77	OPEN	2025-04-21	如何生成视频
+#76	OPEN	2025-04-21	Libero_90 "LIVING_ROOM_SCENE1_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo.hdf5" file truncated error
+#75	CLOSED	2025-04-18	Negative losses
+#74	OPEN	2025-04-13	The dimension of the initial state
+#73	OPEN	2025-04-08	How to modify the test scene in libero object?
+#72	OPEN	2025-04-02	gripper's value in observation data
+#71	OPEN	2025-03-26	"states" in hdf5 demo files
+#70	OPEN	2025-03-26	The units of action in hdf5 file
+#69	OPEN	2025-03-25	The orientation and rotation notation in ee_states and actions data
+#68	OPEN	2025-03-20	LIBERO goal -- what is the impact of different orders?
+#67	OPEN	2025-03-20	How to get the position and the rotation of the gripper tips?
+#66	OPEN	2025-03-19	Create more initial_states
+#65	OPEN	2025-03-18	Question about proprio information in training data
+#64	CLOSED	2025-03-18	Where Can I Find the XML File Containing Environment Information in Robosuite?
+#63	CLOSED	2025-03-16	Camera Issue
+#62	CLOSED	2025-03-16	Regarding the Redefinition of Items
+#61	OPEN	2025-03-11	custom object
+#60	CLOSED	2025-03-11	action sampling for rl training
+#59	OPEN	2025-02-27	TypeError: append() argument must be xml.etree.ElementTree.Element, not Element
+#58	OPEN	2025-01-17	Joint Space Control with LIBERO Data
+#57	OPEN	2025-01-07	i can not use  "collect_demonstration.py"  or  "libero_100_collect_demonstrations.py"  to collect data
+#56	OPEN	2025-01-04	AttributeError: 'MjRenderContextOffscreen' object has no attribute 'con'
+#55	OPEN	2024-12-30	How to get the semantic mapping from obs['agentview_segmentation_instance'] to object name?
+#54	OPEN	2024-12-24	Does the action precede the observation?
+#53	CLOSED	2024-12-18	multi-step action
+#52	OPEN	2024-12-14	high resolution images
+#50	OPEN	2024-11-21	Thank you for the contributions you have made, I would like to ask what is the control frequency of of the franka robotic arm in the  LIBERO dataset
+#49	CLOSED	2024-11-20	ModuleNotFoundError: No module named 'robosuite.environments.manipulation.single_arm_env'
+#48	OPEN	2024-11-19	collect_demonstrations.py
+#46	OPEN	2024-11-13	Long time taken to close parallel environments
+#45	CLOSED	2024-11-13	gripper position
+#44	CLOSED	2024-11-02	Just for Pinning the Repo
+#43	OPEN	2024-10-31	Absolute control for LIBERO
+#42	OPEN	2024-10-22	How to get the goal image (final success frame) when running the env?
+#41	OPEN	2024-10-21	issue about wandb logging
+#40	CLOSED	2024-10-17	Questions about evaluating Octo on LIBERO tasks
+#39	CLOSED	2024-10-08	Negative Traing-loss
+#38	OPEN	2024-10-05	Installation error
+#37	OPEN	2024-10-01	An issue about the object rotation.
+#36	OPEN	2024-10-01	depth information & Proprioception
+#35	OPEN	2024-09-13	Dimension of "ee_state"
+#34	OPEN	2024-09-10	how to create fixed initalization file?
+#33	OPEN	2024-08-28	Can't find FWT & NBT & AUC results after training
+#32	OPEN	2024-08-26	ImportError: cannot import name 'CropRandomizer' from robomimic.models.base_nets
+#31	CLOSED	2024-08-23	No module named 'libero' when trying to run main.py
+#30	CLOSED	2024-08-14	An issue about dataset.
+#29	CLOSED	2024-08-05	Adding depth to demo datasets
+#28	OPEN	2024-08-02	"batch_create_dataset.py" file does not exist
+#27	CLOSED	2024-08-01	Question for creation of libero/libero/init_files
+#26	CLOSED	2024-07-31	Understanding the state and action spaces of demonstration data
+#25	OPEN	2024-07-15	Would you like to set up an online leaderboard for SOTA methods on libero?
+#24	CLOSED	2024-07-06	Calling env.reset() multiple times causing kernel crash
+#23	OPEN	2024-07-04	Performance Discrepancies on libero_object Evaluation
+#22	CLOSED	2024-05-17	How to use the custom robot?
+#21	OPEN	2024-05-17	Negative Loss, Zero Success and Zero AoC
+#20	OPEN	2024-04-28	how do I make my own simulation scene and BDDL file?
+#19	OPEN	2024-04-11	TypeError: h5py objects cannot be pickled
+#18	CLOSED	2024-03-30	the version numbers of robosuite ? 
+#17	CLOSED	2024-03-28	Time used for training? 
+#16	OPEN	2024-03-15	Issues with Playback
+#14	CLOSED	2024-01-25	Image rendering issues
+#13	CLOSED	2024-01-25	about the picture
+#12	CLOSED	2023-11-11	Does the init file provided in the code correspond to the Demonstraion in the dataset?
+#11	CLOSED	2023-11-05	Flipped demonstration images
+#3	CLOSED	2023-07-05	Question regarding SubprocVectorEnv failure
+#2	CLOSED	2023-06-18	Questions regarding the benchmark details and the model checkpoints

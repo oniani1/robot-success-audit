@@ -1,0 +1,51 @@
+seed,success,published_success,max_reward,published_max_reward,category,first4_step,donor_touching_at_first4,receiver_fingers_at_first4,steps_first4_to_donor_release,n4,n4_with_donor_contact,final_reward,recv_end_0.05,recv_dwell_0.05,recv_bilateral_end_0.05,recv_bilateral_dwell_0.05,study_ordered_transfer,support_first4_N,support_last_second_mean_N,end
+1000,False,False,1,1.0,,,,,,,,,,,,,,,,
+1001,True,True,4,4.0,sustained: receiver alone holds cube at step 400,267,True,1,34,131,36,4,True,85,True,85,True,"[0.2332, 0.2063, 0.0]","[0.4975, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2872}"
+1002,True,True,4,4.0,sustained: receiver alone holds cube at step 400,255,True,1,20,142,27,4,True,108,True,97,True,"[0.2758, 0.1742, 0.0]","[0.4909, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.3024}"
+1003,False,False,1,1.0,,,,,,,,,,,,,,,,
+1004,True,True,4,4.0,sustained: receiver alone holds cube at step 400,272,True,2,26,127,28,4,True,97,True,96,True,"[0.09, 0.4217, 0.0]","[0.4921, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.3003}"
+1005,True,True,4,4.0,sustained: receiver alone holds cube at step 400,306,False,2,0,90,10,4,True,75,True,75,True,"[0.1316, 0.0, 0.0]","[0.4433, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.3081}"
+1006,False,False,1,2.0,,,,,,,,,,,,,,,,
+1007,True,True,4,4.0,sustained: receiver alone holds cube at step 400,307,True,2,9,91,14,4,True,64,True,57,True,"[-0.5328, 0.9749, 0.0]","[0.4417, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2945}"
+1008,False,False,2,1.0,,,,,,,,,,,,,,,,
+1009,True,False,4,1.0,transient: cube dropped to table,257,True,1,44,23,23,0,False,0,False,0,False,"[-0.3837, 0.8099, 0.0]","[0.0, 0.0, 0.4815]","{'L1': False, 'L2': False, 'left': False, 'R1': False, 'R2': False, 'right': False, 'table': True, 'z_m': 0.0252}"
+1010,True,True,4,4.0,sustained: receiver alone holds cube at step 400,281,True,2,21,115,20,4,True,84,True,84,True,"[-0.4832, 0.8202, 0.0]","[0.4959, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2953}"
+1011,False,False,1,2.0,,,,,,,,,,,,,,,,
+1012,True,False,4,2.0,sustained: receiver alone holds cube at step 400,330,True,2,15,67,22,4,True,46,True,21,False,"[-1.9374, 2.4884, 0.0]","[0.3383, 0.1252, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2714}"
+1013,True,True,4,4.0,sustained: receiver alone holds cube at step 400,236,True,1,54,154,49,4,True,100,True,92,True,"[1.0974, -0.6756, 0.0]","[0.4911, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.3037}"
+1014,True,True,4,4.0,sustained: receiver alone holds cube at step 400,235,True,1,52,157,55,4,True,92,True,91,True,"[0.4692, -0.0474, 0.0]","[0.4882, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.297}"
+1015,True,True,4,4.0,sustained: receiver alone holds cube at step 400,251,True,1,26,146,26,4,True,118,True,59,True,"[0.2686, 0.1975, 0.0]","[0.4878, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.3071}"
+1016,False,False,2,2.0,,,,,,,,,,,,,,,,
+1017,True,True,4,4.0,sustained: receiver alone holds cube at step 400,291,True,2,10,104,23,4,True,69,True,13,False,"[-0.2564, 0.6362, 0.0]","[0.5041, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2984}"
+1018,True,True,4,4.0,sustained: receiver alone holds cube at step 400,285,True,2,15,109,25,4,True,80,True,76,True,"[-0.36, 0.8201, 0.0]","[0.5017, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2953}"
+1019,False,True,2,4.0,,,,,,,,,,,,,,,,
+1020,False,False,1,1.0,,,,,,,,,,,,,,,,
+1021,True,True,4,4.0,sustained: receiver alone holds cube at step 400,306,True,2,15,88,34,4,True,26,True,26,True,"[-1.7672, 2.2244, 0.0]","[0.3464, 0.0742, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.3054}"
+1022,True,True,4,4.0,sustained: receiver alone holds cube at step 400,299,True,1,2,96,6,4,True,92,True,70,True,"[0.2806, 0.4117, 0.0]","[0.4908, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2915}"
+1023,False,False,2,2.0,,,,,,,,,,,,,,,,
+1024,True,True,4,4.0,sustained: receiver alone holds cube at step 400,302,True,1,19,96,28,4,True,52,True,48,True,"[0.4165, -0.0293, 0.0]","[0.4279, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2923}"
+1025,True,True,4,4.0,sustained: receiver alone holds cube at step 400,240,True,2,22,156,21,4,True,136,True,66,True,"[0.078, 0.5092, 0.0]","[0.4887, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.3039}"
+1026,True,True,4,4.0,sustained: receiver alone holds cube at step 400,248,True,1,31,148,31,4,True,111,True,98,True,"[0.3666, 0.1109, 0.0]","[0.4875, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2926}"
+1027,True,True,4,4.0,sustained: receiver alone holds cube at step 400,273,True,2,17,122,18,4,True,97,True,64,True,"[-0.7025, 1.1985, 0.0]","[0.4853, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2989}"
+1028,False,False,1,1.0,,,,,,,,,,,,,,,,
+1029,True,True,4,4.0,sustained: receiver alone holds cube at step 400,246,True,1,41,146,36,4,True,97,True,97,True,"[0.1793, 0.2547, 0.0]","[0.4943, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2877}"
+1030,True,True,4,4.0,sustained: receiver alone holds cube at step 400,284,True,2,17,112,21,4,True,88,True,69,True,"[-0.3561, 0.8993, 0.0]","[0.4977, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2945}"
+1031,True,True,4,4.0,sustained: receiver alone holds cube at step 400,306,True,2,16,89,19,4,True,62,True,38,True,"[1.876, -1.5135, 0.0]","[0.4489, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2967}"
+1032,True,True,4,4.0,sustained: receiver alone holds cube at step 400,230,True,1,37,162,34,4,True,122,True,117,True,"[0.7669, -0.3971, 0.0]","[0.4914, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2885}"
+1033,True,True,4,4.0,sustained: receiver alone holds cube at step 400,224,True,1,25,169,31,4,True,136,True,65,True,"[0.5115, -0.1045, 0.0]","[0.4876, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.294}"
+1034,False,False,1,1.0,,,,,,,,,,,,,,,,
+1035,True,True,4,4.0,sustained: receiver alone holds cube at step 400,309,True,1,24,89,21,4,True,68,True,53,True,"[0.662, -0.0734, 0.0]","[0.4452, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2839}"
+1036,False,False,1,1.0,,,,,,,,,,,,,,,,
+1037,True,True,4,4.0,sustained: receiver alone holds cube at step 400,243,True,1,38,144,29,4,True,107,True,74,True,"[0.3862, 0.0497, 0.0]","[0.4928, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.3012}"
+1038,False,False,2,2.0,,,,,,,,,,,,,,,,
+1039,True,True,4,4.0,sustained: receiver alone holds cube at step 400,231,False,1,0,153,46,4,True,98,True,96,True,"[0.0648, 0.0, 0.0]","[0.4927, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2852}"
+1040,False,False,2,1.0,,,,,,,,,,,,,,,,
+1041,True,True,4,4.0,sustained: receiver alone holds cube at step 400,288,True,2,15,110,18,4,True,88,True,88,True,"[0.0657, 0.4171, 0.0]","[0.4516, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2994}"
+1042,True,True,4,4.0,sustained: receiver alone holds cube at step 400,239,True,1,49,157,46,4,True,109,True,109,True,"[0.9699, -0.6352, 0.0]","[0.4911, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2789}"
+1043,True,True,4,4.0,sustained: receiver alone holds cube at step 400,314,True,2,23,86,27,4,True,49,True,18,False,"[1.9181, -1.5697, 0.0]","[0.2927, 0.094, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.3}"
+1044,True,True,4,4.0,sustained: receiver alone holds cube at step 400,225,True,1,58,158,43,4,True,118,True,100,True,"[0.3054, 0.189, 0.0]","[0.4939, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2839}"
+1045,False,False,1,2.0,,,,,,,,,,,,,,,,
+1046,False,False,0,0.0,,,,,,,,,,,,,,,,
+1047,True,True,4,4.0,sustained: receiver alone holds cube at step 400,296,True,1,1,99,28,4,True,71,True,60,True,"[0.52, -0.0296, 0.0]","[0.4564, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2797}"
+1048,True,True,4,4.0,sustained: receiver alone holds cube at step 400,219,True,1,44,170,35,4,True,135,True,57,True,"[-1.4392, 3.2456, 0.0]","[0.4905, 0.0, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.2809}"
+1049,True,True,4,4.0,sustained: receiver alone holds cube at step 400,308,True,2,22,87,38,4,True,48,True,27,True,"[-1.1182, 1.6265, 0.0]","[0.2506, 0.165, 0.0]","{'L1': True, 'L2': True, 'left': True, 'R1': False, 'R2': False, 'right': False, 'table': False, 'z_m': 0.3081}"

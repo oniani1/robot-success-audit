@@ -1,0 +1,145 @@
+{
+ "summary": {
+  "label": "smoke",
+  "episodes": 3,
+  "seeds": [
+   1000,
+   1002
+  ],
+  "official_success": 2,
+  "official_success_pct": 66.7,
+  "official_success_wilson95": [
+   20.8,
+   93.9
+  ],
+  "categories_among_successes": {
+   "sustained: receiver alone holds cube at step 400": 2
+  },
+  "sustained_any": 2,
+  "strict_bilateral_receiver_end": 2,
+  "strict_bilateral_receiver_dwell25": 2,
+  "study_ordered_transfer": 2,
+  "receiver_end_z10cm": 2,
+  "final_reward_4": 2,
+  "donor_touching_at_first4": 2,
+  "receiver_fingers_at_first4": {
+   "1": 2,
+   "2": 0
+  },
+  "median_steps_first4_to_donor_release": 58.0,
+  "never_released_after_first4": 0,
+  "max_reward_hist": {
+   "0": 0,
+   "1": 1,
+   "2": 0,
+   "3": 0,
+   "4": 2
+  },
+  "published_eval_info_match": {
+   "n": 3,
+   "agree": 3,
+   "published_success": 2,
+   "ours_success": 2,
+   "ours_only": [],
+   "published_only": [],
+   "max_reward_agree": 3
+  }
+ },
+ "episodes": [
+  {
+   "seed": 1000,
+   "max_reward": 1,
+   "success": false,
+   "published_success": false,
+   "published_max_reward": 1.0
+  },
+  {
+   "seed": 1001,
+   "max_reward": 4,
+   "success": true,
+   "published_success": true,
+   "published_max_reward": 4.0,
+   "recv_end_0.05": true,
+   "recv_bilateral_end_0.05": true,
+   "recv_dwell_0.05": 88,
+   "recv_bilateral_dwell_0.05": 86,
+   "recv_end_0.1": true,
+   "recv_bilateral_end_0.1": true,
+   "recv_dwell_0.1": 88,
+   "recv_bilateral_dwell_0.1": 86,
+   "study_ordered_transfer": true,
+   "first4_step": 230,
+   "donor_touching_at_first4": true,
+   "receiver_fingers_at_first4": 1,
+   "steps_first4_to_donor_release": 57,
+   "n4": 161,
+   "n4_with_donor_contact": 57,
+   "final_reward": 4,
+   "end": {
+    "L1": true,
+    "L2": true,
+    "left": true,
+    "R1": false,
+    "R2": false,
+    "right": false,
+    "table": false,
+    "z_m": 0.2793
+   },
+   "support_first4_N": [
+    1.5892,
+    -0.9064,
+    0.0
+   ],
+   "support_last_second_mean_N": [
+    0.4902,
+    0.0,
+    0.0
+   ],
+   "category": "sustained: receiver alone holds cube at step 400"
+  },
+  {
+   "seed": 1002,
+   "max_reward": 4,
+   "success": true,
+   "published_success": true,
+   "published_max_reward": 4.0,
+   "recv_end_0.05": true,
+   "recv_bilateral_end_0.05": true,
+   "recv_dwell_0.05": 70,
+   "recv_bilateral_dwell_0.05": 43,
+   "recv_end_0.1": true,
+   "recv_bilateral_end_0.1": true,
+   "recv_dwell_0.1": 70,
+   "recv_bilateral_dwell_0.1": 43,
+   "study_ordered_transfer": true,
+   "first4_step": 269,
+   "donor_touching_at_first4": true,
+   "receiver_fingers_at_first4": 1,
+   "steps_first4_to_donor_release": 59,
+   "n4": 117,
+   "n4_with_donor_contact": 47,
+   "final_reward": 4,
+   "end": {
+    "L1": true,
+    "L2": true,
+    "left": true,
+    "R1": false,
+    "R2": false,
+    "right": false,
+    "table": false,
+    "z_m": 0.2887
+   },
+   "support_first4_N": [
+    -0.0773,
+    0.4954,
+    0.0
+   ],
+   "support_last_second_mean_N": [
+    0.4529,
+    0.0,
+    0.0
+   ],
+   "category": "sustained: receiver alone holds cube at step 400"
+  }
+ ]
+}

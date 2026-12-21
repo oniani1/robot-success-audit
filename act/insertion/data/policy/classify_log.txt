@@ -1,0 +1,76 @@
+{
+ "episodes": 500,
+ "seeds": [
+  1000,
+  1499
+ ],
+ "steps_simulated": 500,
+ "success_400": 92,
+ "success_400_pct": 18.4,
+ "success_400_wilson95": [
+  15.2,
+  22.0
+ ],
+ "success_500": 104,
+ "success_500_pct": 20.8,
+ "success_500_wilson95": [
+  17.5,
+  24.6
+ ],
+ "categories_500_among_success_500": {
+  "dropped": 1,
+  "sustained insertion": 101,
+  "sustained insertion, assembly on table": 1,
+  "transient touch (never 0.5 s at depth)": 1
+ },
+ "categories_400_among_success_400": {
+  "sustained insertion": 86,
+  "transient touch (never 0.5 s at depth)": 6
+ },
+ "categories_500_among_success_400": {
+  "dropped": 1,
+  "sustained insertion": 91
+ },
+ "max_reward_hist_400": {
+  "0": 53,
+  "1": 73,
+  "2": 33,
+  "3": 249,
+  "4": 92
+ },
+ "pin_contacts_missed_by_ordered_check": 0,
+ "max_peg_speed_m_s": 60.884,
+ "deep_without_credit": [
+  1041,
+  1190,
+  1307
+ ],
+ "sustained_500": 102,
+ "sustained_500_pct_of_success": 98.1,
+ "sustained_500_wilson95": [
+  93.3,
+  99.5
+ ],
+ "at_first4_depth_mm_median": 20.450000000000003,
+ "at_first4_misalign_deg": {
+  "median": 16.305,
+  "max": 46.97
+ },
+ "at_first4_table": 0,
+ "at_first4_both_held": 101,
+ "any_table_while_4": 1,
+ "frac4_after_first_median": 0.9335,
+ "steps_first4_to_dwell": {
+  "n": 103,
+  "median": 0.0,
+  "max": 0
+ },
+ "end_reward_4": 72,
+ "end_inserted": 103,
+ "pin_touch_bouts_median": 8.0,
+ "sustained_500_corner_depth_threshold_10mm": 101,
+ "sustained_500_corner_depth_threshold_15mm": 101,
+ "sustained_500_corner_depth_threshold_19mm": 100,
+ "sustained_500_centre_depth_threshold_10mm": 101,
+ "sustained_500_centre_depth_threshold_15mm": 88
+}

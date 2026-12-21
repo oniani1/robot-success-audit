@@ -1,0 +1,6 @@
+[
+ "reset: q = +0.00 rad",
+ "posed at declared stop: q = +1.57 rad (success = 0)",
+ "expert, first success (step 73): q = -1.46 rad",
+ "expert, step 500: q = -2.00 rad, success = 0"
+]

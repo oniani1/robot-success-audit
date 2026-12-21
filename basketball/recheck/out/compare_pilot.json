@@ -1,0 +1,117 @@
+{
+ "mismatch_vs_pilot_csv": {
+  "total": 391
+ },
+ "examples": [],
+ "script": {
+  "n": 100,
+  "success": 99,
+  "end": 94,
+  "basket": 0,
+  "clean_geom": 0,
+  "clean_4mm": 0,
+  "overlap": 0,
+  "assisted_before": 0,
+  "their_through": 0,
+  "their_clean": 0,
+  "down_any_episodes": 2,
+  "agree_basket_vs_through": {
+   "(0, 0)": 100
+  },
+  "agree_clean4mm_vs_clean": {
+   "(0, 0)": 100
+  },
+  "agree_cleangeom_vs_clean": {
+   "(0, 0)": 100
+  },
+  "basket_without_success": 0
+ },
+ "retreat": {
+  "n": 100,
+  "success": 99,
+  "end": 0,
+  "basket": 0,
+  "clean_geom": 0,
+  "clean_4mm": 0,
+  "overlap": 0,
+  "assisted_before": 0,
+  "their_through": 0,
+  "their_clean": 0,
+  "down_any_episodes": 1,
+  "agree_basket_vs_through": {
+   "(0, 0)": 100
+  },
+  "agree_clean4mm_vs_clean": {
+   "(0, 0)": 100
+  },
+  "agree_cleangeom_vs_clean": {
+   "(0, 0)": 100
+  },
+  "basket_without_success": 0
+ },
+ "release": {
+  "n": 100,
+  "success": 99,
+  "end": 1,
+  "basket": 84,
+  "clean_geom": 0,
+  "clean_4mm": 0,
+  "overlap": 84,
+  "assisted_before": 10,
+  "their_through": 84,
+  "their_clean": 0,
+  "down_any_episodes": 99,
+  "agree_basket_vs_through": {
+   "(1, 1)": 84,
+   "(0, 0)": 16
+  },
+  "agree_clean4mm_vs_clean": {
+   "(0, 0)": 100
+  },
+  "agree_cleangeom_vs_clean": {
+   "(0, 0)": 100
+  },
+  "basket_without_success": 0,
+  "cross_r_mm_max": 5.781469932641211,
+  "min_clear_mm_min": -2.6668391018800692,
+  "delay_cross_minus_first_steps": [
+   13,
+   18,
+   409
+  ]
+ },
+ "center": {
+  "n": 100,
+  "success": 99,
+  "end": 0,
+  "basket": 99,
+  "clean_geom": 99,
+  "clean_4mm": 99,
+  "overlap": 0,
+  "assisted_before": 0,
+  "their_through": 99,
+  "their_clean": 99,
+  "down_any_episodes": 100,
+  "agree_basket_vs_through": {
+   "(1, 1)": 99,
+   "(0, 0)": 1
+  },
+  "agree_clean4mm_vs_clean": {
+   "(1, 1)": 99,
+   "(0, 0)": 1
+  },
+  "agree_cleangeom_vs_clean": {
+   "(1, 1)": 99,
+   "(0, 0)": 1
+  },
+  "basket_without_success": 0,
+  "cross_r_mm_max": 2.9691672589137066,
+  "min_clear_mm_min": 2.030864326099219,
+  "delay_cross_minus_first_steps": [
+   76,
+   76,
+   76
+  ]
+ },
+ "disagreement_rows": []
+}

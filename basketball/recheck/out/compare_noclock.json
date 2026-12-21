@@ -1,0 +1,138 @@
+{
+ "mismatch_vs_evaluation_csv": {},
+ "examples": [],
+ "mismatch_vs_reviewer_cache": {
+  "obs_xyz": 0,
+  "reward": 0,
+  "ticks_xyz": 0,
+  "ticks_contactmask": 0
+ },
+ "script": {
+  "n": 500,
+  "success": 474,
+  "end": 271,
+  "basket": 0,
+  "clean_geom": 0,
+  "clean_4mm": 0,
+  "overlap": 0,
+  "assisted_before": 0,
+  "their_through": 0,
+  "their_clean": 0,
+  "down_any_episodes": 7,
+  "agree_basket_vs_through": {
+   "(0, 0)": 500
+  },
+  "agree_clean4mm_vs_clean": {
+   "(0, 0)": 500
+  },
+  "agree_cleangeom_vs_clean": {
+   "(0, 0)": 500
+  },
+  "basket_without_success": 0,
+  "credited_runs_with_tick_hold_gap": 3,
+  "credited_runs_with_obs_hold_gap": 3,
+  "tick_hold_gap_ticks_total": 5202,
+  "by_fit": {
+   "0": {
+    "basket": 0,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 0
+   },
+   "1": {
+    "basket": 0,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 0
+   },
+   "2": {
+    "basket": 0,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 0
+   },
+   "3": {
+    "basket": 0,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 0
+   },
+   "4": {
+    "basket": 0,
+    "clean_geom": 0,
+    "clean_4mm": 0,
+    "overlap": 0
+   }
+  }
+ },
+ "center": {
+  "n": 500,
+  "success": 479,
+  "end": 3,
+  "basket": 437,
+  "clean_geom": 297,
+  "clean_4mm": 279,
+  "overlap": 140,
+  "assisted_before": 0,
+  "their_through": 437,
+  "their_clean": 279,
+  "down_any_episodes": 444,
+  "agree_basket_vs_through": {
+   "(1, 1)": 437,
+   "(0, 0)": 63
+  },
+  "agree_clean4mm_vs_clean": {
+   "(0, 0)": 221,
+   "(1, 1)": 279
+  },
+  "agree_cleangeom_vs_clean": {
+   "(0, 0)": 203,
+   "(1, 1)": 279,
+   "(1, 0)": 18
+  },
+  "basket_without_success": 0,
+  "cross_r_mm_max": 5.761537798025235,
+  "min_clear_mm_min": -4.60072067231764,
+  "delay_cross_minus_first_steps": [
+   6,
+   108,
+   405
+  ],
+  "credited_runs_with_tick_hold_gap": 448,
+  "credited_runs_with_obs_hold_gap": 448,
+  "tick_hold_gap_ticks_total": 624218,
+  "by_fit": {
+   "0": {
+    "basket": 92,
+    "clean_geom": 77,
+    "clean_4mm": 74,
+    "overlap": 15
+   },
+   "1": {
+    "basket": 91,
+    "clean_geom": 74,
+    "clean_4mm": 72,
+    "overlap": 17
+   },
+   "2": {
+    "basket": 92,
+    "clean_geom": 30,
+    "clean_4mm": 23,
+    "overlap": 62
+   },
+   "3": {
+    "basket": 68,
+    "clean_geom": 63,
+    "clean_4mm": 63,
+    "overlap": 5
+   },
+   "4": {
+    "basket": 94,
+    "clean_geom": 53,
+    "clean_4mm": 47,
+    "overlap": 41
+   }
+  }
+ },
+ "disagreement_rows": []
+}

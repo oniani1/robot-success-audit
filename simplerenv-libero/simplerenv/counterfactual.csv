@@ -1,0 +1,17 @@
+task,variant,episode,official_success,grasped,gripper_cmd_closed,finger_qpos,clause_as_shipped,clause_robot_links_not_ignored,ms3_style_pair_force_N,ms3_clause_pass
+carrot,hover,0,True,True,True,0.0266,True,False,0.0,False
+carrot,hover,1,True,True,True,0.0266,True,False,0.0,False
+carrot,hover,2,True,True,True,0.0266,True,False,0.0,False
+carrot,hover,3,True,True,True,0.0266,True,False,0.0,False
+carrot,press,0,True,True,True,0.0266,True,False,9.303,True
+carrot,press,1,True,True,True,0.0267,True,False,9.55,True
+carrot,press,2,True,True,True,0.0267,True,False,18.504,True
+carrot,press,3,True,True,True,0.0269,True,False,17.885,True
+stack,hover,0,True,True,True,0.0255,True,False,0.0,False
+stack,hover,1,True,True,True,0.0255,True,False,0.0,False
+stack,hover,2,True,True,True,0.0255,True,False,0.0,False
+stack,hover,3,True,True,True,0.0255,True,False,0.0,False
+stack,press,0,True,True,True,0.0254,True,False,9.898,True
+stack,press,1,True,True,True,0.0256,True,False,14.572,True
+stack,press,2,True,True,True,0.0255,True,False,12.692,True
+stack,press,3,True,True,True,0.0254,True,False,9.606,True

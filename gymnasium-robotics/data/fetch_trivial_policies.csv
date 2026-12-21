@@ -1,0 +1,9 @@
+env_id,policy,n,success_at_reset_pct,success_final_step_pct,success_any_step_pct
+FetchReach-v4,zero,300,1.67,2.33,2.33
+FetchReach-v4,random,300,1.67,1.33,20.33
+FetchPush-v4,zero,300,7.0,7.0,7.0
+FetchPush-v4,random,300,7.0,7.33,7.67
+FetchSlide-v4,zero,300,0.0,0.33,0.33
+FetchSlide-v4,random,300,0.0,0.33,1.0
+FetchPickAndPlace-v4,zero,300,3.67,3.67,3.67
+FetchPickAndPlace-v4,random,300,3.67,3.33,3.67

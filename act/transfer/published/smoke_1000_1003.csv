@@ -1,0 +1,4 @@
+seed,max_reward,success,first4,terminated_step,n4,final_reward,end_z_m,end_L1,end_L2,end_left,end_R1,end_R2,end_right,end_table,sum_reward_to_first4,secs
+1000,1,0,0,0,0,0,0.03072850272008672,0,0,0,0,0,0,1,69,131.79
+1001,4,1,230,230,161,4,0.27928921171953786,1,1,1,0,0,0,0,162,30.82
+1002,4,1,269,269,117,4,0.2886674917941691,1,1,1,0,0,0,0,192,35.53

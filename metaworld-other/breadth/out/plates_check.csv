@@ -1,0 +1,5 @@
+task,recording_8711_equals_saved_tape,distinct_recordings_8711_8715,distinct_live_action_sequences_100_layouts,live_seq_equals_saved_tape,live_flags_match_archive,projection_mismatches_vs_archive_replay_flags,projection_cells,steps_all_goals_qualify,max_goals_one_step,goals_qualify_at_step_500,last_step_any_goal_qualifies,max_live_vs_replay_path_diff_m,goal_box_extent_cm,max_goal_to_box_centre_cm,puck_at_best_step,max_goal_dist_at_best_step_cm
+plate-slide-side-v3,1,1,1,1,1,0,50000,54 55 56 57,100,0,83,4.864347924460333e-09,4.99 11.86 0.00,6.13,-0.2680 0.6055 0.0150,6.945
+plate-slide-back-v3,1,1,1,1,1,0,50000,,74,0,98,4.198464909066502e-09,19.94 0.00 0.00,9.972,0.0230 0.6246 0.0150,12.508
+plate-slide-back-side-v3,1,1,1,1,1,0,50000,,76,0,492,7.821007758090914e-09,19.94 0.00 0.00,9.972,0.0671 0.6020 0.0150,11.675
+plate-slide-v3,1,5,100,0,1,15266,50000,,0,0,0,0.14666786584676053,19.94 4.94 0.00,10.116,0.0000 0.6000 0.0150,30.877

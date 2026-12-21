@@ -1,0 +1,2647 @@
+task,joint,commanded,joint_after_step,credited,reward,site_displacement_m
+slide cabinet,slide_cabinet,0.0,-0.0,0,0.0,0.0005
+slide cabinet,slide_cabinet,0.001,0.001,0,0.0,0.0015
+slide cabinet,slide_cabinet,0.002,0.002,0,0.0,0.0025
+slide cabinet,slide_cabinet,0.003,0.003,0,0.0,0.0035
+slide cabinet,slide_cabinet,0.004,0.004,0,0.0,0.0045
+slide cabinet,slide_cabinet,0.005,0.005,0,0.0,0.0055
+slide cabinet,slide_cabinet,0.006,0.006,0,0.0,0.0065
+slide cabinet,slide_cabinet,0.007,0.007,0,0.0,0.0075
+slide cabinet,slide_cabinet,0.008,0.008,0,0.0,0.0085
+slide cabinet,slide_cabinet,0.009,0.009,0,0.0,0.0095
+slide cabinet,slide_cabinet,0.01,0.01,0,0.0,0.0105
+slide cabinet,slide_cabinet,0.011,0.011,0,0.0,0.0115
+slide cabinet,slide_cabinet,0.012,0.012,0,0.0,0.0125
+slide cabinet,slide_cabinet,0.013,0.013,0,0.0,0.0135
+slide cabinet,slide_cabinet,0.014,0.014,0,0.0,0.0145
+slide cabinet,slide_cabinet,0.015,0.015,0,0.0,0.0155
+slide cabinet,slide_cabinet,0.016,0.016,0,0.0,0.0165
+slide cabinet,slide_cabinet,0.017,0.017,0,0.0,0.0175
+slide cabinet,slide_cabinet,0.018,0.018,0,0.0,0.0185
+slide cabinet,slide_cabinet,0.019,0.019,0,0.0,0.0195
+slide cabinet,slide_cabinet,0.02,0.02,0,0.0,0.0205
+slide cabinet,slide_cabinet,0.021,0.021,0,0.0,0.0215
+slide cabinet,slide_cabinet,0.022,0.022,0,0.0,0.0225
+slide cabinet,slide_cabinet,0.023,0.023,0,0.0,0.0235
+slide cabinet,slide_cabinet,0.024,0.024,0,0.0,0.0245
+slide cabinet,slide_cabinet,0.025,0.025,0,0.0,0.0255
+slide cabinet,slide_cabinet,0.026,0.026,0,0.0,0.0265
+slide cabinet,slide_cabinet,0.027,0.027,0,0.0,0.0275
+slide cabinet,slide_cabinet,0.028,0.028,0,0.0,0.0285
+slide cabinet,slide_cabinet,0.029,0.029,0,0.0,0.0295
+slide cabinet,slide_cabinet,0.03,0.03,0,0.0,0.0305
+slide cabinet,slide_cabinet,0.031,0.031,0,0.0,0.0315
+slide cabinet,slide_cabinet,0.032,0.032,0,0.0,0.0325
+slide cabinet,slide_cabinet,0.033,0.033,0,0.0,0.0335
+slide cabinet,slide_cabinet,0.034,0.034,0,0.0,0.0345
+slide cabinet,slide_cabinet,0.035,0.035,0,0.0,0.0355
+slide cabinet,slide_cabinet,0.036,0.036,0,0.0,0.0365
+slide cabinet,slide_cabinet,0.037,0.037,0,0.0,0.0375
+slide cabinet,slide_cabinet,0.038,0.038,0,0.0,0.0385
+slide cabinet,slide_cabinet,0.039,0.039,0,0.0,0.0395
+slide cabinet,slide_cabinet,0.04,0.04,0,0.0,0.0405
+slide cabinet,slide_cabinet,0.041,0.041,0,0.0,0.0415
+slide cabinet,slide_cabinet,0.042,0.042,0,0.0,0.0425
+slide cabinet,slide_cabinet,0.043,0.043,0,0.0,0.0435
+slide cabinet,slide_cabinet,0.044,0.044,0,0.0,0.0445
+slide cabinet,slide_cabinet,0.045,0.045,0,0.0,0.0455
+slide cabinet,slide_cabinet,0.046,0.046,0,0.0,0.0465
+slide cabinet,slide_cabinet,0.047,0.047,0,0.0,0.0475
+slide cabinet,slide_cabinet,0.048,0.048,0,0.0,0.0485
+slide cabinet,slide_cabinet,0.049,0.049,0,0.0,0.0495
+slide cabinet,slide_cabinet,0.05,0.05,0,0.0,0.0505
+slide cabinet,slide_cabinet,0.051,0.051,0,0.0,0.0515
+slide cabinet,slide_cabinet,0.052,0.052,0,0.0,0.0525
+slide cabinet,slide_cabinet,0.053,0.053,0,0.0,0.0535
+slide cabinet,slide_cabinet,0.054,0.054,0,0.0,0.0545
+slide cabinet,slide_cabinet,0.055,0.055,0,0.0,0.0555
+slide cabinet,slide_cabinet,0.056,0.056,0,0.0,0.0565
+slide cabinet,slide_cabinet,0.057,0.057,0,0.0,0.0575
+slide cabinet,slide_cabinet,0.058,0.058,0,0.0,0.0585
+slide cabinet,slide_cabinet,0.059,0.059,0,0.0,0.0595
+slide cabinet,slide_cabinet,0.06,0.06,0,0.0,0.0605
+slide cabinet,slide_cabinet,0.061,0.061,0,0.0,0.0615
+slide cabinet,slide_cabinet,0.062,0.062,0,0.0,0.0625
+slide cabinet,slide_cabinet,0.063,0.063,0,0.0,0.0635
+slide cabinet,slide_cabinet,0.064,0.064,0,0.0,0.0645
+slide cabinet,slide_cabinet,0.065,0.065,0,0.0,0.0655
+slide cabinet,slide_cabinet,0.066,0.066,0,0.0,0.0665
+slide cabinet,slide_cabinet,0.067,0.067,0,0.0,0.0675
+slide cabinet,slide_cabinet,0.068,0.068,0,0.0,0.0685
+slide cabinet,slide_cabinet,0.069,0.069,0,0.0,0.0695
+slide cabinet,slide_cabinet,0.07,0.07,0,0.0,0.0705
+slide cabinet,slide_cabinet,0.071,0.071,1,1.0,0.0715
+slide cabinet,slide_cabinet,0.072,0.072,1,1.0,0.0725
+slide cabinet,slide_cabinet,0.073,0.073,1,1.0,0.0735
+slide cabinet,slide_cabinet,0.074,0.074,1,1.0,0.0745
+slide cabinet,slide_cabinet,0.075,0.075,1,1.0,0.0755
+slide cabinet,slide_cabinet,0.076,0.076,1,1.0,0.0765
+slide cabinet,slide_cabinet,0.077,0.077,1,1.0,0.0775
+slide cabinet,slide_cabinet,0.078,0.078,1,1.0,0.0785
+slide cabinet,slide_cabinet,0.079,0.079,1,1.0,0.0795
+slide cabinet,slide_cabinet,0.08,0.08,1,1.0,0.0805
+slide cabinet,slide_cabinet,0.081,0.081,1,1.0,0.0815
+slide cabinet,slide_cabinet,0.082,0.082,1,1.0,0.0825
+slide cabinet,slide_cabinet,0.083,0.083,1,1.0,0.0835
+slide cabinet,slide_cabinet,0.084,0.084,1,1.0,0.0845
+slide cabinet,slide_cabinet,0.085,0.085,1,1.0,0.0855
+slide cabinet,slide_cabinet,0.086,0.086,1,1.0,0.0865
+slide cabinet,slide_cabinet,0.087,0.087,1,1.0,0.0875
+slide cabinet,slide_cabinet,0.088,0.088,1,1.0,0.0885
+slide cabinet,slide_cabinet,0.089,0.089,1,1.0,0.0895
+slide cabinet,slide_cabinet,0.09,0.09,1,1.0,0.0905
+slide cabinet,slide_cabinet,0.091,0.091,1,1.0,0.0915
+slide cabinet,slide_cabinet,0.092,0.092,1,1.0,0.0925
+slide cabinet,slide_cabinet,0.093,0.093,1,1.0,0.0935
+slide cabinet,slide_cabinet,0.094,0.094,1,1.0,0.0945
+slide cabinet,slide_cabinet,0.095,0.095,1,1.0,0.0955
+slide cabinet,slide_cabinet,0.096,0.096,1,1.0,0.0965
+slide cabinet,slide_cabinet,0.097,0.097,1,1.0,0.0975
+slide cabinet,slide_cabinet,0.098,0.098,1,1.0,0.0985
+slide cabinet,slide_cabinet,0.099,0.099,1,1.0,0.0995
+slide cabinet,slide_cabinet,0.1,0.1,1,1.0,0.1005
+slide cabinet,slide_cabinet,0.101,0.101,1,1.0,0.1015
+slide cabinet,slide_cabinet,0.102,0.102,1,1.0,0.1025
+slide cabinet,slide_cabinet,0.103,0.103,1,1.0,0.1035
+slide cabinet,slide_cabinet,0.104,0.104,1,1.0,0.1045
+slide cabinet,slide_cabinet,0.105,0.105,1,1.0,0.1055
+slide cabinet,slide_cabinet,0.106,0.106,1,1.0,0.1065
+slide cabinet,slide_cabinet,0.107,0.107,1,1.0,0.1075
+slide cabinet,slide_cabinet,0.108,0.108,1,1.0,0.1085
+slide cabinet,slide_cabinet,0.109,0.109,1,1.0,0.1095
+slide cabinet,slide_cabinet,0.11,0.11,1,1.0,0.1105
+slide cabinet,slide_cabinet,0.111,0.111,1,1.0,0.1115
+slide cabinet,slide_cabinet,0.112,0.112,1,1.0,0.1125
+slide cabinet,slide_cabinet,0.113,0.113,1,1.0,0.1135
+slide cabinet,slide_cabinet,0.114,0.114,1,1.0,0.1145
+slide cabinet,slide_cabinet,0.115,0.115,1,1.0,0.1155
+slide cabinet,slide_cabinet,0.116,0.116,1,1.0,0.1165
+slide cabinet,slide_cabinet,0.117,0.117,1,1.0,0.1175
+slide cabinet,slide_cabinet,0.118,0.118,1,1.0,0.1185
+slide cabinet,slide_cabinet,0.119,0.119,1,1.0,0.1195
+slide cabinet,slide_cabinet,0.12,0.12,1,1.0,0.1205
+slide cabinet,slide_cabinet,0.121,0.121,1,1.0,0.1215
+slide cabinet,slide_cabinet,0.122,0.122,1,1.0,0.1225
+slide cabinet,slide_cabinet,0.123,0.123,1,1.0,0.1235
+slide cabinet,slide_cabinet,0.124,0.124,1,1.0,0.1245
+slide cabinet,slide_cabinet,0.125,0.125,1,1.0,0.1255
+slide cabinet,slide_cabinet,0.126,0.126,1,1.0,0.1265
+slide cabinet,slide_cabinet,0.127,0.127,1,1.0,0.1275
+slide cabinet,slide_cabinet,0.128,0.128,1,1.0,0.1285
+slide cabinet,slide_cabinet,0.129,0.129,1,1.0,0.1295
+slide cabinet,slide_cabinet,0.13,0.13,1,1.0,0.1305
+slide cabinet,slide_cabinet,0.131,0.131,1,1.0,0.1315
+slide cabinet,slide_cabinet,0.132,0.132,1,1.0,0.1325
+slide cabinet,slide_cabinet,0.133,0.133,1,1.0,0.1335
+slide cabinet,slide_cabinet,0.134,0.134,1,1.0,0.1345
+slide cabinet,slide_cabinet,0.135,0.135,1,1.0,0.1355
+slide cabinet,slide_cabinet,0.136,0.136,1,1.0,0.1365
+slide cabinet,slide_cabinet,0.137,0.137,1,1.0,0.1375
+slide cabinet,slide_cabinet,0.138,0.138,1,1.0,0.1385
+slide cabinet,slide_cabinet,0.139,0.139,1,1.0,0.1395
+slide cabinet,slide_cabinet,0.14,0.14,1,1.0,0.1405
+slide cabinet,slide_cabinet,0.141,0.141,1,1.0,0.1415
+slide cabinet,slide_cabinet,0.142,0.142,1,1.0,0.1425
+slide cabinet,slide_cabinet,0.143,0.143,1,1.0,0.1435
+slide cabinet,slide_cabinet,0.144,0.144,1,1.0,0.1445
+slide cabinet,slide_cabinet,0.145,0.145,1,1.0,0.1455
+slide cabinet,slide_cabinet,0.146,0.146,1,1.0,0.1465
+slide cabinet,slide_cabinet,0.147,0.147,1,1.0,0.1475
+slide cabinet,slide_cabinet,0.148,0.148,1,1.0,0.1485
+slide cabinet,slide_cabinet,0.149,0.149,1,1.0,0.1495
+slide cabinet,slide_cabinet,0.15,0.15,1,1.0,0.1505
+slide cabinet,slide_cabinet,0.151,0.151,1,1.0,0.1515
+slide cabinet,slide_cabinet,0.152,0.152,1,1.0,0.1525
+slide cabinet,slide_cabinet,0.153,0.153,1,1.0,0.1535
+slide cabinet,slide_cabinet,0.154,0.154,1,1.0,0.1545
+slide cabinet,slide_cabinet,0.155,0.155,1,1.0,0.1555
+slide cabinet,slide_cabinet,0.156,0.156,1,1.0,0.1565
+slide cabinet,slide_cabinet,0.157,0.157,1,1.0,0.1575
+slide cabinet,slide_cabinet,0.158,0.158,1,1.0,0.1585
+slide cabinet,slide_cabinet,0.159,0.159,1,1.0,0.1595
+slide cabinet,slide_cabinet,0.16,0.16,1,1.0,0.1605
+slide cabinet,slide_cabinet,0.161,0.161,1,1.0,0.1615
+slide cabinet,slide_cabinet,0.162,0.162,1,1.0,0.1625
+slide cabinet,slide_cabinet,0.163,0.163,1,1.0,0.1635
+slide cabinet,slide_cabinet,0.164,0.164,1,1.0,0.1645
+slide cabinet,slide_cabinet,0.165,0.165,1,1.0,0.1655
+slide cabinet,slide_cabinet,0.166,0.166,1,1.0,0.1665
+slide cabinet,slide_cabinet,0.167,0.167,1,1.0,0.1675
+slide cabinet,slide_cabinet,0.168,0.168,1,1.0,0.1685
+slide cabinet,slide_cabinet,0.169,0.169,1,1.0,0.1695
+slide cabinet,slide_cabinet,0.17,0.17,1,1.0,0.1705
+slide cabinet,slide_cabinet,0.171,0.171,1,1.0,0.1715
+slide cabinet,slide_cabinet,0.172,0.172,1,1.0,0.1725
+slide cabinet,slide_cabinet,0.173,0.173,1,1.0,0.1735
+slide cabinet,slide_cabinet,0.174,0.174,1,1.0,0.1745
+slide cabinet,slide_cabinet,0.175,0.175,1,1.0,0.1755
+slide cabinet,slide_cabinet,0.176,0.176,1,1.0,0.1765
+slide cabinet,slide_cabinet,0.177,0.177,1,1.0,0.1775
+slide cabinet,slide_cabinet,0.178,0.178,1,1.0,0.1785
+slide cabinet,slide_cabinet,0.179,0.179,1,1.0,0.1795
+slide cabinet,slide_cabinet,0.18,0.18,1,1.0,0.1805
+slide cabinet,slide_cabinet,0.181,0.181,1,1.0,0.1815
+slide cabinet,slide_cabinet,0.182,0.182,1,1.0,0.1825
+slide cabinet,slide_cabinet,0.183,0.183,1,1.0,0.1835
+slide cabinet,slide_cabinet,0.184,0.184,1,1.0,0.1845
+slide cabinet,slide_cabinet,0.185,0.185,1,1.0,0.1855
+slide cabinet,slide_cabinet,0.186,0.186,1,1.0,0.1865
+slide cabinet,slide_cabinet,0.187,0.187,1,1.0,0.1875
+slide cabinet,slide_cabinet,0.188,0.188,1,1.0,0.1885
+slide cabinet,slide_cabinet,0.189,0.189,1,1.0,0.1895
+slide cabinet,slide_cabinet,0.19,0.19,1,1.0,0.1905
+slide cabinet,slide_cabinet,0.191,0.191,1,1.0,0.1915
+slide cabinet,slide_cabinet,0.192,0.192,1,1.0,0.1925
+slide cabinet,slide_cabinet,0.193,0.193,1,1.0,0.1935
+slide cabinet,slide_cabinet,0.194,0.194,1,1.0,0.1945
+slide cabinet,slide_cabinet,0.195,0.195,1,1.0,0.1955
+slide cabinet,slide_cabinet,0.196,0.196,1,1.0,0.1965
+slide cabinet,slide_cabinet,0.197,0.197,1,1.0,0.1975
+slide cabinet,slide_cabinet,0.198,0.198,1,1.0,0.1985
+slide cabinet,slide_cabinet,0.199,0.199,1,1.0,0.1995
+slide cabinet,slide_cabinet,0.2,0.2,1,1.0,0.2005
+slide cabinet,slide_cabinet,0.201,0.201,1,1.0,0.2015
+slide cabinet,slide_cabinet,0.202,0.202,1,1.0,0.2025
+slide cabinet,slide_cabinet,0.203,0.203,1,1.0,0.2035
+slide cabinet,slide_cabinet,0.204,0.204,1,1.0,0.2045
+slide cabinet,slide_cabinet,0.205,0.205,1,1.0,0.2055
+slide cabinet,slide_cabinet,0.206,0.206,1,1.0,0.2065
+slide cabinet,slide_cabinet,0.207,0.207,1,1.0,0.2075
+slide cabinet,slide_cabinet,0.208,0.208,1,1.0,0.2085
+slide cabinet,slide_cabinet,0.209,0.209,1,1.0,0.2095
+slide cabinet,slide_cabinet,0.21,0.21,1,1.0,0.2105
+slide cabinet,slide_cabinet,0.211,0.211,1,1.0,0.2115
+slide cabinet,slide_cabinet,0.212,0.212,1,1.0,0.2125
+slide cabinet,slide_cabinet,0.213,0.213,1,1.0,0.2135
+slide cabinet,slide_cabinet,0.214,0.214,1,1.0,0.2145
+slide cabinet,slide_cabinet,0.215,0.215,1,1.0,0.2155
+slide cabinet,slide_cabinet,0.216,0.216,1,1.0,0.2165
+slide cabinet,slide_cabinet,0.217,0.217,1,1.0,0.2175
+slide cabinet,slide_cabinet,0.218,0.218,1,1.0,0.2185
+slide cabinet,slide_cabinet,0.219,0.219,1,1.0,0.2195
+slide cabinet,slide_cabinet,0.22,0.22,1,1.0,0.2205
+slide cabinet,slide_cabinet,0.221,0.221,1,1.0,0.2215
+slide cabinet,slide_cabinet,0.222,0.222,1,1.0,0.2225
+slide cabinet,slide_cabinet,0.223,0.223,1,1.0,0.2235
+slide cabinet,slide_cabinet,0.224,0.224,1,1.0,0.2245
+slide cabinet,slide_cabinet,0.225,0.225,1,1.0,0.2255
+slide cabinet,slide_cabinet,0.226,0.226,1,1.0,0.2265
+slide cabinet,slide_cabinet,0.227,0.227,1,1.0,0.2275
+slide cabinet,slide_cabinet,0.228,0.228,1,1.0,0.2285
+slide cabinet,slide_cabinet,0.229,0.229,1,1.0,0.2295
+slide cabinet,slide_cabinet,0.23,0.23,1,1.0,0.2305
+slide cabinet,slide_cabinet,0.231,0.231,1,1.0,0.2315
+slide cabinet,slide_cabinet,0.232,0.232,1,1.0,0.2325
+slide cabinet,slide_cabinet,0.233,0.233,1,1.0,0.2335
+slide cabinet,slide_cabinet,0.234,0.234,1,1.0,0.2345
+slide cabinet,slide_cabinet,0.235,0.235,1,1.0,0.2355
+slide cabinet,slide_cabinet,0.236,0.236,1,1.0,0.2365
+slide cabinet,slide_cabinet,0.237,0.237,1,1.0,0.2375
+slide cabinet,slide_cabinet,0.238,0.238,1,1.0,0.2385
+slide cabinet,slide_cabinet,0.239,0.239,1,1.0,0.2395
+slide cabinet,slide_cabinet,0.24,0.24,1,1.0,0.2405
+slide cabinet,slide_cabinet,0.241,0.241,1,1.0,0.2415
+slide cabinet,slide_cabinet,0.242,0.242,1,1.0,0.2425
+slide cabinet,slide_cabinet,0.243,0.243,1,1.0,0.2435
+slide cabinet,slide_cabinet,0.244,0.244,1,1.0,0.2445
+slide cabinet,slide_cabinet,0.245,0.245,1,1.0,0.2455
+slide cabinet,slide_cabinet,0.246,0.246,1,1.0,0.2465
+slide cabinet,slide_cabinet,0.247,0.247,1,1.0,0.2475
+slide cabinet,slide_cabinet,0.248,0.248,1,1.0,0.2485
+slide cabinet,slide_cabinet,0.249,0.249,1,1.0,0.2495
+slide cabinet,slide_cabinet,0.25,0.25,1,1.0,0.2505
+slide cabinet,slide_cabinet,0.251,0.251,1,1.0,0.2515
+slide cabinet,slide_cabinet,0.252,0.252,1,1.0,0.2525
+slide cabinet,slide_cabinet,0.253,0.253,1,1.0,0.2535
+slide cabinet,slide_cabinet,0.254,0.254,1,1.0,0.2545
+slide cabinet,slide_cabinet,0.255,0.255,1,1.0,0.2555
+slide cabinet,slide_cabinet,0.256,0.256,1,1.0,0.2565
+slide cabinet,slide_cabinet,0.257,0.257,1,1.0,0.2575
+slide cabinet,slide_cabinet,0.258,0.258,1,1.0,0.2585
+slide cabinet,slide_cabinet,0.259,0.259,1,1.0,0.2595
+slide cabinet,slide_cabinet,0.26,0.26,1,1.0,0.2605
+slide cabinet,slide_cabinet,0.261,0.261,1,1.0,0.2615
+slide cabinet,slide_cabinet,0.262,0.262,1,1.0,0.2625
+slide cabinet,slide_cabinet,0.263,0.263,1,1.0,0.2635
+slide cabinet,slide_cabinet,0.264,0.264,1,1.0,0.2645
+slide cabinet,slide_cabinet,0.265,0.265,1,1.0,0.2655
+slide cabinet,slide_cabinet,0.266,0.266,1,1.0,0.2665
+slide cabinet,slide_cabinet,0.267,0.267,1,1.0,0.2675
+slide cabinet,slide_cabinet,0.268,0.268,1,1.0,0.2685
+slide cabinet,slide_cabinet,0.269,0.269,1,1.0,0.2695
+slide cabinet,slide_cabinet,0.27,0.27,1,1.0,0.2705
+slide cabinet,slide_cabinet,0.271,0.271,1,1.0,0.2715
+slide cabinet,slide_cabinet,0.272,0.272,1,1.0,0.2725
+slide cabinet,slide_cabinet,0.273,0.273,1,1.0,0.2735
+slide cabinet,slide_cabinet,0.274,0.274,1,1.0,0.2745
+slide cabinet,slide_cabinet,0.275,0.275,1,1.0,0.2755
+slide cabinet,slide_cabinet,0.276,0.276,1,1.0,0.2765
+slide cabinet,slide_cabinet,0.277,0.277,1,1.0,0.2775
+slide cabinet,slide_cabinet,0.278,0.278,1,1.0,0.2785
+slide cabinet,slide_cabinet,0.279,0.279,1,1.0,0.2795
+slide cabinet,slide_cabinet,0.28,0.28,1,1.0,0.2805
+slide cabinet,slide_cabinet,0.281,0.281,1,1.0,0.2815
+slide cabinet,slide_cabinet,0.282,0.282,1,1.0,0.2825
+slide cabinet,slide_cabinet,0.283,0.283,1,1.0,0.2835
+slide cabinet,slide_cabinet,0.284,0.284,1,1.0,0.2845
+slide cabinet,slide_cabinet,0.285,0.285,1,1.0,0.2855
+slide cabinet,slide_cabinet,0.286,0.286,1,1.0,0.2865
+slide cabinet,slide_cabinet,0.287,0.287,1,1.0,0.2875
+slide cabinet,slide_cabinet,0.288,0.288,1,1.0,0.2885
+slide cabinet,slide_cabinet,0.289,0.289,1,1.0,0.2895
+slide cabinet,slide_cabinet,0.29,0.29,1,1.0,0.2905
+slide cabinet,slide_cabinet,0.291,0.291,1,1.0,0.2915
+slide cabinet,slide_cabinet,0.292,0.292,1,1.0,0.2925
+slide cabinet,slide_cabinet,0.293,0.293,1,1.0,0.2935
+slide cabinet,slide_cabinet,0.294,0.294,1,1.0,0.2945
+slide cabinet,slide_cabinet,0.295,0.295,1,1.0,0.2955
+slide cabinet,slide_cabinet,0.296,0.296,1,1.0,0.2965
+slide cabinet,slide_cabinet,0.297,0.297,1,1.0,0.2975
+slide cabinet,slide_cabinet,0.298,0.298,1,1.0,0.2985
+slide cabinet,slide_cabinet,0.299,0.299,1,1.0,0.2995
+slide cabinet,slide_cabinet,0.3,0.3,1,1.0,0.3005
+slide cabinet,slide_cabinet,0.301,0.301,1,1.0,0.3015
+slide cabinet,slide_cabinet,0.302,0.302,1,1.0,0.3025
+slide cabinet,slide_cabinet,0.303,0.303,1,1.0,0.3035
+slide cabinet,slide_cabinet,0.304,0.304,1,1.0,0.3045
+slide cabinet,slide_cabinet,0.305,0.305,1,1.0,0.3055
+slide cabinet,slide_cabinet,0.306,0.306,1,1.0,0.3065
+slide cabinet,slide_cabinet,0.307,0.307,1,1.0,0.3075
+slide cabinet,slide_cabinet,0.308,0.308,1,1.0,0.3085
+slide cabinet,slide_cabinet,0.309,0.309,1,1.0,0.3095
+slide cabinet,slide_cabinet,0.31,0.31,1,1.0,0.3105
+slide cabinet,slide_cabinet,0.311,0.311,1,1.0,0.3115
+slide cabinet,slide_cabinet,0.312,0.312,1,1.0,0.3125
+slide cabinet,slide_cabinet,0.313,0.313,1,1.0,0.3135
+slide cabinet,slide_cabinet,0.314,0.314,1,1.0,0.3145
+slide cabinet,slide_cabinet,0.315,0.315,1,1.0,0.3155
+slide cabinet,slide_cabinet,0.316,0.316,1,1.0,0.3165
+slide cabinet,slide_cabinet,0.317,0.317,1,1.0,0.3175
+slide cabinet,slide_cabinet,0.318,0.318,1,1.0,0.3185
+slide cabinet,slide_cabinet,0.319,0.319,1,1.0,0.3195
+slide cabinet,slide_cabinet,0.32,0.32,1,1.0,0.3205
+slide cabinet,slide_cabinet,0.321,0.321,1,1.0,0.3215
+slide cabinet,slide_cabinet,0.322,0.322,1,1.0,0.3225
+slide cabinet,slide_cabinet,0.323,0.323,1,1.0,0.3235
+slide cabinet,slide_cabinet,0.324,0.324,1,1.0,0.3245
+slide cabinet,slide_cabinet,0.325,0.325,1,1.0,0.3255
+slide cabinet,slide_cabinet,0.326,0.326,1,1.0,0.3265
+slide cabinet,slide_cabinet,0.327,0.327,1,1.0,0.3275
+slide cabinet,slide_cabinet,0.328,0.328,1,1.0,0.3285
+slide cabinet,slide_cabinet,0.329,0.329,1,1.0,0.3295
+slide cabinet,slide_cabinet,0.33,0.33,1,1.0,0.3305
+slide cabinet,slide_cabinet,0.331,0.331,1,1.0,0.3315
+slide cabinet,slide_cabinet,0.332,0.332,1,1.0,0.3325
+slide cabinet,slide_cabinet,0.333,0.333,1,1.0,0.3335
+slide cabinet,slide_cabinet,0.334,0.334,1,1.0,0.3345
+slide cabinet,slide_cabinet,0.335,0.335,1,1.0,0.3355
+slide cabinet,slide_cabinet,0.336,0.336,1,1.0,0.3365
+slide cabinet,slide_cabinet,0.337,0.337,1,1.0,0.3375
+slide cabinet,slide_cabinet,0.338,0.338,1,1.0,0.3385
+slide cabinet,slide_cabinet,0.339,0.339,1,1.0,0.3395
+slide cabinet,slide_cabinet,0.34,0.34,1,1.0,0.3405
+slide cabinet,slide_cabinet,0.341,0.341,1,1.0,0.3415
+slide cabinet,slide_cabinet,0.342,0.342,1,1.0,0.3425
+slide cabinet,slide_cabinet,0.343,0.343,1,1.0,0.3435
+slide cabinet,slide_cabinet,0.344,0.344,1,1.0,0.3445
+slide cabinet,slide_cabinet,0.345,0.345,1,1.0,0.3455
+slide cabinet,slide_cabinet,0.346,0.346,1,1.0,0.3465
+slide cabinet,slide_cabinet,0.347,0.347,1,1.0,0.3475
+slide cabinet,slide_cabinet,0.348,0.348,1,1.0,0.3485
+slide cabinet,slide_cabinet,0.349,0.349,1,1.0,0.3495
+slide cabinet,slide_cabinet,0.35,0.35,1,1.0,0.3505
+slide cabinet,slide_cabinet,0.351,0.351,1,1.0,0.3515
+slide cabinet,slide_cabinet,0.352,0.352,1,1.0,0.3525
+slide cabinet,slide_cabinet,0.353,0.353,1,1.0,0.3535
+slide cabinet,slide_cabinet,0.354,0.354,1,1.0,0.3545
+slide cabinet,slide_cabinet,0.355,0.355,1,1.0,0.3555
+slide cabinet,slide_cabinet,0.356,0.356,1,1.0,0.3565
+slide cabinet,slide_cabinet,0.357,0.357,1,1.0,0.3575
+slide cabinet,slide_cabinet,0.358,0.358,1,1.0,0.3585
+slide cabinet,slide_cabinet,0.359,0.359,1,1.0,0.3595
+slide cabinet,slide_cabinet,0.36,0.36,1,1.0,0.3605
+slide cabinet,slide_cabinet,0.361,0.361,1,1.0,0.3615
+slide cabinet,slide_cabinet,0.362,0.362,1,1.0,0.3625
+slide cabinet,slide_cabinet,0.363,0.363,1,1.0,0.3635
+slide cabinet,slide_cabinet,0.364,0.364,1,1.0,0.3645
+slide cabinet,slide_cabinet,0.365,0.365,1,1.0,0.3655
+slide cabinet,slide_cabinet,0.366,0.366,1,1.0,0.3665
+slide cabinet,slide_cabinet,0.367,0.367,1,1.0,0.3675
+slide cabinet,slide_cabinet,0.368,0.368,1,1.0,0.3685
+slide cabinet,slide_cabinet,0.369,0.369,1,1.0,0.3695
+slide cabinet,slide_cabinet,0.37,0.37,1,1.0,0.3705
+slide cabinet,slide_cabinet,0.371,0.371,1,1.0,0.3715
+slide cabinet,slide_cabinet,0.372,0.372,1,1.0,0.3725
+slide cabinet,slide_cabinet,0.373,0.373,1,1.0,0.3735
+slide cabinet,slide_cabinet,0.374,0.374,1,1.0,0.3745
+slide cabinet,slide_cabinet,0.375,0.375,1,1.0,0.3755
+slide cabinet,slide_cabinet,0.376,0.376,1,1.0,0.3765
+slide cabinet,slide_cabinet,0.377,0.377,1,1.0,0.3775
+slide cabinet,slide_cabinet,0.378,0.378,1,1.0,0.3785
+slide cabinet,slide_cabinet,0.379,0.379,1,1.0,0.3795
+slide cabinet,slide_cabinet,0.38,0.38,1,1.0,0.3805
+slide cabinet,slide_cabinet,0.381,0.381,1,1.0,0.3815
+slide cabinet,slide_cabinet,0.382,0.382,1,1.0,0.3825
+slide cabinet,slide_cabinet,0.383,0.383,1,1.0,0.3835
+slide cabinet,slide_cabinet,0.384,0.384,1,1.0,0.3845
+slide cabinet,slide_cabinet,0.385,0.385,1,1.0,0.3855
+slide cabinet,slide_cabinet,0.386,0.386,1,1.0,0.3865
+slide cabinet,slide_cabinet,0.387,0.387,1,1.0,0.3875
+slide cabinet,slide_cabinet,0.388,0.388,1,1.0,0.3885
+slide cabinet,slide_cabinet,0.389,0.389,1,1.0,0.3895
+slide cabinet,slide_cabinet,0.39,0.39,1,1.0,0.3905
+slide cabinet,slide_cabinet,0.391,0.391,1,1.0,0.3915
+slide cabinet,slide_cabinet,0.392,0.392,1,1.0,0.3925
+slide cabinet,slide_cabinet,0.393,0.393,1,1.0,0.3935
+slide cabinet,slide_cabinet,0.394,0.394,1,1.0,0.3945
+slide cabinet,slide_cabinet,0.395,0.395,1,1.0,0.3955
+slide cabinet,slide_cabinet,0.396,0.396,1,1.0,0.3965
+slide cabinet,slide_cabinet,0.397,0.397,1,1.0,0.3975
+slide cabinet,slide_cabinet,0.398,0.398,1,1.0,0.3985
+slide cabinet,slide_cabinet,0.399,0.399,1,1.0,0.3995
+slide cabinet,slide_cabinet,0.4,0.4,1,1.0,0.4005
+slide cabinet,slide_cabinet,0.401,0.401,1,1.0,0.4015
+slide cabinet,slide_cabinet,0.402,0.402,1,1.0,0.4025
+slide cabinet,slide_cabinet,0.403,0.403,1,1.0,0.4035
+slide cabinet,slide_cabinet,0.404,0.404,1,1.0,0.4045
+slide cabinet,slide_cabinet,0.405,0.405,1,1.0,0.4055
+slide cabinet,slide_cabinet,0.406,0.406,1,1.0,0.4065
+slide cabinet,slide_cabinet,0.407,0.407,1,1.0,0.4075
+slide cabinet,slide_cabinet,0.408,0.408,1,1.0,0.4085
+slide cabinet,slide_cabinet,0.409,0.409,1,1.0,0.4095
+slide cabinet,slide_cabinet,0.41,0.41,1,1.0,0.4105
+slide cabinet,slide_cabinet,0.411,0.411,1,1.0,0.4115
+slide cabinet,slide_cabinet,0.412,0.412,1,1.0,0.4125
+slide cabinet,slide_cabinet,0.413,0.413,1,1.0,0.4135
+slide cabinet,slide_cabinet,0.414,0.414,1,1.0,0.4145
+slide cabinet,slide_cabinet,0.415,0.415,1,1.0,0.4155
+slide cabinet,slide_cabinet,0.416,0.416,1,1.0,0.4165
+slide cabinet,slide_cabinet,0.417,0.417,1,1.0,0.4175
+slide cabinet,slide_cabinet,0.418,0.418,1,1.0,0.4185
+slide cabinet,slide_cabinet,0.419,0.419,1,1.0,0.4195
+slide cabinet,slide_cabinet,0.42,0.42,1,1.0,0.4205
+slide cabinet,slide_cabinet,0.421,0.421,1,1.0,0.4215
+slide cabinet,slide_cabinet,0.422,0.422,1,1.0,0.4225
+slide cabinet,slide_cabinet,0.423,0.423,1,1.0,0.4235
+slide cabinet,slide_cabinet,0.424,0.424,1,1.0,0.4245
+slide cabinet,slide_cabinet,0.425,0.425,1,1.0,0.4255
+slide cabinet,slide_cabinet,0.426,0.426,1,1.0,0.4265
+slide cabinet,slide_cabinet,0.427,0.427,1,1.0,0.4275
+slide cabinet,slide_cabinet,0.428,0.428,1,1.0,0.4285
+slide cabinet,slide_cabinet,0.429,0.429,1,1.0,0.4295
+slide cabinet,slide_cabinet,0.43,0.43,1,1.0,0.4305
+slide cabinet,slide_cabinet,0.431,0.431,1,1.0,0.4315
+slide cabinet,slide_cabinet,0.432,0.432,1,1.0,0.4325
+slide cabinet,slide_cabinet,0.433,0.433,1,1.0,0.4335
+slide cabinet,slide_cabinet,0.434,0.434,1,1.0,0.4345
+slide cabinet,slide_cabinet,0.435,0.435,1,1.0,0.4355
+slide cabinet,slide_cabinet,0.436,0.436,1,1.0,0.4365
+slide cabinet,slide_cabinet,0.437,0.437,1,1.0,0.4375
+slide cabinet,slide_cabinet,0.438,0.438,1,1.0,0.4385
+slide cabinet,slide_cabinet,0.439,0.439,1,1.0,0.4395
+slide cabinet,slide_cabinet,0.44,0.44,1,1.0,0.4405
+microwave,microwave,-2.094,-2.094,0,0.0,0.8439
+microwave,microwave,-2.08924,-2.08924,0,0.0,0.8427
+microwave,microwave,-2.08448,-2.08448,0,0.0,0.8416
+microwave,microwave,-2.07972,-2.07972,0,0.0,0.8404
+microwave,microwave,-2.07496,-2.07496,0,0.0,0.8392
+microwave,microwave,-2.0702,-2.0702,0,0.0,0.838
+microwave,microwave,-2.06545,-2.06545,0,0.0,0.8369
+microwave,microwave,-2.06069,-2.06069,0,0.0,0.8357
+microwave,microwave,-2.05593,-2.05593,0,0.0,0.8345
+microwave,microwave,-2.05117,-2.05117,0,0.0,0.8333
+microwave,microwave,-2.04641,-2.04641,0,0.0,0.8321
+microwave,microwave,-2.04165,-2.04165,0,0.0,0.8309
+microwave,microwave,-2.03689,-2.03689,0,0.0,0.8296
+microwave,microwave,-2.03213,-2.03213,0,0.0,0.8284
+microwave,microwave,-2.02737,-2.02737,0,0.0,0.8272
+microwave,microwave,-2.02261,-2.02261,0,0.0,0.826
+microwave,microwave,-2.01785,-2.01785,0,0.0,0.8247
+microwave,microwave,-2.0131,-2.0131,0,0.0,0.8235
+microwave,microwave,-2.00834,-2.00834,0,0.0,0.8223
+microwave,microwave,-2.00358,-2.00358,0,0.0,0.821
+microwave,microwave,-1.99882,-1.99882,0,0.0,0.8198
+microwave,microwave,-1.99406,-1.99406,0,0.0,0.8185
+microwave,microwave,-1.9893,-1.9893,0,0.0,0.8173
+microwave,microwave,-1.98454,-1.98454,0,0.0,0.816
+microwave,microwave,-1.97978,-1.97978,0,0.0,0.8147
+microwave,microwave,-1.97502,-1.97502,0,0.0,0.8135
+microwave,microwave,-1.97026,-1.97026,0,0.0,0.8122
+microwave,microwave,-1.9655,-1.9655,0,0.0,0.8109
+microwave,microwave,-1.96075,-1.96075,0,0.0,0.8096
+microwave,microwave,-1.95599,-1.95599,0,0.0,0.8083
+microwave,microwave,-1.95123,-1.95123,0,0.0,0.807
+microwave,microwave,-1.94647,-1.94647,0,0.0,0.8057
+microwave,microwave,-1.94171,-1.94171,0,0.0,0.8044
+microwave,microwave,-1.93695,-1.93695,0,0.0,0.8031
+microwave,microwave,-1.93219,-1.93219,0,0.0,0.8018
+microwave,microwave,-1.92743,-1.92743,0,0.0,0.8005
+microwave,microwave,-1.92267,-1.92267,0,0.0,0.7991
+microwave,microwave,-1.91791,-1.91791,0,0.0,0.7978
+microwave,microwave,-1.91315,-1.91315,0,0.0,0.7965
+microwave,microwave,-1.9084,-1.9084,0,0.0,0.7951
+microwave,microwave,-1.90364,-1.90364,0,0.0,0.7938
+microwave,microwave,-1.89888,-1.89888,0,0.0,0.7925
+microwave,microwave,-1.89412,-1.89412,0,0.0,0.7911
+microwave,microwave,-1.88936,-1.88936,0,0.0,0.7897
+microwave,microwave,-1.8846,-1.8846,0,0.0,0.7884
+microwave,microwave,-1.87984,-1.87984,0,0.0,0.787
+microwave,microwave,-1.87508,-1.87508,0,0.0,0.7857
+microwave,microwave,-1.87032,-1.87032,0,0.0,0.7843
+microwave,microwave,-1.86556,-1.86556,0,0.0,0.7829
+microwave,microwave,-1.8608,-1.8608,0,0.0,0.7815
+microwave,microwave,-1.85605,-1.85605,0,0.0,0.7801
+microwave,microwave,-1.85129,-1.85129,0,0.0,0.7787
+microwave,microwave,-1.84653,-1.84653,0,0.0,0.7774
+microwave,microwave,-1.84177,-1.84177,0,0.0,0.776
+microwave,microwave,-1.83701,-1.83701,0,0.0,0.7745
+microwave,microwave,-1.83225,-1.83225,0,0.0,0.7731
+microwave,microwave,-1.82749,-1.82749,0,0.0,0.7717
+microwave,microwave,-1.82273,-1.82273,0,0.0,0.7703
+microwave,microwave,-1.81797,-1.81797,0,0.0,0.7689
+microwave,microwave,-1.81321,-1.81321,0,0.0,0.7675
+microwave,microwave,-1.80845,-1.80845,0,0.0,0.766
+microwave,microwave,-1.8037,-1.8037,0,0.0,0.7646
+microwave,microwave,-1.79894,-1.79894,0,0.0,0.7632
+microwave,microwave,-1.79418,-1.79418,0,0.0,0.7617
+microwave,microwave,-1.78942,-1.78942,0,0.0,0.7603
+microwave,microwave,-1.78466,-1.78466,0,0.0,0.7588
+microwave,microwave,-1.7799,-1.7799,0,0.0,0.7574
+microwave,microwave,-1.77514,-1.77514,0,0.0,0.7559
+microwave,microwave,-1.77038,-1.77038,0,0.0,0.7544
+microwave,microwave,-1.76562,-1.76562,0,0.0,0.753
+microwave,microwave,-1.76086,-1.76086,0,0.0,0.7515
+microwave,microwave,-1.7561,-1.7561,0,0.0,0.75
+microwave,microwave,-1.75135,-1.75135,0,0.0,0.7485
+microwave,microwave,-1.74659,-1.74659,0,0.0,0.747
+microwave,microwave,-1.74183,-1.74183,0,0.0,0.7456
+microwave,microwave,-1.73707,-1.73707,0,0.0,0.7441
+microwave,microwave,-1.73231,-1.73231,0,0.0,0.7426
+microwave,microwave,-1.72755,-1.72755,0,0.0,0.7411
+microwave,microwave,-1.72279,-1.72279,0,0.0,0.7396
+microwave,microwave,-1.71803,-1.71803,0,0.0,0.738
+microwave,microwave,-1.71327,-1.71327,0,0.0,0.7365
+microwave,microwave,-1.70851,-1.70851,0,0.0,0.735
+microwave,microwave,-1.70375,-1.70375,0,0.0,0.7335
+microwave,microwave,-1.699,-1.699,0,0.0,0.732
+microwave,microwave,-1.69424,-1.69424,0,0.0,0.7304
+microwave,microwave,-1.68948,-1.68948,0,0.0,0.7289
+microwave,microwave,-1.68472,-1.68472,0,0.0,0.7273
+microwave,microwave,-1.67996,-1.67996,0,0.0,0.7258
+microwave,microwave,-1.6752,-1.6752,0,0.0,0.7243
+microwave,microwave,-1.67044,-1.67044,0,0.0,0.7227
+microwave,microwave,-1.66568,-1.66568,0,0.0,0.7211
+microwave,microwave,-1.66092,-1.66092,0,0.0,0.7196
+microwave,microwave,-1.65616,-1.65616,0,0.0,0.718
+microwave,microwave,-1.6514,-1.6514,0,0.0,0.7165
+microwave,microwave,-1.64665,-1.64665,0,0.0,0.7149
+microwave,microwave,-1.64189,-1.64189,0,0.0,0.7133
+microwave,microwave,-1.63713,-1.63713,0,0.0,0.7117
+microwave,microwave,-1.63237,-1.63237,0,0.0,0.7101
+microwave,microwave,-1.62761,-1.62761,0,0.0,0.7085
+microwave,microwave,-1.62285,-1.62285,0,0.0,0.707
+microwave,microwave,-1.61809,-1.61809,0,0.0,0.7054
+microwave,microwave,-1.61333,-1.61333,0,0.0,0.7038
+microwave,microwave,-1.60857,-1.60857,0,0.0,0.7021
+microwave,microwave,-1.60381,-1.60381,0,0.0,0.7005
+microwave,microwave,-1.59905,-1.59905,0,0.0,0.6989
+microwave,microwave,-1.5943,-1.5943,0,0.0,0.6973
+microwave,microwave,-1.58954,-1.58954,0,0.0,0.6957
+microwave,microwave,-1.58478,-1.58478,0,0.0,0.6941
+microwave,microwave,-1.58002,-1.58002,0,0.0,0.6924
+microwave,microwave,-1.57526,-1.57526,0,0.0,0.6908
+microwave,microwave,-1.5705,-1.5705,0,0.0,0.6892
+microwave,microwave,-1.56574,-1.56574,0,0.0,0.6875
+microwave,microwave,-1.56098,-1.56098,0,0.0,0.6859
+microwave,microwave,-1.55622,-1.55622,0,0.0,0.6842
+microwave,microwave,-1.55146,-1.55146,0,0.0,0.6826
+microwave,microwave,-1.5467,-1.5467,0,0.0,0.6809
+microwave,microwave,-1.54195,-1.54195,0,0.0,0.6793
+microwave,microwave,-1.53719,-1.53719,0,0.0,0.6776
+microwave,microwave,-1.53243,-1.53243,0,0.0,0.6759
+microwave,microwave,-1.52767,-1.52767,0,0.0,0.6743
+microwave,microwave,-1.52291,-1.52291,0,0.0,0.6726
+microwave,microwave,-1.51815,-1.51815,0,0.0,0.6709
+microwave,microwave,-1.51339,-1.51339,0,0.0,0.6692
+microwave,microwave,-1.50863,-1.50863,0,0.0,0.6675
+microwave,microwave,-1.50387,-1.50387,0,0.0,0.6658
+microwave,microwave,-1.49911,-1.49911,0,0.0,0.6642
+microwave,microwave,-1.49435,-1.49435,0,0.0,0.6625
+microwave,microwave,-1.4896,-1.4896,0,0.0,0.6608
+microwave,microwave,-1.48484,-1.48484,0,0.0,0.659
+microwave,microwave,-1.48008,-1.48008,0,0.0,0.6573
+microwave,microwave,-1.47532,-1.47532,0,0.0,0.6556
+microwave,microwave,-1.47056,-1.47056,0,0.0,0.6539
+microwave,microwave,-1.4658,-1.4658,0,0.0,0.6522
+microwave,microwave,-1.46104,-1.46104,0,0.0,0.6505
+microwave,microwave,-1.45628,-1.45628,0,0.0,0.6487
+microwave,microwave,-1.45152,-1.45152,0,0.0,0.647
+microwave,microwave,-1.44676,-1.44676,0,0.0,0.6453
+microwave,microwave,-1.442,-1.442,0,0.0,0.6435
+microwave,microwave,-1.43725,-1.43725,0,0.0,0.6418
+microwave,microwave,-1.43249,-1.43249,0,0.0,0.64
+microwave,microwave,-1.42773,-1.42773,0,0.0,0.6383
+microwave,microwave,-1.42297,-1.42297,0,0.0,0.6365
+microwave,microwave,-1.41821,-1.41821,0,0.0,0.6348
+microwave,microwave,-1.41345,-1.41345,0,0.0,0.633
+microwave,microwave,-1.40869,-1.40869,0,0.0,0.6313
+microwave,microwave,-1.40393,-1.40393,0,0.0,0.6295
+microwave,microwave,-1.39917,-1.39917,0,0.0,0.6277
+microwave,microwave,-1.39441,-1.39441,0,0.0,0.6259
+microwave,microwave,-1.38965,-1.38965,0,0.0,0.6242
+microwave,microwave,-1.3849,-1.3849,0,0.0,0.6224
+microwave,microwave,-1.38014,-1.38014,0,0.0,0.6206
+microwave,microwave,-1.37538,-1.37538,0,0.0,0.6188
+microwave,microwave,-1.37062,-1.37062,0,0.0,0.617
+microwave,microwave,-1.36586,-1.36586,0,0.0,0.6152
+microwave,microwave,-1.3611,-1.3611,0,0.0,0.6134
+microwave,microwave,-1.35634,-1.35634,0,0.0,0.6116
+microwave,microwave,-1.35158,-1.35158,0,0.0,0.6098
+microwave,microwave,-1.34682,-1.34682,0,0.0,0.608
+microwave,microwave,-1.34206,-1.34206,0,0.0,0.6062
+microwave,microwave,-1.3373,-1.3373,0,0.0,0.6044
+microwave,microwave,-1.33255,-1.33255,0,0.0,0.6026
+microwave,microwave,-1.32779,-1.32779,0,0.0,0.6007
+microwave,microwave,-1.32303,-1.32303,0,0.0,0.5989
+microwave,microwave,-1.31827,-1.31827,0,0.0,0.5971
+microwave,microwave,-1.31351,-1.31351,0,0.0,0.5952
+microwave,microwave,-1.30875,-1.30875,0,0.0,0.5934
+microwave,microwave,-1.30399,-1.30399,0,0.0,0.5916
+microwave,microwave,-1.29923,-1.29923,0,0.0,0.5897
+microwave,microwave,-1.29447,-1.29447,0,0.0,0.5879
+microwave,microwave,-1.28971,-1.28971,0,0.0,0.586
+microwave,microwave,-1.28495,-1.28495,0,0.0,0.5842
+microwave,microwave,-1.2802,-1.2802,0,0.0,0.5823
+microwave,microwave,-1.27544,-1.27544,0,0.0,0.5805
+microwave,microwave,-1.27068,-1.27068,0,0.0,0.5786
+microwave,microwave,-1.26592,-1.26592,0,0.0,0.5767
+microwave,microwave,-1.26116,-1.26116,0,0.0,0.5749
+microwave,microwave,-1.2564,-1.2564,0,0.0,0.573
+microwave,microwave,-1.25164,-1.25164,0,0.0,0.5711
+microwave,microwave,-1.24688,-1.24688,0,0.0,0.5692
+microwave,microwave,-1.24212,-1.24212,0,0.0,0.5673
+microwave,microwave,-1.23736,-1.23736,0,0.0,0.5655
+microwave,microwave,-1.2326,-1.2326,0,0.0,0.5636
+microwave,microwave,-1.22785,-1.22785,0,0.0,0.5617
+microwave,microwave,-1.22309,-1.22309,0,0.0,0.5598
+microwave,microwave,-1.21833,-1.21833,0,0.0,0.5579
+microwave,microwave,-1.21357,-1.21357,0,0.0,0.556
+microwave,microwave,-1.20881,-1.20881,0,0.0,0.5541
+microwave,microwave,-1.20405,-1.20405,0,0.0,0.5522
+microwave,microwave,-1.19929,-1.19929,0,0.0,0.5503
+microwave,microwave,-1.19453,-1.19453,0,0.0,0.5483
+microwave,microwave,-1.18977,-1.18977,0,0.0,0.5464
+microwave,microwave,-1.18501,-1.18501,0,0.0,0.5445
+microwave,microwave,-1.18025,-1.18025,0,0.0,0.5426
+microwave,microwave,-1.1755,-1.1755,0,0.0,0.5406
+microwave,microwave,-1.17074,-1.17074,0,0.0,0.5387
+microwave,microwave,-1.16598,-1.16598,0,0.0,0.5368
+microwave,microwave,-1.16122,-1.16122,0,0.0,0.5348
+microwave,microwave,-1.15646,-1.15646,0,0.0,0.5329
+microwave,microwave,-1.1517,-1.1517,0,0.0,0.531
+microwave,microwave,-1.14694,-1.14694,0,0.0,0.529
+microwave,microwave,-1.14218,-1.14218,0,0.0,0.5271
+microwave,microwave,-1.13742,-1.13742,0,0.0,0.5251
+microwave,microwave,-1.13266,-1.13266,0,0.0,0.5232
+microwave,microwave,-1.1279,-1.1279,0,0.0,0.5212
+microwave,microwave,-1.12315,-1.12315,0,0.0,0.5192
+microwave,microwave,-1.11839,-1.11839,0,0.0,0.5173
+microwave,microwave,-1.11363,-1.11363,0,0.0,0.5153
+microwave,microwave,-1.10887,-1.10887,0,0.0,0.5134
+microwave,microwave,-1.10411,-1.10411,0,0.0,0.5114
+microwave,microwave,-1.09935,-1.09935,0,0.0,0.5094
+microwave,microwave,-1.09459,-1.09459,0,0.0,0.5074
+microwave,microwave,-1.08983,-1.08983,0,0.0,0.5054
+microwave,microwave,-1.08507,-1.08507,0,0.0,0.5035
+microwave,microwave,-1.08031,-1.08031,0,0.0,0.5015
+microwave,microwave,-1.07555,-1.07555,0,0.0,0.4995
+microwave,microwave,-1.0708,-1.0708,0,0.0,0.4975
+microwave,microwave,-1.06604,-1.06604,0,0.0,0.4955
+microwave,microwave,-1.06128,-1.06128,0,0.0,0.4935
+microwave,microwave,-1.05652,-1.05652,0,0.0,0.4915
+microwave,microwave,-1.05176,-1.05176,0,0.0,0.4895
+microwave,microwave,-1.047,-1.047,1,1.0,0.4875
+microwave,microwave,-1.04224,-1.04224,1,1.0,0.4855
+microwave,microwave,-1.03748,-1.03748,1,1.0,0.4835
+microwave,microwave,-1.03272,-1.03272,1,1.0,0.4815
+microwave,microwave,-1.02796,-1.02796,1,1.0,0.4794
+microwave,microwave,-1.0232,-1.0232,1,1.0,0.4774
+microwave,microwave,-1.01845,-1.01845,1,1.0,0.4754
+microwave,microwave,-1.01369,-1.01369,1,1.0,0.4734
+microwave,microwave,-1.00893,-1.00893,1,1.0,0.4714
+microwave,microwave,-1.00417,-1.00417,1,1.0,0.4693
+microwave,microwave,-0.99941,-0.99941,1,1.0,0.4673
+microwave,microwave,-0.99465,-0.99465,1,1.0,0.4653
+microwave,microwave,-0.98989,-0.98989,1,1.0,0.4632
+microwave,microwave,-0.98513,-0.98513,1,1.0,0.4612
+microwave,microwave,-0.98037,-0.98037,1,1.0,0.4591
+microwave,microwave,-0.97561,-0.97561,1,1.0,0.4571
+microwave,microwave,-0.97085,-0.97085,1,1.0,0.455
+microwave,microwave,-0.9661,-0.9661,1,1.0,0.453
+microwave,microwave,-0.96134,-0.96134,1,1.0,0.4509
+microwave,microwave,-0.95658,-0.95658,1,1.0,0.4489
+microwave,microwave,-0.95182,-0.95182,1,1.0,0.4468
+microwave,microwave,-0.94706,-0.94706,1,1.0,0.4448
+microwave,microwave,-0.9423,-0.9423,1,1.0,0.4427
+microwave,microwave,-0.93754,-0.93754,1,1.0,0.4406
+microwave,microwave,-0.93278,-0.93278,1,1.0,0.4386
+microwave,microwave,-0.92802,-0.92802,1,1.0,0.4365
+microwave,microwave,-0.92326,-0.92326,1,1.0,0.4344
+microwave,microwave,-0.9185,-0.9185,1,1.0,0.4323
+microwave,microwave,-0.91375,-0.91375,1,1.0,0.4303
+microwave,microwave,-0.90899,-0.90899,1,1.0,0.4282
+microwave,microwave,-0.90423,-0.90423,1,1.0,0.4261
+microwave,microwave,-0.89947,-0.89947,1,1.0,0.424
+microwave,microwave,-0.89471,-0.89471,1,1.0,0.4219
+microwave,microwave,-0.88995,-0.88995,1,1.0,0.4198
+microwave,microwave,-0.88519,-0.88519,1,1.0,0.4177
+microwave,microwave,-0.88043,-0.88043,1,1.0,0.4156
+microwave,microwave,-0.87567,-0.87567,1,1.0,0.4135
+microwave,microwave,-0.87091,-0.87091,1,1.0,0.4114
+microwave,microwave,-0.86615,-0.86615,1,1.0,0.4093
+microwave,microwave,-0.8614,-0.8614,1,1.0,0.4072
+microwave,microwave,-0.85664,-0.85664,1,1.0,0.4051
+microwave,microwave,-0.85188,-0.85188,1,1.0,0.403
+microwave,microwave,-0.84712,-0.84712,1,1.0,0.4009
+microwave,microwave,-0.84236,-0.84236,1,1.0,0.3988
+microwave,microwave,-0.8376,-0.8376,1,1.0,0.3967
+microwave,microwave,-0.83284,-0.83284,1,1.0,0.3946
+microwave,microwave,-0.82808,-0.82808,1,1.0,0.3924
+microwave,microwave,-0.82332,-0.82332,1,1.0,0.3903
+microwave,microwave,-0.81856,-0.81856,1,1.0,0.3882
+microwave,microwave,-0.8138,-0.8138,1,1.0,0.3861
+microwave,microwave,-0.80905,-0.80905,1,1.0,0.3839
+microwave,microwave,-0.80429,-0.80429,1,1.0,0.3818
+microwave,microwave,-0.79953,-0.79953,1,1.0,0.3797
+microwave,microwave,-0.79477,-0.79477,1,1.0,0.3775
+microwave,microwave,-0.79001,-0.79001,1,1.0,0.3754
+microwave,microwave,-0.78525,-0.78525,1,1.0,0.3732
+microwave,microwave,-0.78049,-0.78049,1,1.0,0.3711
+microwave,microwave,-0.77573,-0.77573,1,1.0,0.369
+microwave,microwave,-0.77097,-0.77097,1,1.0,0.3668
+microwave,microwave,-0.76621,-0.76621,1,1.0,0.3647
+microwave,microwave,-0.76145,-0.76145,1,1.0,0.3625
+microwave,microwave,-0.7567,-0.7567,1,1.0,0.3604
+microwave,microwave,-0.75194,-0.75194,1,1.0,0.3582
+microwave,microwave,-0.74718,-0.74718,1,1.0,0.356
+microwave,microwave,-0.74242,-0.74242,1,1.0,0.3539
+microwave,microwave,-0.73766,-0.73766,1,1.0,0.3517
+microwave,microwave,-0.7329,-0.7329,1,1.0,0.3496
+microwave,microwave,-0.72814,-0.72814,1,1.0,0.3474
+microwave,microwave,-0.72338,-0.72338,1,1.0,0.3452
+microwave,microwave,-0.71862,-0.71862,1,1.0,0.3431
+microwave,microwave,-0.71386,-0.71386,1,1.0,0.3409
+microwave,microwave,-0.7091,-0.7091,1,1.0,0.3387
+microwave,microwave,-0.70435,-0.70435,1,1.0,0.3365
+microwave,microwave,-0.69959,-0.69959,1,1.0,0.3344
+microwave,microwave,-0.69483,-0.69483,1,1.0,0.3322
+microwave,microwave,-0.69007,-0.69007,1,1.0,0.33
+microwave,microwave,-0.68531,-0.68531,1,1.0,0.3278
+microwave,microwave,-0.68055,-0.68055,1,1.0,0.3256
+microwave,microwave,-0.67579,-0.67579,1,1.0,0.3235
+microwave,microwave,-0.67103,-0.67103,1,1.0,0.3213
+microwave,microwave,-0.66627,-0.66627,1,1.0,0.3191
+microwave,microwave,-0.66151,-0.66151,1,1.0,0.3169
+microwave,microwave,-0.65675,-0.65675,1,1.0,0.3147
+microwave,microwave,-0.652,-0.652,1,1.0,0.3125
+microwave,microwave,-0.64724,-0.64724,1,1.0,0.3103
+microwave,microwave,-0.64248,-0.64248,1,1.0,0.3081
+microwave,microwave,-0.63772,-0.63772,1,1.0,0.3059
+microwave,microwave,-0.63296,-0.63296,1,1.0,0.3037
+microwave,microwave,-0.6282,-0.6282,1,1.0,0.3015
+microwave,microwave,-0.62344,-0.62344,1,1.0,0.2993
+microwave,microwave,-0.61868,-0.61868,1,1.0,0.2971
+microwave,microwave,-0.61392,-0.61392,1,1.0,0.2949
+microwave,microwave,-0.60916,-0.60916,1,1.0,0.2927
+microwave,microwave,-0.6044,-0.6044,1,1.0,0.2905
+microwave,microwave,-0.59965,-0.59965,1,1.0,0.2882
+microwave,microwave,-0.59489,-0.59489,1,1.0,0.286
+microwave,microwave,-0.59013,-0.59013,1,1.0,0.2838
+microwave,microwave,-0.58537,-0.58537,1,1.0,0.2816
+microwave,microwave,-0.58061,-0.58061,1,1.0,0.2794
+microwave,microwave,-0.57585,-0.57585,1,1.0,0.2772
+microwave,microwave,-0.57109,-0.57109,1,1.0,0.2749
+microwave,microwave,-0.56633,-0.56633,1,1.0,0.2727
+microwave,microwave,-0.56157,-0.56157,1,1.0,0.2705
+microwave,microwave,-0.55681,-0.55681,1,1.0,0.2683
+microwave,microwave,-0.55205,-0.55205,1,1.0,0.266
+microwave,microwave,-0.5473,-0.5473,1,1.0,0.2638
+microwave,microwave,-0.54254,-0.54254,1,1.0,0.2616
+microwave,microwave,-0.53778,-0.53778,1,1.0,0.2593
+microwave,microwave,-0.53302,-0.53302,1,1.0,0.2571
+microwave,microwave,-0.52826,-0.52826,1,1.0,0.2549
+microwave,microwave,-0.5235,-0.5235,1,1.0,0.2526
+microwave,microwave,-0.51874,-0.51874,1,1.0,0.2504
+microwave,microwave,-0.51398,-0.51398,1,1.0,0.2481
+microwave,microwave,-0.50922,-0.50922,1,1.0,0.2459
+microwave,microwave,-0.50446,-0.50446,1,1.0,0.2436
+microwave,microwave,-0.4997,-0.4997,1,1.0,0.2414
+microwave,microwave,-0.49495,-0.49495,1,1.0,0.2392
+microwave,microwave,-0.49019,-0.49019,1,1.0,0.2369
+microwave,microwave,-0.48543,-0.48543,1,1.0,0.2347
+microwave,microwave,-0.48067,-0.48067,1,1.0,0.2324
+microwave,microwave,-0.47591,-0.47591,1,1.0,0.2302
+microwave,microwave,-0.47115,-0.47115,1,1.0,0.2279
+microwave,microwave,-0.46639,-0.46639,1,1.0,0.2256
+microwave,microwave,-0.46163,-0.46163,1,1.0,0.2234
+microwave,microwave,-0.45687,-0.45687,1,1.0,0.2211
+microwave,microwave,-0.45211,-0.45211,1,1.0,0.2189
+microwave,microwave,-0.44735,-0.44735,0,0.0,0.2166
+microwave,microwave,-0.4426,-0.4426,0,0.0,0.2144
+microwave,microwave,-0.43784,-0.43784,0,0.0,0.2121
+microwave,microwave,-0.43308,-0.43308,0,0.0,0.2098
+microwave,microwave,-0.42832,-0.42832,0,0.0,0.2076
+microwave,microwave,-0.42356,-0.42356,0,0.0,0.2053
+microwave,microwave,-0.4188,-0.4188,0,0.0,0.203
+microwave,microwave,-0.41404,-0.41404,0,0.0,0.2008
+microwave,microwave,-0.40928,-0.40928,0,0.0,0.1985
+microwave,microwave,-0.40452,-0.40452,0,0.0,0.1962
+microwave,microwave,-0.39976,-0.39976,0,0.0,0.194
+microwave,microwave,-0.395,-0.395,0,0.0,0.1917
+microwave,microwave,-0.39025,-0.39025,0,0.0,0.1894
+microwave,microwave,-0.38549,-0.38549,0,0.0,0.1871
+microwave,microwave,-0.38073,-0.38073,0,0.0,0.1849
+microwave,microwave,-0.37597,-0.37597,0,0.0,0.1826
+microwave,microwave,-0.37121,-0.37121,0,0.0,0.1803
+microwave,microwave,-0.36645,-0.36645,0,0.0,0.178
+microwave,microwave,-0.36169,-0.36169,0,0.0,0.1757
+microwave,microwave,-0.35693,-0.35693,0,0.0,0.1735
+microwave,microwave,-0.35217,-0.35217,0,0.0,0.1712
+microwave,microwave,-0.34741,-0.34741,0,0.0,0.1689
+microwave,microwave,-0.34265,-0.34265,0,0.0,0.1666
+microwave,microwave,-0.3379,-0.3379,0,0.0,0.1643
+microwave,microwave,-0.33314,-0.33314,0,0.0,0.162
+microwave,microwave,-0.32838,-0.32838,0,0.0,0.1598
+microwave,microwave,-0.32362,-0.32362,0,0.0,0.1575
+microwave,microwave,-0.31886,-0.31886,0,0.0,0.1552
+microwave,microwave,-0.3141,-0.3141,0,0.0,0.1529
+microwave,microwave,-0.30934,-0.30934,0,0.0,0.1506
+microwave,microwave,-0.30458,-0.30458,0,0.0,0.1483
+microwave,microwave,-0.29982,-0.29982,0,0.0,0.146
+microwave,microwave,-0.29506,-0.29506,0,0.0,0.1437
+microwave,microwave,-0.2903,-0.2903,0,0.0,0.1414
+microwave,microwave,-0.28555,-0.28555,0,0.0,0.1391
+microwave,microwave,-0.28079,-0.28079,0,0.0,0.1368
+microwave,microwave,-0.27603,-0.27603,0,0.0,0.1346
+microwave,microwave,-0.27127,-0.27127,0,0.0,0.1323
+microwave,microwave,-0.26651,-0.26651,0,0.0,0.13
+microwave,microwave,-0.26175,-0.26175,0,0.0,0.1277
+microwave,microwave,-0.25699,-0.25699,0,0.0,0.1254
+microwave,microwave,-0.25223,-0.25223,0,0.0,0.1231
+microwave,microwave,-0.24747,-0.24747,0,0.0,0.1208
+microwave,microwave,-0.24271,-0.24271,0,0.0,0.1185
+microwave,microwave,-0.23795,-0.23795,0,0.0,0.1162
+microwave,microwave,-0.2332,-0.2332,0,0.0,0.1139
+microwave,microwave,-0.22844,-0.22844,0,0.0,0.1116
+microwave,microwave,-0.22368,-0.22368,0,0.0,0.1093
+microwave,microwave,-0.21892,-0.21892,0,0.0,0.107
+microwave,microwave,-0.21416,-0.21416,0,0.0,0.1046
+microwave,microwave,-0.2094,-0.2094,0,0.0,0.1023
+microwave,microwave,-0.20464,-0.20464,0,0.0,0.1
+microwave,microwave,-0.19988,-0.19988,0,0.0,0.0977
+microwave,microwave,-0.19512,-0.19512,0,0.0,0.0954
+microwave,microwave,-0.19036,-0.19036,0,0.0,0.0931
+microwave,microwave,-0.1856,-0.1856,0,0.0,0.0908
+microwave,microwave,-0.18085,-0.18085,0,0.0,0.0885
+microwave,microwave,-0.17609,-0.17609,0,0.0,0.0862
+microwave,microwave,-0.17133,-0.17133,0,0.0,0.0839
+microwave,microwave,-0.16657,-0.16657,0,0.0,0.0816
+microwave,microwave,-0.16181,-0.16181,0,0.0,0.0793
+microwave,microwave,-0.15705,-0.15705,0,0.0,0.0769
+microwave,microwave,-0.15229,-0.15229,0,0.0,0.0746
+microwave,microwave,-0.14753,-0.14753,0,0.0,0.0723
+microwave,microwave,-0.14277,-0.14277,0,0.0,0.07
+microwave,microwave,-0.13801,-0.13801,0,0.0,0.0677
+microwave,microwave,-0.13325,-0.13325,0,0.0,0.0654
+microwave,microwave,-0.1285,-0.1285,0,0.0,0.0631
+microwave,microwave,-0.12374,-0.12374,0,0.0,0.0608
+microwave,microwave,-0.11898,-0.11898,0,0.0,0.0584
+microwave,microwave,-0.11422,-0.11422,0,0.0,0.0561
+microwave,microwave,-0.10946,-0.10946,0,0.0,0.0538
+microwave,microwave,-0.1047,-0.1047,0,0.0,0.0515
+microwave,microwave,-0.09994,-0.09994,0,0.0,0.0492
+microwave,microwave,-0.09518,-0.09518,0,0.0,0.0469
+microwave,microwave,-0.09042,-0.09042,0,0.0,0.0446
+microwave,microwave,-0.08566,-0.08566,0,0.0,0.0422
+microwave,microwave,-0.0809,-0.0809,0,0.0,0.0399
+microwave,microwave,-0.07615,-0.07615,0,0.0,0.0376
+microwave,microwave,-0.07139,-0.07139,0,0.0,0.0353
+microwave,microwave,-0.06663,-0.06663,0,0.0,0.033
+microwave,microwave,-0.06187,-0.06187,0,0.0,0.0307
+microwave,microwave,-0.05711,-0.05711,0,0.0,0.0283
+microwave,microwave,-0.05235,-0.05235,0,0.0,0.026
+microwave,microwave,-0.04759,-0.04759,0,0.0,0.0237
+microwave,microwave,-0.04283,-0.04283,0,0.0,0.0214
+microwave,microwave,-0.03807,-0.03807,0,0.0,0.0191
+microwave,microwave,-0.03331,-0.03331,0,0.0,0.0168
+microwave,microwave,-0.02855,-0.02855,0,0.0,0.0144
+microwave,microwave,-0.0238,-0.0238,0,0.0,0.0121
+microwave,microwave,-0.01904,-0.01904,0,0.0,0.0098
+microwave,microwave,-0.01428,-0.01428,0,0.0,0.0075
+microwave,microwave,-0.00952,-0.00952,0,0.0,0.0052
+microwave,microwave,-0.00476,-0.00476,0,0.0,0.0028
+microwave,microwave,0.0,0.0,0,0.0,0.0005
+hinge cabinet,right_hinge_cabinet,0.0,-0.0,0,0.0,0.0006
+hinge cabinet,right_hinge_cabinet,0.00357,0.00357,0,0.0,0.0018
+hinge cabinet,right_hinge_cabinet,0.00714,0.00714,0,0.0,0.0029
+hinge cabinet,right_hinge_cabinet,0.0107,0.0107,0,0.0,0.0041
+hinge cabinet,right_hinge_cabinet,0.01427,0.01427,0,0.0,0.0053
+hinge cabinet,right_hinge_cabinet,0.01784,0.01784,0,0.0,0.0064
+hinge cabinet,right_hinge_cabinet,0.02141,0.02141,0,0.0,0.0076
+hinge cabinet,right_hinge_cabinet,0.02498,0.02498,0,0.0,0.0088
+hinge cabinet,right_hinge_cabinet,0.02855,0.02855,0,0.0,0.0099
+hinge cabinet,right_hinge_cabinet,0.03211,0.03211,0,0.0,0.0111
+hinge cabinet,right_hinge_cabinet,0.03568,0.03568,0,0.0,0.0123
+hinge cabinet,right_hinge_cabinet,0.03925,0.03925,0,0.0,0.0135
+hinge cabinet,right_hinge_cabinet,0.04282,0.04282,0,0.0,0.0146
+hinge cabinet,right_hinge_cabinet,0.04639,0.04639,0,0.0,0.0158
+hinge cabinet,right_hinge_cabinet,0.04995,0.04995,0,0.0,0.017
+hinge cabinet,right_hinge_cabinet,0.05352,0.05352,0,0.0,0.0181
+hinge cabinet,right_hinge_cabinet,0.05709,0.05709,0,0.0,0.0193
+hinge cabinet,right_hinge_cabinet,0.06066,0.06066,0,0.0,0.0205
+hinge cabinet,right_hinge_cabinet,0.06423,0.06423,0,0.0,0.0216
+hinge cabinet,right_hinge_cabinet,0.0678,0.0678,0,0.0,0.0228
+hinge cabinet,right_hinge_cabinet,0.07136,0.07136,0,0.0,0.024
+hinge cabinet,right_hinge_cabinet,0.07493,0.07493,0,0.0,0.0252
+hinge cabinet,right_hinge_cabinet,0.0785,0.0785,0,0.0,0.0263
+hinge cabinet,right_hinge_cabinet,0.08207,0.08207,0,0.0,0.0275
+hinge cabinet,right_hinge_cabinet,0.08564,0.08564,0,0.0,0.0287
+hinge cabinet,right_hinge_cabinet,0.0892,0.0892,0,0.0,0.0298
+hinge cabinet,right_hinge_cabinet,0.09277,0.09277,0,0.0,0.031
+hinge cabinet,right_hinge_cabinet,0.09634,0.09634,0,0.0,0.0322
+hinge cabinet,right_hinge_cabinet,0.09991,0.09991,0,0.0,0.0333
+hinge cabinet,right_hinge_cabinet,0.10348,0.10348,0,0.0,0.0345
+hinge cabinet,right_hinge_cabinet,0.10705,0.10705,0,0.0,0.0357
+hinge cabinet,right_hinge_cabinet,0.11061,0.11061,0,0.0,0.0368
+hinge cabinet,right_hinge_cabinet,0.11418,0.11418,0,0.0,0.038
+hinge cabinet,right_hinge_cabinet,0.11775,0.11775,0,0.0,0.0392
+hinge cabinet,right_hinge_cabinet,0.12132,0.12132,0,0.0,0.0403
+hinge cabinet,right_hinge_cabinet,0.12489,0.12489,0,0.0,0.0415
+hinge cabinet,right_hinge_cabinet,0.12845,0.12845,0,0.0,0.0427
+hinge cabinet,right_hinge_cabinet,0.13202,0.13202,0,0.0,0.0439
+hinge cabinet,right_hinge_cabinet,0.13559,0.13559,0,0.0,0.045
+hinge cabinet,right_hinge_cabinet,0.13916,0.13916,0,0.0,0.0462
+hinge cabinet,right_hinge_cabinet,0.14273,0.14273,0,0.0,0.0474
+hinge cabinet,right_hinge_cabinet,0.1463,0.1463,0,0.0,0.0485
+hinge cabinet,right_hinge_cabinet,0.14986,0.14986,0,0.0,0.0497
+hinge cabinet,right_hinge_cabinet,0.15343,0.15343,0,0.0,0.0509
+hinge cabinet,right_hinge_cabinet,0.157,0.157,0,0.0,0.052
+hinge cabinet,right_hinge_cabinet,0.16057,0.16057,0,0.0,0.0532
+hinge cabinet,right_hinge_cabinet,0.16414,0.16414,0,0.0,0.0544
+hinge cabinet,right_hinge_cabinet,0.1677,0.1677,0,0.0,0.0555
+hinge cabinet,right_hinge_cabinet,0.17127,0.17127,0,0.0,0.0567
+hinge cabinet,right_hinge_cabinet,0.17484,0.17484,0,0.0,0.0579
+hinge cabinet,right_hinge_cabinet,0.17841,0.17841,0,0.0,0.059
+hinge cabinet,right_hinge_cabinet,0.18198,0.18198,0,0.0,0.0602
+hinge cabinet,right_hinge_cabinet,0.18555,0.18555,0,0.0,0.0614
+hinge cabinet,right_hinge_cabinet,0.18911,0.18911,0,0.0,0.0625
+hinge cabinet,right_hinge_cabinet,0.19268,0.19268,0,0.0,0.0637
+hinge cabinet,right_hinge_cabinet,0.19625,0.19625,0,0.0,0.0648
+hinge cabinet,right_hinge_cabinet,0.19982,0.19982,0,0.0,0.066
+hinge cabinet,right_hinge_cabinet,0.20339,0.20339,0,0.0,0.0672
+hinge cabinet,right_hinge_cabinet,0.20695,0.20695,0,0.0,0.0683
+hinge cabinet,right_hinge_cabinet,0.21052,0.21052,0,0.0,0.0695
+hinge cabinet,right_hinge_cabinet,0.21409,0.21409,0,0.0,0.0707
+hinge cabinet,right_hinge_cabinet,0.21766,0.21766,0,0.0,0.0718
+hinge cabinet,right_hinge_cabinet,0.22123,0.22123,0,0.0,0.073
+hinge cabinet,right_hinge_cabinet,0.2248,0.2248,0,0.0,0.0742
+hinge cabinet,right_hinge_cabinet,0.22836,0.22836,0,0.0,0.0753
+hinge cabinet,right_hinge_cabinet,0.23193,0.23193,0,0.0,0.0765
+hinge cabinet,right_hinge_cabinet,0.2355,0.2355,0,0.0,0.0776
+hinge cabinet,right_hinge_cabinet,0.23907,0.23907,0,0.0,0.0788
+hinge cabinet,right_hinge_cabinet,0.24264,0.24264,0,0.0,0.08
+hinge cabinet,right_hinge_cabinet,0.2462,0.2462,0,0.0,0.0811
+hinge cabinet,right_hinge_cabinet,0.24977,0.24977,0,0.0,0.0823
+hinge cabinet,right_hinge_cabinet,0.25334,0.25334,0,0.0,0.0835
+hinge cabinet,right_hinge_cabinet,0.25691,0.25691,0,0.0,0.0846
+hinge cabinet,right_hinge_cabinet,0.26048,0.26048,0,0.0,0.0858
+hinge cabinet,right_hinge_cabinet,0.26405,0.26405,0,0.0,0.0869
+hinge cabinet,right_hinge_cabinet,0.26761,0.26761,0,0.0,0.0881
+hinge cabinet,right_hinge_cabinet,0.27118,0.27118,0,0.0,0.0893
+hinge cabinet,right_hinge_cabinet,0.27475,0.27475,0,0.0,0.0904
+hinge cabinet,right_hinge_cabinet,0.27832,0.27832,0,0.0,0.0916
+hinge cabinet,right_hinge_cabinet,0.28189,0.28189,0,0.0,0.0927
+hinge cabinet,right_hinge_cabinet,0.28545,0.28545,0,0.0,0.0939
+hinge cabinet,right_hinge_cabinet,0.28902,0.28902,0,0.0,0.095
+hinge cabinet,right_hinge_cabinet,0.29259,0.29259,0,0.0,0.0962
+hinge cabinet,right_hinge_cabinet,0.29616,0.29616,0,0.0,0.0974
+hinge cabinet,right_hinge_cabinet,0.29973,0.29973,0,0.0,0.0985
+hinge cabinet,right_hinge_cabinet,0.3033,0.3033,0,0.0,0.0997
+hinge cabinet,right_hinge_cabinet,0.30686,0.30686,0,0.0,0.1008
+hinge cabinet,right_hinge_cabinet,0.31043,0.31043,0,0.0,0.102
+hinge cabinet,right_hinge_cabinet,0.314,0.314,0,0.0,0.1031
+hinge cabinet,right_hinge_cabinet,0.31757,0.31757,0,0.0,0.1043
+hinge cabinet,right_hinge_cabinet,0.32114,0.32114,0,0.0,0.1055
+hinge cabinet,right_hinge_cabinet,0.3247,0.3247,0,0.0,0.1066
+hinge cabinet,right_hinge_cabinet,0.32827,0.32827,0,0.0,0.1078
+hinge cabinet,right_hinge_cabinet,0.33184,0.33184,0,0.0,0.1089
+hinge cabinet,right_hinge_cabinet,0.33541,0.33541,0,0.0,0.1101
+hinge cabinet,right_hinge_cabinet,0.33898,0.33898,0,0.0,0.1112
+hinge cabinet,right_hinge_cabinet,0.34255,0.34255,0,0.0,0.1124
+hinge cabinet,right_hinge_cabinet,0.34611,0.34611,0,0.0,0.1135
+hinge cabinet,right_hinge_cabinet,0.34968,0.34968,0,0.0,0.1147
+hinge cabinet,right_hinge_cabinet,0.35325,0.35325,0,0.0,0.1158
+hinge cabinet,right_hinge_cabinet,0.35682,0.35682,0,0.0,0.117
+hinge cabinet,right_hinge_cabinet,0.36039,0.36039,0,0.0,0.1181
+hinge cabinet,right_hinge_cabinet,0.36395,0.36395,0,0.0,0.1193
+hinge cabinet,right_hinge_cabinet,0.36752,0.36752,0,0.0,0.1204
+hinge cabinet,right_hinge_cabinet,0.37109,0.37109,0,0.0,0.1216
+hinge cabinet,right_hinge_cabinet,0.37466,0.37466,0,0.0,0.1227
+hinge cabinet,right_hinge_cabinet,0.37823,0.37823,0,0.0,0.1239
+hinge cabinet,right_hinge_cabinet,0.3818,0.3818,0,0.0,0.125
+hinge cabinet,right_hinge_cabinet,0.38536,0.38536,0,0.0,0.1262
+hinge cabinet,right_hinge_cabinet,0.38893,0.38893,0,0.0,0.1273
+hinge cabinet,right_hinge_cabinet,0.3925,0.3925,0,0.0,0.1285
+hinge cabinet,right_hinge_cabinet,0.39607,0.39607,0,0.0,0.1296
+hinge cabinet,right_hinge_cabinet,0.39964,0.39964,0,0.0,0.1308
+hinge cabinet,right_hinge_cabinet,0.4032,0.4032,0,0.0,0.1319
+hinge cabinet,right_hinge_cabinet,0.40677,0.40677,0,0.0,0.1331
+hinge cabinet,right_hinge_cabinet,0.41034,0.41034,0,0.0,0.1342
+hinge cabinet,right_hinge_cabinet,0.41391,0.41391,0,0.0,0.1354
+hinge cabinet,right_hinge_cabinet,0.41748,0.41748,0,0.0,0.1365
+hinge cabinet,right_hinge_cabinet,0.42105,0.42105,0,0.0,0.1377
+hinge cabinet,right_hinge_cabinet,0.42461,0.42461,0,0.0,0.1388
+hinge cabinet,right_hinge_cabinet,0.42818,0.42818,0,0.0,0.1399
+hinge cabinet,right_hinge_cabinet,0.43175,0.43175,0,0.0,0.1411
+hinge cabinet,right_hinge_cabinet,0.43532,0.43532,0,0.0,0.1422
+hinge cabinet,right_hinge_cabinet,0.43889,0.43889,0,0.0,0.1434
+hinge cabinet,right_hinge_cabinet,0.44245,0.44245,0,0.0,0.1445
+hinge cabinet,right_hinge_cabinet,0.44602,0.44602,0,0.0,0.1457
+hinge cabinet,right_hinge_cabinet,0.44959,0.44959,0,0.0,0.1468
+hinge cabinet,right_hinge_cabinet,0.45316,0.45316,0,0.0,0.1479
+hinge cabinet,right_hinge_cabinet,0.45673,0.45673,0,0.0,0.1491
+hinge cabinet,right_hinge_cabinet,0.4603,0.4603,0,0.0,0.1502
+hinge cabinet,right_hinge_cabinet,0.46386,0.46386,0,0.0,0.1514
+hinge cabinet,right_hinge_cabinet,0.46743,0.46743,0,0.0,0.1525
+hinge cabinet,right_hinge_cabinet,0.471,0.471,0,0.0,0.1536
+hinge cabinet,right_hinge_cabinet,0.47457,0.47457,0,0.0,0.1548
+hinge cabinet,right_hinge_cabinet,0.47814,0.47814,0,0.0,0.1559
+hinge cabinet,right_hinge_cabinet,0.4817,0.4817,0,0.0,0.157
+hinge cabinet,right_hinge_cabinet,0.48527,0.48527,0,0.0,0.1582
+hinge cabinet,right_hinge_cabinet,0.48884,0.48884,0,0.0,0.1593
+hinge cabinet,right_hinge_cabinet,0.49241,0.49241,0,0.0,0.1604
+hinge cabinet,right_hinge_cabinet,0.49598,0.49598,0,0.0,0.1616
+hinge cabinet,right_hinge_cabinet,0.49955,0.49955,0,0.0,0.1627
+hinge cabinet,right_hinge_cabinet,0.50311,0.50311,0,0.0,0.1639
+hinge cabinet,right_hinge_cabinet,0.50668,0.50668,0,0.0,0.165
+hinge cabinet,right_hinge_cabinet,0.51025,0.51025,0,0.0,0.1661
+hinge cabinet,right_hinge_cabinet,0.51382,0.51382,0,0.0,0.1672
+hinge cabinet,right_hinge_cabinet,0.51739,0.51739,0,0.0,0.1684
+hinge cabinet,right_hinge_cabinet,0.52095,0.52095,0,0.0,0.1695
+hinge cabinet,right_hinge_cabinet,0.52452,0.52452,0,0.0,0.1706
+hinge cabinet,right_hinge_cabinet,0.52809,0.52809,0,0.0,0.1718
+hinge cabinet,right_hinge_cabinet,0.53166,0.53166,0,0.0,0.1729
+hinge cabinet,right_hinge_cabinet,0.53523,0.53523,0,0.0,0.174
+hinge cabinet,right_hinge_cabinet,0.5388,0.5388,0,0.0,0.1752
+hinge cabinet,right_hinge_cabinet,0.54236,0.54236,0,0.0,0.1763
+hinge cabinet,right_hinge_cabinet,0.54593,0.54593,0,0.0,0.1774
+hinge cabinet,right_hinge_cabinet,0.5495,0.5495,0,0.0,0.1785
+hinge cabinet,right_hinge_cabinet,0.55307,0.55307,0,0.0,0.1797
+hinge cabinet,right_hinge_cabinet,0.55664,0.55664,0,0.0,0.1808
+hinge cabinet,right_hinge_cabinet,0.5602,0.5602,0,0.0,0.1819
+hinge cabinet,right_hinge_cabinet,0.56377,0.56377,0,0.0,0.183
+hinge cabinet,right_hinge_cabinet,0.56734,0.56734,0,0.0,0.1842
+hinge cabinet,right_hinge_cabinet,0.57091,0.57091,0,0.0,0.1853
+hinge cabinet,right_hinge_cabinet,0.57448,0.57448,0,0.0,0.1864
+hinge cabinet,right_hinge_cabinet,0.57805,0.57805,0,0.0,0.1875
+hinge cabinet,right_hinge_cabinet,0.58161,0.58161,0,0.0,0.1887
+hinge cabinet,right_hinge_cabinet,0.58518,0.58518,0,0.0,0.1898
+hinge cabinet,right_hinge_cabinet,0.58875,0.58875,0,0.0,0.1909
+hinge cabinet,right_hinge_cabinet,0.59232,0.59232,0,0.0,0.192
+hinge cabinet,right_hinge_cabinet,0.59589,0.59589,0,0.0,0.1931
+hinge cabinet,right_hinge_cabinet,0.59945,0.59945,0,0.0,0.1942
+hinge cabinet,right_hinge_cabinet,0.60302,0.60302,0,0.0,0.1954
+hinge cabinet,right_hinge_cabinet,0.60659,0.60659,0,0.0,0.1965
+hinge cabinet,right_hinge_cabinet,0.61016,0.61016,0,0.0,0.1976
+hinge cabinet,right_hinge_cabinet,0.61373,0.61373,0,0.0,0.1987
+hinge cabinet,right_hinge_cabinet,0.6173,0.6173,0,0.0,0.1998
+hinge cabinet,right_hinge_cabinet,0.62086,0.62086,0,0.0,0.2009
+hinge cabinet,right_hinge_cabinet,0.62443,0.62443,0,0.0,0.2021
+hinge cabinet,right_hinge_cabinet,0.628,0.628,0,0.0,0.2032
+hinge cabinet,right_hinge_cabinet,0.63157,0.63157,0,0.0,0.2043
+hinge cabinet,right_hinge_cabinet,0.63514,0.63514,0,0.0,0.2054
+hinge cabinet,right_hinge_cabinet,0.6387,0.6387,0,0.0,0.2065
+hinge cabinet,right_hinge_cabinet,0.64227,0.64227,0,0.0,0.2076
+hinge cabinet,right_hinge_cabinet,0.64584,0.64584,0,0.0,0.2087
+hinge cabinet,right_hinge_cabinet,0.64941,0.64941,0,0.0,0.2098
+hinge cabinet,right_hinge_cabinet,0.65298,0.65298,0,0.0,0.2109
+hinge cabinet,right_hinge_cabinet,0.65655,0.65655,0,0.0,0.2121
+hinge cabinet,right_hinge_cabinet,0.66011,0.66011,0,0.0,0.2132
+hinge cabinet,right_hinge_cabinet,0.66368,0.66368,0,0.0,0.2143
+hinge cabinet,right_hinge_cabinet,0.66725,0.66725,0,0.0,0.2154
+hinge cabinet,right_hinge_cabinet,0.67082,0.67082,0,0.0,0.2165
+hinge cabinet,right_hinge_cabinet,0.67439,0.67439,0,0.0,0.2176
+hinge cabinet,right_hinge_cabinet,0.67795,0.67795,0,0.0,0.2187
+hinge cabinet,right_hinge_cabinet,0.68152,0.68152,0,0.0,0.2198
+hinge cabinet,right_hinge_cabinet,0.68509,0.68509,0,0.0,0.2209
+hinge cabinet,right_hinge_cabinet,0.68866,0.68866,0,0.0,0.222
+hinge cabinet,right_hinge_cabinet,0.69223,0.69223,0,0.0,0.2231
+hinge cabinet,right_hinge_cabinet,0.6958,0.6958,0,0.0,0.2242
+hinge cabinet,right_hinge_cabinet,0.69936,0.69936,0,0.0,0.2253
+hinge cabinet,right_hinge_cabinet,0.70293,0.70293,0,0.0,0.2264
+hinge cabinet,right_hinge_cabinet,0.7065,0.7065,0,0.0,0.2275
+hinge cabinet,right_hinge_cabinet,0.71007,0.71007,0,0.0,0.2286
+hinge cabinet,right_hinge_cabinet,0.71364,0.71364,0,0.0,0.2297
+hinge cabinet,right_hinge_cabinet,0.7172,0.7172,0,0.0,0.2308
+hinge cabinet,right_hinge_cabinet,0.72077,0.72077,0,0.0,0.2319
+hinge cabinet,right_hinge_cabinet,0.72434,0.72434,0,0.0,0.233
+hinge cabinet,right_hinge_cabinet,0.72791,0.72791,0,0.0,0.2341
+hinge cabinet,right_hinge_cabinet,0.73148,0.73148,0,0.0,0.2352
+hinge cabinet,right_hinge_cabinet,0.73505,0.73505,0,0.0,0.2363
+hinge cabinet,right_hinge_cabinet,0.73861,0.73861,0,0.0,0.2373
+hinge cabinet,right_hinge_cabinet,0.74218,0.74218,0,0.0,0.2384
+hinge cabinet,right_hinge_cabinet,0.74575,0.74575,0,0.0,0.2395
+hinge cabinet,right_hinge_cabinet,0.74932,0.74932,0,0.0,0.2406
+hinge cabinet,right_hinge_cabinet,0.75289,0.75289,0,0.0,0.2417
+hinge cabinet,right_hinge_cabinet,0.75645,0.75645,0,0.0,0.2428
+hinge cabinet,right_hinge_cabinet,0.76002,0.76002,0,0.0,0.2439
+hinge cabinet,right_hinge_cabinet,0.76359,0.76359,0,0.0,0.245
+hinge cabinet,right_hinge_cabinet,0.76716,0.76716,0,0.0,0.246
+hinge cabinet,right_hinge_cabinet,0.77073,0.77073,0,0.0,0.2471
+hinge cabinet,right_hinge_cabinet,0.7743,0.7743,0,0.0,0.2482
+hinge cabinet,right_hinge_cabinet,0.77786,0.77786,0,0.0,0.2493
+hinge cabinet,right_hinge_cabinet,0.78143,0.78143,0,0.0,0.2504
+hinge cabinet,right_hinge_cabinet,0.785,0.785,0,0.0,0.2515
+hinge cabinet,right_hinge_cabinet,0.78857,0.78857,0,0.0,0.2525
+hinge cabinet,right_hinge_cabinet,0.79214,0.79214,0,0.0,0.2536
+hinge cabinet,right_hinge_cabinet,0.7957,0.7957,0,0.0,0.2547
+hinge cabinet,right_hinge_cabinet,0.79927,0.79927,0,0.0,0.2558
+hinge cabinet,right_hinge_cabinet,0.80284,0.80284,0,0.0,0.2569
+hinge cabinet,right_hinge_cabinet,0.80641,0.80641,0,0.0,0.2579
+hinge cabinet,right_hinge_cabinet,0.80998,0.80998,0,0.0,0.259
+hinge cabinet,right_hinge_cabinet,0.81355,0.81355,0,0.0,0.2601
+hinge cabinet,right_hinge_cabinet,0.81711,0.81711,0,0.0,0.2612
+hinge cabinet,right_hinge_cabinet,0.82068,0.82068,0,0.0,0.2622
+hinge cabinet,right_hinge_cabinet,0.82425,0.82425,0,0.0,0.2633
+hinge cabinet,right_hinge_cabinet,0.82782,0.82782,0,0.0,0.2644
+hinge cabinet,right_hinge_cabinet,0.83139,0.83139,0,0.0,0.2654
+hinge cabinet,right_hinge_cabinet,0.83495,0.83495,0,0.0,0.2665
+hinge cabinet,right_hinge_cabinet,0.83852,0.83852,0,0.0,0.2676
+hinge cabinet,right_hinge_cabinet,0.84209,0.84209,0,0.0,0.2687
+hinge cabinet,right_hinge_cabinet,0.84566,0.84566,0,0.0,0.2697
+hinge cabinet,right_hinge_cabinet,0.84923,0.84923,0,0.0,0.2708
+hinge cabinet,right_hinge_cabinet,0.8528,0.8528,0,0.0,0.2719
+hinge cabinet,right_hinge_cabinet,0.85636,0.85636,0,0.0,0.2729
+hinge cabinet,right_hinge_cabinet,0.85993,0.85993,0,0.0,0.274
+hinge cabinet,right_hinge_cabinet,0.8635,0.8635,0,0.0,0.275
+hinge cabinet,right_hinge_cabinet,0.86707,0.86707,0,0.0,0.2761
+hinge cabinet,right_hinge_cabinet,0.87064,0.87064,0,0.0,0.2772
+hinge cabinet,right_hinge_cabinet,0.8742,0.8742,0,0.0,0.2782
+hinge cabinet,right_hinge_cabinet,0.87777,0.87777,0,0.0,0.2793
+hinge cabinet,right_hinge_cabinet,0.88134,0.88134,0,0.0,0.2803
+hinge cabinet,right_hinge_cabinet,0.88491,0.88491,0,0.0,0.2814
+hinge cabinet,right_hinge_cabinet,0.88848,0.88848,0,0.0,0.2825
+hinge cabinet,right_hinge_cabinet,0.89205,0.89205,0,0.0,0.2835
+hinge cabinet,right_hinge_cabinet,0.89561,0.89561,0,0.0,0.2846
+hinge cabinet,right_hinge_cabinet,0.89918,0.89918,0,0.0,0.2856
+hinge cabinet,right_hinge_cabinet,0.90275,0.90275,0,0.0,0.2867
+hinge cabinet,right_hinge_cabinet,0.90632,0.90632,0,0.0,0.2877
+hinge cabinet,right_hinge_cabinet,0.90989,0.90989,0,0.0,0.2888
+hinge cabinet,right_hinge_cabinet,0.91345,0.91345,0,0.0,0.2898
+hinge cabinet,right_hinge_cabinet,0.91702,0.91702,0,0.0,0.2909
+hinge cabinet,right_hinge_cabinet,0.92059,0.92059,0,0.0,0.2919
+hinge cabinet,right_hinge_cabinet,0.92416,0.92416,0,0.0,0.293
+hinge cabinet,right_hinge_cabinet,0.92773,0.92773,0,0.0,0.294
+hinge cabinet,right_hinge_cabinet,0.9313,0.9313,0,0.0,0.2951
+hinge cabinet,right_hinge_cabinet,0.93486,0.93486,0,0.0,0.2961
+hinge cabinet,right_hinge_cabinet,0.93843,0.93843,0,0.0,0.2972
+hinge cabinet,right_hinge_cabinet,0.942,0.942,0,0.0,0.2982
+hinge cabinet,right_hinge_cabinet,0.94557,0.94557,0,0.0,0.2992
+hinge cabinet,right_hinge_cabinet,0.94914,0.94914,0,0.0,0.3003
+hinge cabinet,right_hinge_cabinet,0.9527,0.9527,0,0.0,0.3013
+hinge cabinet,right_hinge_cabinet,0.95627,0.95627,0,0.0,0.3024
+hinge cabinet,right_hinge_cabinet,0.95984,0.95984,0,0.0,0.3034
+hinge cabinet,right_hinge_cabinet,0.96341,0.96341,0,0.0,0.3044
+hinge cabinet,right_hinge_cabinet,0.96698,0.96698,0,0.0,0.3055
+hinge cabinet,right_hinge_cabinet,0.97055,0.97055,0,0.0,0.3065
+hinge cabinet,right_hinge_cabinet,0.97411,0.97411,0,0.0,0.3075
+hinge cabinet,right_hinge_cabinet,0.97768,0.97768,0,0.0,0.3086
+hinge cabinet,right_hinge_cabinet,0.98125,0.98125,0,0.0,0.3096
+hinge cabinet,right_hinge_cabinet,0.98482,0.98482,0,0.0,0.3106
+hinge cabinet,right_hinge_cabinet,0.98839,0.98839,0,0.0,0.3117
+hinge cabinet,right_hinge_cabinet,0.99195,0.99195,0,0.0,0.3127
+hinge cabinet,right_hinge_cabinet,0.99552,0.99552,0,0.0,0.3137
+hinge cabinet,right_hinge_cabinet,0.99909,0.99909,0,0.0,0.3148
+hinge cabinet,right_hinge_cabinet,1.00266,1.00266,0,0.0,0.3158
+hinge cabinet,right_hinge_cabinet,1.00623,1.00623,0,0.0,0.3168
+hinge cabinet,right_hinge_cabinet,1.0098,1.0098,0,0.0,0.3178
+hinge cabinet,right_hinge_cabinet,1.01336,1.01336,0,0.0,0.3189
+hinge cabinet,right_hinge_cabinet,1.01693,1.01693,0,0.0,0.3199
+hinge cabinet,right_hinge_cabinet,1.0205,1.0205,0,0.0,0.3209
+hinge cabinet,right_hinge_cabinet,1.02407,1.02407,0,0.0,0.3219
+hinge cabinet,right_hinge_cabinet,1.02764,1.02764,0,0.0,0.3229
+hinge cabinet,right_hinge_cabinet,1.0312,1.0312,0,0.0,0.324
+hinge cabinet,right_hinge_cabinet,1.03477,1.03477,0,0.0,0.325
+hinge cabinet,right_hinge_cabinet,1.03834,1.03834,0,0.0,0.326
+hinge cabinet,right_hinge_cabinet,1.04191,1.04191,0,0.0,0.327
+hinge cabinet,right_hinge_cabinet,1.04548,1.04548,0,0.0,0.328
+hinge cabinet,right_hinge_cabinet,1.04905,1.04905,0,0.0,0.329
+hinge cabinet,right_hinge_cabinet,1.05261,1.05261,0,0.0,0.33
+hinge cabinet,right_hinge_cabinet,1.05618,1.05618,0,0.0,0.3311
+hinge cabinet,right_hinge_cabinet,1.05975,1.05975,0,0.0,0.3321
+hinge cabinet,right_hinge_cabinet,1.06332,1.06332,0,0.0,0.3331
+hinge cabinet,right_hinge_cabinet,1.06689,1.06689,0,0.0,0.3341
+hinge cabinet,right_hinge_cabinet,1.07045,1.07045,0,0.0,0.3351
+hinge cabinet,right_hinge_cabinet,1.07402,1.07402,0,0.0,0.3361
+hinge cabinet,right_hinge_cabinet,1.07759,1.07759,0,0.0,0.3371
+hinge cabinet,right_hinge_cabinet,1.08116,1.08116,0,0.0,0.3381
+hinge cabinet,right_hinge_cabinet,1.08473,1.08473,0,0.0,0.3391
+hinge cabinet,right_hinge_cabinet,1.0883,1.0883,0,0.0,0.3401
+hinge cabinet,right_hinge_cabinet,1.09186,1.09186,0,0.0,0.3411
+hinge cabinet,right_hinge_cabinet,1.09543,1.09543,0,0.0,0.3421
+hinge cabinet,right_hinge_cabinet,1.099,1.099,0,0.0,0.3431
+hinge cabinet,right_hinge_cabinet,1.10257,1.10257,0,0.0,0.3441
+hinge cabinet,right_hinge_cabinet,1.10614,1.10614,0,0.0,0.3451
+hinge cabinet,right_hinge_cabinet,1.1097,1.1097,0,0.0,0.3461
+hinge cabinet,right_hinge_cabinet,1.11327,1.11327,0,0.0,0.3471
+hinge cabinet,right_hinge_cabinet,1.11684,1.11684,0,0.0,0.3481
+hinge cabinet,right_hinge_cabinet,1.12041,1.12041,0,0.0,0.3491
+hinge cabinet,right_hinge_cabinet,1.12398,1.12398,0,0.0,0.3501
+hinge cabinet,right_hinge_cabinet,1.12755,1.12755,0,0.0,0.351
+hinge cabinet,right_hinge_cabinet,1.13111,1.13111,0,0.0,0.352
+hinge cabinet,right_hinge_cabinet,1.13468,1.13468,0,0.0,0.353
+hinge cabinet,right_hinge_cabinet,1.13825,1.13825,0,0.0,0.354
+hinge cabinet,right_hinge_cabinet,1.14182,1.14182,0,0.0,0.355
+hinge cabinet,right_hinge_cabinet,1.14539,1.14539,0,0.0,0.356
+hinge cabinet,right_hinge_cabinet,1.14895,1.14895,0,0.0,0.357
+hinge cabinet,right_hinge_cabinet,1.15252,1.15252,1,1.0,0.3579
+hinge cabinet,right_hinge_cabinet,1.15609,1.15609,1,1.0,0.3589
+hinge cabinet,right_hinge_cabinet,1.15966,1.15966,1,1.0,0.3599
+hinge cabinet,right_hinge_cabinet,1.16323,1.16323,1,1.0,0.3609
+hinge cabinet,right_hinge_cabinet,1.1668,1.1668,1,1.0,0.3619
+hinge cabinet,right_hinge_cabinet,1.17036,1.17036,1,1.0,0.3628
+hinge cabinet,right_hinge_cabinet,1.17393,1.17393,1,1.0,0.3638
+hinge cabinet,right_hinge_cabinet,1.1775,1.1775,1,1.0,0.3648
+hinge cabinet,right_hinge_cabinet,1.18107,1.18107,1,1.0,0.3658
+hinge cabinet,right_hinge_cabinet,1.18464,1.18464,1,1.0,0.3667
+hinge cabinet,right_hinge_cabinet,1.1882,1.1882,1,1.0,0.3677
+hinge cabinet,right_hinge_cabinet,1.19177,1.19177,1,1.0,0.3687
+hinge cabinet,right_hinge_cabinet,1.19534,1.19534,1,1.0,0.3696
+hinge cabinet,right_hinge_cabinet,1.19891,1.19891,1,1.0,0.3706
+hinge cabinet,right_hinge_cabinet,1.20248,1.20248,1,1.0,0.3716
+hinge cabinet,right_hinge_cabinet,1.20605,1.20605,1,1.0,0.3725
+hinge cabinet,right_hinge_cabinet,1.20961,1.20961,1,1.0,0.3735
+hinge cabinet,right_hinge_cabinet,1.21318,1.21318,1,1.0,0.3744
+hinge cabinet,right_hinge_cabinet,1.21675,1.21675,1,1.0,0.3754
+hinge cabinet,right_hinge_cabinet,1.22032,1.22032,1,1.0,0.3764
+hinge cabinet,right_hinge_cabinet,1.22389,1.22389,1,1.0,0.3773
+hinge cabinet,right_hinge_cabinet,1.22745,1.22745,1,1.0,0.3783
+hinge cabinet,right_hinge_cabinet,1.23102,1.23102,1,1.0,0.3792
+hinge cabinet,right_hinge_cabinet,1.23459,1.23459,1,1.0,0.3802
+hinge cabinet,right_hinge_cabinet,1.23816,1.23816,1,1.0,0.3811
+hinge cabinet,right_hinge_cabinet,1.24173,1.24173,1,1.0,0.3821
+hinge cabinet,right_hinge_cabinet,1.2453,1.2453,1,1.0,0.3831
+hinge cabinet,right_hinge_cabinet,1.24886,1.24886,1,1.0,0.384
+hinge cabinet,right_hinge_cabinet,1.25243,1.25243,1,1.0,0.3849
+hinge cabinet,right_hinge_cabinet,1.256,1.256,1,1.0,0.3859
+hinge cabinet,right_hinge_cabinet,1.25957,1.25957,1,1.0,0.3868
+hinge cabinet,right_hinge_cabinet,1.26314,1.26314,1,1.0,0.3878
+hinge cabinet,right_hinge_cabinet,1.2667,1.2667,1,1.0,0.3887
+hinge cabinet,right_hinge_cabinet,1.27027,1.27027,1,1.0,0.3897
+hinge cabinet,right_hinge_cabinet,1.27384,1.27384,1,1.0,0.3906
+hinge cabinet,right_hinge_cabinet,1.27741,1.27741,1,1.0,0.3916
+hinge cabinet,right_hinge_cabinet,1.28098,1.28098,1,1.0,0.3925
+hinge cabinet,right_hinge_cabinet,1.28455,1.28455,1,1.0,0.3934
+hinge cabinet,right_hinge_cabinet,1.28811,1.28811,1,1.0,0.3944
+hinge cabinet,right_hinge_cabinet,1.29168,1.29168,1,1.0,0.3953
+hinge cabinet,right_hinge_cabinet,1.29525,1.29525,1,1.0,0.3962
+hinge cabinet,right_hinge_cabinet,1.29882,1.29882,1,1.0,0.3972
+hinge cabinet,right_hinge_cabinet,1.30239,1.30239,1,1.0,0.3981
+hinge cabinet,right_hinge_cabinet,1.30595,1.30595,1,1.0,0.399
+hinge cabinet,right_hinge_cabinet,1.30952,1.30952,1,1.0,0.4
+hinge cabinet,right_hinge_cabinet,1.31309,1.31309,1,1.0,0.4009
+hinge cabinet,right_hinge_cabinet,1.31666,1.31666,1,1.0,0.4018
+hinge cabinet,right_hinge_cabinet,1.32023,1.32023,1,1.0,0.4027
+hinge cabinet,right_hinge_cabinet,1.3238,1.3238,1,1.0,0.4037
+hinge cabinet,right_hinge_cabinet,1.32736,1.32736,1,1.0,0.4046
+hinge cabinet,right_hinge_cabinet,1.33093,1.33093,1,1.0,0.4055
+hinge cabinet,right_hinge_cabinet,1.3345,1.3345,1,1.0,0.4064
+hinge cabinet,right_hinge_cabinet,1.33807,1.33807,1,1.0,0.4073
+hinge cabinet,right_hinge_cabinet,1.34164,1.34164,1,1.0,0.4082
+hinge cabinet,right_hinge_cabinet,1.3452,1.3452,1,1.0,0.4092
+hinge cabinet,right_hinge_cabinet,1.34877,1.34877,1,1.0,0.4101
+hinge cabinet,right_hinge_cabinet,1.35234,1.35234,1,1.0,0.411
+hinge cabinet,right_hinge_cabinet,1.35591,1.35591,1,1.0,0.4119
+hinge cabinet,right_hinge_cabinet,1.35948,1.35948,1,1.0,0.4128
+hinge cabinet,right_hinge_cabinet,1.36305,1.36305,1,1.0,0.4137
+hinge cabinet,right_hinge_cabinet,1.36661,1.36661,1,1.0,0.4146
+hinge cabinet,right_hinge_cabinet,1.37018,1.37018,1,1.0,0.4155
+hinge cabinet,right_hinge_cabinet,1.37375,1.37375,1,1.0,0.4164
+hinge cabinet,right_hinge_cabinet,1.37732,1.37732,1,1.0,0.4173
+hinge cabinet,right_hinge_cabinet,1.38089,1.38089,1,1.0,0.4182
+hinge cabinet,right_hinge_cabinet,1.38445,1.38445,1,1.0,0.4191
+hinge cabinet,right_hinge_cabinet,1.38802,1.38802,1,1.0,0.42
+hinge cabinet,right_hinge_cabinet,1.39159,1.39159,1,1.0,0.4209
+hinge cabinet,right_hinge_cabinet,1.39516,1.39516,1,1.0,0.4218
+hinge cabinet,right_hinge_cabinet,1.39873,1.39873,1,1.0,0.4227
+hinge cabinet,right_hinge_cabinet,1.4023,1.4023,1,1.0,0.4236
+hinge cabinet,right_hinge_cabinet,1.40586,1.40586,1,1.0,0.4245
+hinge cabinet,right_hinge_cabinet,1.40943,1.40943,1,1.0,0.4254
+hinge cabinet,right_hinge_cabinet,1.413,1.413,1,1.0,0.4263
+hinge cabinet,right_hinge_cabinet,1.41657,1.41657,1,1.0,0.4272
+hinge cabinet,right_hinge_cabinet,1.42014,1.42014,1,1.0,0.4281
+hinge cabinet,right_hinge_cabinet,1.4237,1.4237,1,1.0,0.429
+hinge cabinet,right_hinge_cabinet,1.42727,1.42727,1,1.0,0.4299
+hinge cabinet,right_hinge_cabinet,1.43084,1.43084,1,1.0,0.4307
+hinge cabinet,right_hinge_cabinet,1.43441,1.43441,1,1.0,0.4316
+hinge cabinet,right_hinge_cabinet,1.43798,1.43798,1,1.0,0.4325
+hinge cabinet,right_hinge_cabinet,1.44155,1.44155,1,1.0,0.4334
+hinge cabinet,right_hinge_cabinet,1.44511,1.44511,1,1.0,0.4343
+hinge cabinet,right_hinge_cabinet,1.44868,1.44868,1,1.0,0.4351
+hinge cabinet,right_hinge_cabinet,1.45225,1.45225,1,1.0,0.436
+hinge cabinet,right_hinge_cabinet,1.45582,1.45582,1,1.0,0.4369
+hinge cabinet,right_hinge_cabinet,1.45939,1.45939,1,1.0,0.4378
+hinge cabinet,right_hinge_cabinet,1.46295,1.46295,1,1.0,0.4386
+hinge cabinet,right_hinge_cabinet,1.46652,1.46652,1,1.0,0.4395
+hinge cabinet,right_hinge_cabinet,1.47009,1.47009,1,1.0,0.4404
+hinge cabinet,right_hinge_cabinet,1.47366,1.47366,1,1.0,0.4412
+hinge cabinet,right_hinge_cabinet,1.47723,1.47723,1,1.0,0.4421
+hinge cabinet,right_hinge_cabinet,1.4808,1.4808,1,1.0,0.443
+hinge cabinet,right_hinge_cabinet,1.48436,1.48436,1,1.0,0.4438
+hinge cabinet,right_hinge_cabinet,1.48793,1.48793,1,1.0,0.4447
+hinge cabinet,right_hinge_cabinet,1.4915,1.4915,1,1.0,0.4455
+hinge cabinet,right_hinge_cabinet,1.49507,1.49507,1,1.0,0.4464
+hinge cabinet,right_hinge_cabinet,1.49864,1.49864,1,1.0,0.4473
+hinge cabinet,right_hinge_cabinet,1.5022,1.5022,1,1.0,0.4481
+hinge cabinet,right_hinge_cabinet,1.50577,1.50577,1,1.0,0.449
+hinge cabinet,right_hinge_cabinet,1.50934,1.50934,1,1.0,0.4498
+hinge cabinet,right_hinge_cabinet,1.51291,1.51291,1,1.0,0.4507
+hinge cabinet,right_hinge_cabinet,1.51648,1.51648,1,1.0,0.4515
+hinge cabinet,right_hinge_cabinet,1.52005,1.52005,1,1.0,0.4524
+hinge cabinet,right_hinge_cabinet,1.52361,1.52361,1,1.0,0.4532
+hinge cabinet,right_hinge_cabinet,1.52718,1.52718,1,1.0,0.4541
+hinge cabinet,right_hinge_cabinet,1.53075,1.53075,1,1.0,0.4549
+hinge cabinet,right_hinge_cabinet,1.53432,1.53432,1,1.0,0.4558
+hinge cabinet,right_hinge_cabinet,1.53789,1.53789,1,1.0,0.4566
+hinge cabinet,right_hinge_cabinet,1.54145,1.54145,1,1.0,0.4574
+hinge cabinet,right_hinge_cabinet,1.54502,1.54502,1,1.0,0.4583
+hinge cabinet,right_hinge_cabinet,1.54859,1.54859,1,1.0,0.4591
+hinge cabinet,right_hinge_cabinet,1.55216,1.55216,1,1.0,0.4599
+hinge cabinet,right_hinge_cabinet,1.55573,1.55573,1,1.0,0.4608
+hinge cabinet,right_hinge_cabinet,1.5593,1.5593,1,1.0,0.4616
+hinge cabinet,right_hinge_cabinet,1.56286,1.56286,1,1.0,0.4624
+hinge cabinet,right_hinge_cabinet,1.56643,1.56643,1,1.0,0.4633
+hinge cabinet,right_hinge_cabinet,1.57,1.57,1,1.0,0.4641
+light switch,light_switch,-0.7,-0.69997,1,1.0,0.0558
+light switch,light_switch,-0.69841,-0.69838,1,1.0,0.0557
+light switch,light_switch,-0.69682,-0.69679,1,1.0,0.0556
+light switch,light_switch,-0.69523,-0.6952,1,1.0,0.0555
+light switch,light_switch,-0.69364,-0.6936,1,1.0,0.0553
+light switch,light_switch,-0.69205,-0.69201,1,1.0,0.0552
+light switch,light_switch,-0.69045,-0.69042,1,1.0,0.0551
+light switch,light_switch,-0.68886,-0.68883,1,1.0,0.055
+light switch,light_switch,-0.68727,-0.68724,1,1.0,0.0548
+light switch,light_switch,-0.68568,-0.68565,1,1.0,0.0547
+light switch,light_switch,-0.68409,-0.68406,1,1.0,0.0546
+light switch,light_switch,-0.6825,-0.68247,1,1.0,0.0545
+light switch,light_switch,-0.68091,-0.68088,1,1.0,0.0544
+light switch,light_switch,-0.67932,-0.67929,1,1.0,0.0542
+light switch,light_switch,-0.67773,-0.6777,1,1.0,0.0541
+light switch,light_switch,-0.67614,-0.6761,1,1.0,0.054
+light switch,light_switch,-0.67455,-0.67451,1,1.0,0.0539
+light switch,light_switch,-0.67295,-0.67292,1,1.0,0.0537
+light switch,light_switch,-0.67136,-0.67133,1,1.0,0.0536
+light switch,light_switch,-0.66977,-0.66974,1,1.0,0.0535
+light switch,light_switch,-0.66818,-0.66815,1,1.0,0.0534
+light switch,light_switch,-0.66659,-0.66656,1,1.0,0.0533
+light switch,light_switch,-0.665,-0.66497,1,1.0,0.0531
+light switch,light_switch,-0.66341,-0.66338,1,1.0,0.053
+light switch,light_switch,-0.66182,-0.66179,1,1.0,0.0529
+light switch,light_switch,-0.66023,-0.6602,1,1.0,0.0528
+light switch,light_switch,-0.65864,-0.6586,1,1.0,0.0526
+light switch,light_switch,-0.65705,-0.65701,1,1.0,0.0525
+light switch,light_switch,-0.65545,-0.65542,1,1.0,0.0524
+light switch,light_switch,-0.65386,-0.65383,1,1.0,0.0523
+light switch,light_switch,-0.65227,-0.65224,1,1.0,0.0522
+light switch,light_switch,-0.65068,-0.65065,1,1.0,0.052
+light switch,light_switch,-0.64909,-0.64906,1,1.0,0.0519
+light switch,light_switch,-0.6475,-0.64747,1,1.0,0.0518
+light switch,light_switch,-0.64591,-0.64588,1,1.0,0.0517
+light switch,light_switch,-0.64432,-0.64429,1,1.0,0.0515
+light switch,light_switch,-0.64273,-0.6427,1,1.0,0.0514
+light switch,light_switch,-0.64114,-0.6411,1,1.0,0.0513
+light switch,light_switch,-0.63955,-0.63951,1,1.0,0.0512
+light switch,light_switch,-0.63795,-0.63792,1,1.0,0.0511
+light switch,light_switch,-0.63636,-0.63633,1,1.0,0.0509
+light switch,light_switch,-0.63477,-0.63474,1,1.0,0.0508
+light switch,light_switch,-0.63318,-0.63315,1,1.0,0.0507
+light switch,light_switch,-0.63159,-0.63156,1,1.0,0.0506
+light switch,light_switch,-0.63,-0.62997,1,1.0,0.0504
+light switch,light_switch,-0.62841,-0.62838,1,1.0,0.0503
+light switch,light_switch,-0.62682,-0.62679,1,1.0,0.0502
+light switch,light_switch,-0.62523,-0.6252,1,1.0,0.0501
+light switch,light_switch,-0.62364,-0.6236,1,1.0,0.0499
+light switch,light_switch,-0.62205,-0.62201,1,1.0,0.0498
+light switch,light_switch,-0.62045,-0.62042,1,1.0,0.0497
+light switch,light_switch,-0.61886,-0.61883,1,1.0,0.0496
+light switch,light_switch,-0.61727,-0.61724,1,1.0,0.0495
+light switch,light_switch,-0.61568,-0.61565,1,1.0,0.0493
+light switch,light_switch,-0.61409,-0.61406,1,1.0,0.0492
+light switch,light_switch,-0.6125,-0.61247,1,1.0,0.0491
+light switch,light_switch,-0.61091,-0.61088,1,1.0,0.049
+light switch,light_switch,-0.60932,-0.60929,1,1.0,0.0488
+light switch,light_switch,-0.60773,-0.6077,1,1.0,0.0487
+light switch,light_switch,-0.60614,-0.6061,1,1.0,0.0486
+light switch,light_switch,-0.60455,-0.60451,1,1.0,0.0485
+light switch,light_switch,-0.60295,-0.60292,1,1.0,0.0483
+light switch,light_switch,-0.60136,-0.60133,1,1.0,0.0482
+light switch,light_switch,-0.59977,-0.59974,1,1.0,0.0481
+light switch,light_switch,-0.59818,-0.59815,1,1.0,0.048
+light switch,light_switch,-0.59659,-0.59656,1,1.0,0.0478
+light switch,light_switch,-0.595,-0.59497,1,1.0,0.0477
+light switch,light_switch,-0.59341,-0.59338,1,1.0,0.0476
+light switch,light_switch,-0.59182,-0.59179,1,1.0,0.0475
+light switch,light_switch,-0.59023,-0.5902,1,1.0,0.0474
+light switch,light_switch,-0.58864,-0.5886,1,1.0,0.0472
+light switch,light_switch,-0.58705,-0.58701,1,1.0,0.0471
+light switch,light_switch,-0.58545,-0.58542,1,1.0,0.047
+light switch,light_switch,-0.58386,-0.58383,1,1.0,0.0469
+light switch,light_switch,-0.58227,-0.58224,1,1.0,0.0467
+light switch,light_switch,-0.58068,-0.58065,1,1.0,0.0466
+light switch,light_switch,-0.57909,-0.57906,1,1.0,0.0465
+light switch,light_switch,-0.5775,-0.57747,1,1.0,0.0464
+light switch,light_switch,-0.57591,-0.57588,1,1.0,0.0462
+light switch,light_switch,-0.57432,-0.57429,1,1.0,0.0461
+light switch,light_switch,-0.57273,-0.5727,1,1.0,0.046
+light switch,light_switch,-0.57114,-0.5711,1,1.0,0.0459
+light switch,light_switch,-0.56955,-0.56951,1,1.0,0.0457
+light switch,light_switch,-0.56795,-0.56792,1,1.0,0.0456
+light switch,light_switch,-0.56636,-0.56633,1,1.0,0.0455
+light switch,light_switch,-0.56477,-0.56474,1,1.0,0.0454
+light switch,light_switch,-0.56318,-0.56315,1,1.0,0.0452
+light switch,light_switch,-0.56159,-0.56156,1,1.0,0.0451
+light switch,light_switch,-0.56,-0.55997,1,1.0,0.045
+light switch,light_switch,-0.55841,-0.55838,1,1.0,0.0449
+light switch,light_switch,-0.55682,-0.55679,1,1.0,0.0447
+light switch,light_switch,-0.55523,-0.5552,1,1.0,0.0446
+light switch,light_switch,-0.55364,-0.5536,1,1.0,0.0445
+light switch,light_switch,-0.55205,-0.55201,1,1.0,0.0444
+light switch,light_switch,-0.55045,-0.55042,1,1.0,0.0442
+light switch,light_switch,-0.54886,-0.54883,1,1.0,0.0441
+light switch,light_switch,-0.54727,-0.54724,1,1.0,0.044
+light switch,light_switch,-0.54568,-0.54565,1,1.0,0.0439
+light switch,light_switch,-0.54409,-0.54406,1,1.0,0.0437
+light switch,light_switch,-0.5425,-0.54247,1,1.0,0.0436
+light switch,light_switch,-0.54091,-0.54088,1,1.0,0.0435
+light switch,light_switch,-0.53932,-0.53929,1,1.0,0.0434
+light switch,light_switch,-0.53773,-0.5377,1,1.0,0.0433
+light switch,light_switch,-0.53614,-0.5361,1,1.0,0.0431
+light switch,light_switch,-0.53455,-0.53451,1,1.0,0.043
+light switch,light_switch,-0.53295,-0.53292,1,1.0,0.0429
+light switch,light_switch,-0.53136,-0.53133,1,1.0,0.0428
+light switch,light_switch,-0.52977,-0.52974,1,1.0,0.0426
+light switch,light_switch,-0.52818,-0.52815,1,1.0,0.0425
+light switch,light_switch,-0.52659,-0.52656,1,1.0,0.0424
+light switch,light_switch,-0.525,-0.52497,1,1.0,0.0423
+light switch,light_switch,-0.52341,-0.52338,1,1.0,0.0421
+light switch,light_switch,-0.52182,-0.52179,1,1.0,0.042
+light switch,light_switch,-0.52023,-0.5202,1,1.0,0.0419
+light switch,light_switch,-0.51864,-0.5186,1,1.0,0.0418
+light switch,light_switch,-0.51705,-0.51701,1,1.0,0.0416
+light switch,light_switch,-0.51545,-0.51542,1,1.0,0.0415
+light switch,light_switch,-0.51386,-0.51383,1,1.0,0.0414
+light switch,light_switch,-0.51227,-0.51224,1,1.0,0.0413
+light switch,light_switch,-0.51068,-0.51065,1,1.0,0.0411
+light switch,light_switch,-0.50909,-0.50906,1,1.0,0.041
+light switch,light_switch,-0.5075,-0.50747,1,1.0,0.0409
+light switch,light_switch,-0.50591,-0.50588,1,1.0,0.0408
+light switch,light_switch,-0.50432,-0.50429,1,1.0,0.0406
+light switch,light_switch,-0.50273,-0.5027,1,1.0,0.0405
+light switch,light_switch,-0.50114,-0.5011,1,1.0,0.0404
+light switch,light_switch,-0.49955,-0.49951,1,1.0,0.0402
+light switch,light_switch,-0.49795,-0.49792,1,1.0,0.0401
+light switch,light_switch,-0.49636,-0.49633,1,1.0,0.04
+light switch,light_switch,-0.49477,-0.49474,1,1.0,0.0399
+light switch,light_switch,-0.49318,-0.49315,1,1.0,0.0397
+light switch,light_switch,-0.49159,-0.49156,1,1.0,0.0396
+light switch,light_switch,-0.49,-0.48997,1,1.0,0.0395
+light switch,light_switch,-0.48841,-0.48838,1,1.0,0.0394
+light switch,light_switch,-0.48682,-0.48679,1,1.0,0.0392
+light switch,light_switch,-0.48523,-0.4852,1,1.0,0.0391
+light switch,light_switch,-0.48364,-0.4836,1,1.0,0.039
+light switch,light_switch,-0.48205,-0.48201,1,1.0,0.0389
+light switch,light_switch,-0.48045,-0.48042,1,1.0,0.0387
+light switch,light_switch,-0.47886,-0.47883,1,1.0,0.0386
+light switch,light_switch,-0.47727,-0.47724,1,1.0,0.0385
+light switch,light_switch,-0.47568,-0.47565,1,1.0,0.0384
+light switch,light_switch,-0.47409,-0.47406,1,1.0,0.0382
+light switch,light_switch,-0.4725,-0.47247,1,1.0,0.0381
+light switch,light_switch,-0.47091,-0.47088,1,1.0,0.038
+light switch,light_switch,-0.46932,-0.46929,1,1.0,0.0379
+light switch,light_switch,-0.46773,-0.4677,1,1.0,0.0377
+light switch,light_switch,-0.46614,-0.4661,1,1.0,0.0376
+light switch,light_switch,-0.46455,-0.46451,1,1.0,0.0375
+light switch,light_switch,-0.46295,-0.46292,1,1.0,0.0374
+light switch,light_switch,-0.46136,-0.46133,1,1.0,0.0372
+light switch,light_switch,-0.45977,-0.45974,1,1.0,0.0371
+light switch,light_switch,-0.45818,-0.45815,1,1.0,0.037
+light switch,light_switch,-0.45659,-0.45656,1,1.0,0.0369
+light switch,light_switch,-0.455,-0.45497,1,1.0,0.0367
+light switch,light_switch,-0.45341,-0.45338,1,1.0,0.0366
+light switch,light_switch,-0.45182,-0.45179,1,1.0,0.0365
+light switch,light_switch,-0.45023,-0.4502,1,1.0,0.0364
+light switch,light_switch,-0.44864,-0.4486,1,1.0,0.0362
+light switch,light_switch,-0.44705,-0.44701,1,1.0,0.0361
+light switch,light_switch,-0.44545,-0.44542,1,1.0,0.036
+light switch,light_switch,-0.44386,-0.44383,1,1.0,0.0358
+light switch,light_switch,-0.44227,-0.44224,1,1.0,0.0357
+light switch,light_switch,-0.44068,-0.44065,1,1.0,0.0356
+light switch,light_switch,-0.43909,-0.43906,1,1.0,0.0355
+light switch,light_switch,-0.4375,-0.43747,1,1.0,0.0353
+light switch,light_switch,-0.43591,-0.43588,1,1.0,0.0352
+light switch,light_switch,-0.43432,-0.43429,1,1.0,0.0351
+light switch,light_switch,-0.43273,-0.4327,1,1.0,0.035
+light switch,light_switch,-0.43114,-0.4311,1,1.0,0.0348
+light switch,light_switch,-0.42955,-0.42951,1,1.0,0.0347
+light switch,light_switch,-0.42795,-0.42792,1,1.0,0.0346
+light switch,light_switch,-0.42636,-0.42633,1,1.0,0.0345
+light switch,light_switch,-0.42477,-0.42474,1,1.0,0.0343
+light switch,light_switch,-0.42318,-0.42315,1,1.0,0.0342
+light switch,light_switch,-0.42159,-0.42156,1,1.0,0.0341
+light switch,light_switch,-0.42,-0.41997,1,1.0,0.0339
+light switch,light_switch,-0.41841,-0.41838,1,1.0,0.0338
+light switch,light_switch,-0.41682,-0.41679,1,1.0,0.0337
+light switch,light_switch,-0.41523,-0.4152,1,1.0,0.0336
+light switch,light_switch,-0.41364,-0.4136,1,1.0,0.0334
+light switch,light_switch,-0.41205,-0.41201,1,1.0,0.0333
+light switch,light_switch,-0.41045,-0.41042,1,1.0,0.0332
+light switch,light_switch,-0.40886,-0.40883,1,1.0,0.0331
+light switch,light_switch,-0.40727,-0.40724,1,1.0,0.0329
+light switch,light_switch,-0.40568,-0.40565,1,1.0,0.0328
+light switch,light_switch,-0.40409,-0.40406,1,1.0,0.0327
+light switch,light_switch,-0.4025,-0.40247,1,1.0,0.0326
+light switch,light_switch,-0.40091,-0.40088,1,1.0,0.0324
+light switch,light_switch,-0.39932,-0.39929,1,1.0,0.0323
+light switch,light_switch,-0.39773,-0.3977,1,1.0,0.0322
+light switch,light_switch,-0.39614,-0.3961,1,1.0,0.032
+light switch,light_switch,-0.39455,-0.39451,1,1.0,0.0319
+light switch,light_switch,-0.39295,-0.39292,1,1.0,0.0318
+light switch,light_switch,-0.39136,-0.39133,1,1.0,0.0317
+light switch,light_switch,-0.38977,-0.38974,0,0.0,0.0315
+light switch,light_switch,-0.38818,-0.38815,0,0.0,0.0314
+light switch,light_switch,-0.38659,-0.38656,0,0.0,0.0313
+light switch,light_switch,-0.385,-0.38497,0,0.0,0.0312
+light switch,light_switch,-0.38341,-0.38338,0,0.0,0.031
+light switch,light_switch,-0.38182,-0.38179,0,0.0,0.0309
+light switch,light_switch,-0.38023,-0.3802,0,0.0,0.0308
+light switch,light_switch,-0.37864,-0.3786,0,0.0,0.0307
+light switch,light_switch,-0.37705,-0.37701,0,0.0,0.0305
+light switch,light_switch,-0.37545,-0.37542,0,0.0,0.0304
+light switch,light_switch,-0.37386,-0.37383,0,0.0,0.0303
+light switch,light_switch,-0.37227,-0.37224,0,0.0,0.0301
+light switch,light_switch,-0.37068,-0.37065,0,0.0,0.03
+light switch,light_switch,-0.36909,-0.36906,0,0.0,0.0299
+light switch,light_switch,-0.3675,-0.36747,0,0.0,0.0298
+light switch,light_switch,-0.36591,-0.36588,0,0.0,0.0296
+light switch,light_switch,-0.36432,-0.36429,0,0.0,0.0295
+light switch,light_switch,-0.36273,-0.3627,0,0.0,0.0294
+light switch,light_switch,-0.36114,-0.3611,0,0.0,0.0293
+light switch,light_switch,-0.35955,-0.35951,0,0.0,0.0291
+light switch,light_switch,-0.35795,-0.35792,0,0.0,0.029
+light switch,light_switch,-0.35636,-0.35633,0,0.0,0.0289
+light switch,light_switch,-0.35477,-0.35474,0,0.0,0.0287
+light switch,light_switch,-0.35318,-0.35315,0,0.0,0.0286
+light switch,light_switch,-0.35159,-0.35156,0,0.0,0.0285
+light switch,light_switch,-0.35,-0.34997,0,0.0,0.0284
+light switch,light_switch,-0.34841,-0.34838,0,0.0,0.0282
+light switch,light_switch,-0.34682,-0.34679,0,0.0,0.0281
+light switch,light_switch,-0.34523,-0.3452,0,0.0,0.028
+light switch,light_switch,-0.34364,-0.3436,0,0.0,0.0279
+light switch,light_switch,-0.34205,-0.34201,0,0.0,0.0277
+light switch,light_switch,-0.34045,-0.34042,0,0.0,0.0276
+light switch,light_switch,-0.33886,-0.33883,0,0.0,0.0275
+light switch,light_switch,-0.33727,-0.33724,0,0.0,0.0273
+light switch,light_switch,-0.33568,-0.33565,0,0.0,0.0272
+light switch,light_switch,-0.33409,-0.33406,0,0.0,0.0271
+light switch,light_switch,-0.3325,-0.33247,0,0.0,0.027
+light switch,light_switch,-0.33091,-0.33088,0,0.0,0.0268
+light switch,light_switch,-0.32932,-0.32929,0,0.0,0.0267
+light switch,light_switch,-0.32773,-0.3277,0,0.0,0.0266
+light switch,light_switch,-0.32614,-0.3261,0,0.0,0.0264
+light switch,light_switch,-0.32455,-0.32451,0,0.0,0.0263
+light switch,light_switch,-0.32295,-0.32292,0,0.0,0.0262
+light switch,light_switch,-0.32136,-0.32133,0,0.0,0.0261
+light switch,light_switch,-0.31977,-0.31974,0,0.0,0.0259
+light switch,light_switch,-0.31818,-0.31815,0,0.0,0.0258
+light switch,light_switch,-0.31659,-0.31656,0,0.0,0.0257
+light switch,light_switch,-0.315,-0.31497,0,0.0,0.0256
+light switch,light_switch,-0.31341,-0.31338,0,0.0,0.0254
+light switch,light_switch,-0.31182,-0.31179,0,0.0,0.0253
+light switch,light_switch,-0.31023,-0.3102,0,0.0,0.0252
+light switch,light_switch,-0.30864,-0.3086,0,0.0,0.025
+light switch,light_switch,-0.30705,-0.30701,0,0.0,0.0249
+light switch,light_switch,-0.30545,-0.30542,0,0.0,0.0248
+light switch,light_switch,-0.30386,-0.30383,0,0.0,0.0247
+light switch,light_switch,-0.30227,-0.30224,0,0.0,0.0245
+light switch,light_switch,-0.30068,-0.30065,0,0.0,0.0244
+light switch,light_switch,-0.29909,-0.29906,0,0.0,0.0243
+light switch,light_switch,-0.2975,-0.29747,0,0.0,0.0241
+light switch,light_switch,-0.29591,-0.29588,0,0.0,0.024
+light switch,light_switch,-0.29432,-0.29429,0,0.0,0.0239
+light switch,light_switch,-0.29273,-0.2927,0,0.0,0.0238
+light switch,light_switch,-0.29114,-0.2911,0,0.0,0.0236
+light switch,light_switch,-0.28955,-0.28951,0,0.0,0.0235
+light switch,light_switch,-0.28795,-0.28792,0,0.0,0.0234
+light switch,light_switch,-0.28636,-0.28633,0,0.0,0.0232
+light switch,light_switch,-0.28477,-0.28474,0,0.0,0.0231
+light switch,light_switch,-0.28318,-0.28315,0,0.0,0.023
+light switch,light_switch,-0.28159,-0.28156,0,0.0,0.0229
+light switch,light_switch,-0.28,-0.27997,0,0.0,0.0227
+light switch,light_switch,-0.27841,-0.27838,0,0.0,0.0226
+light switch,light_switch,-0.27682,-0.27679,0,0.0,0.0225
+light switch,light_switch,-0.27523,-0.2752,0,0.0,0.0224
+light switch,light_switch,-0.27364,-0.2736,0,0.0,0.0222
+light switch,light_switch,-0.27205,-0.27201,0,0.0,0.0221
+light switch,light_switch,-0.27045,-0.27042,0,0.0,0.022
+light switch,light_switch,-0.26886,-0.26883,0,0.0,0.0218
+light switch,light_switch,-0.26727,-0.26724,0,0.0,0.0217
+light switch,light_switch,-0.26568,-0.26565,0,0.0,0.0216
+light switch,light_switch,-0.26409,-0.26406,0,0.0,0.0215
+light switch,light_switch,-0.2625,-0.26247,0,0.0,0.0213
+light switch,light_switch,-0.26091,-0.26088,0,0.0,0.0212
+light switch,light_switch,-0.25932,-0.25929,0,0.0,0.0211
+light switch,light_switch,-0.25773,-0.2577,0,0.0,0.0209
+light switch,light_switch,-0.25614,-0.2561,0,0.0,0.0208
+light switch,light_switch,-0.25455,-0.25451,0,0.0,0.0207
+light switch,light_switch,-0.25295,-0.25292,0,0.0,0.0206
+light switch,light_switch,-0.25136,-0.25133,0,0.0,0.0204
+light switch,light_switch,-0.24977,-0.24974,0,0.0,0.0203
+light switch,light_switch,-0.24818,-0.24815,0,0.0,0.0202
+light switch,light_switch,-0.24659,-0.24656,0,0.0,0.02
+light switch,light_switch,-0.245,-0.24497,0,0.0,0.0199
+light switch,light_switch,-0.24341,-0.24338,0,0.0,0.0198
+light switch,light_switch,-0.24182,-0.24179,0,0.0,0.0197
+light switch,light_switch,-0.24023,-0.2402,0,0.0,0.0195
+light switch,light_switch,-0.23864,-0.2386,0,0.0,0.0194
+light switch,light_switch,-0.23705,-0.23701,0,0.0,0.0193
+light switch,light_switch,-0.23545,-0.23542,0,0.0,0.0191
+light switch,light_switch,-0.23386,-0.23383,0,0.0,0.019
+light switch,light_switch,-0.23227,-0.23224,0,0.0,0.0189
+light switch,light_switch,-0.23068,-0.23065,0,0.0,0.0188
+light switch,light_switch,-0.22909,-0.22906,0,0.0,0.0186
+light switch,light_switch,-0.2275,-0.22747,0,0.0,0.0185
+light switch,light_switch,-0.22591,-0.22588,0,0.0,0.0184
+light switch,light_switch,-0.22432,-0.22429,0,0.0,0.0182
+light switch,light_switch,-0.22273,-0.2227,0,0.0,0.0181
+light switch,light_switch,-0.22114,-0.2211,0,0.0,0.018
+light switch,light_switch,-0.21955,-0.21951,0,0.0,0.0179
+light switch,light_switch,-0.21795,-0.21792,0,0.0,0.0177
+light switch,light_switch,-0.21636,-0.21633,0,0.0,0.0176
+light switch,light_switch,-0.21477,-0.21474,0,0.0,0.0175
+light switch,light_switch,-0.21318,-0.21315,0,0.0,0.0173
+light switch,light_switch,-0.21159,-0.21156,0,0.0,0.0172
+light switch,light_switch,-0.21,-0.20997,0,0.0,0.0171
+light switch,light_switch,-0.20841,-0.20838,0,0.0,0.017
+light switch,light_switch,-0.20682,-0.20679,0,0.0,0.0168
+light switch,light_switch,-0.20523,-0.2052,0,0.0,0.0167
+light switch,light_switch,-0.20364,-0.2036,0,0.0,0.0166
+light switch,light_switch,-0.20205,-0.20201,0,0.0,0.0164
+light switch,light_switch,-0.20045,-0.20042,0,0.0,0.0163
+light switch,light_switch,-0.19886,-0.19883,0,0.0,0.0162
+light switch,light_switch,-0.19727,-0.19724,0,0.0,0.0161
+light switch,light_switch,-0.19568,-0.19565,0,0.0,0.0159
+light switch,light_switch,-0.19409,-0.19406,0,0.0,0.0158
+light switch,light_switch,-0.1925,-0.19247,0,0.0,0.0157
+light switch,light_switch,-0.19091,-0.19088,0,0.0,0.0155
+light switch,light_switch,-0.18932,-0.18929,0,0.0,0.0154
+light switch,light_switch,-0.18773,-0.1877,0,0.0,0.0153
+light switch,light_switch,-0.18614,-0.1861,0,0.0,0.0152
+light switch,light_switch,-0.18455,-0.18451,0,0.0,0.015
+light switch,light_switch,-0.18295,-0.18292,0,0.0,0.0149
+light switch,light_switch,-0.18136,-0.18133,0,0.0,0.0148
+light switch,light_switch,-0.17977,-0.17974,0,0.0,0.0146
+light switch,light_switch,-0.17818,-0.17815,0,0.0,0.0145
+light switch,light_switch,-0.17659,-0.17656,0,0.0,0.0144
+light switch,light_switch,-0.175,-0.17497,0,0.0,0.0143
+light switch,light_switch,-0.17341,-0.17338,0,0.0,0.0141
+light switch,light_switch,-0.17182,-0.17179,0,0.0,0.014
+light switch,light_switch,-0.17023,-0.1702,0,0.0,0.0139
+light switch,light_switch,-0.16864,-0.1686,0,0.0,0.0137
+light switch,light_switch,-0.16705,-0.16701,0,0.0,0.0136
+light switch,light_switch,-0.16545,-0.16542,0,0.0,0.0135
+light switch,light_switch,-0.16386,-0.16383,0,0.0,0.0133
+light switch,light_switch,-0.16227,-0.16224,0,0.0,0.0132
+light switch,light_switch,-0.16068,-0.16065,0,0.0,0.0131
+light switch,light_switch,-0.15909,-0.15906,0,0.0,0.013
+light switch,light_switch,-0.1575,-0.15747,0,0.0,0.0128
+light switch,light_switch,-0.15591,-0.15588,0,0.0,0.0127
+light switch,light_switch,-0.15432,-0.15429,0,0.0,0.0126
+light switch,light_switch,-0.15273,-0.1527,0,0.0,0.0124
+light switch,light_switch,-0.15114,-0.1511,0,0.0,0.0123
+light switch,light_switch,-0.14955,-0.14951,0,0.0,0.0122
+light switch,light_switch,-0.14795,-0.14792,0,0.0,0.0121
+light switch,light_switch,-0.14636,-0.14633,0,0.0,0.0119
+light switch,light_switch,-0.14477,-0.14474,0,0.0,0.0118
+light switch,light_switch,-0.14318,-0.14315,0,0.0,0.0117
+light switch,light_switch,-0.14159,-0.14156,0,0.0,0.0115
+light switch,light_switch,-0.14,-0.13997,0,0.0,0.0114
+light switch,light_switch,-0.13841,-0.13838,0,0.0,0.0113
+light switch,light_switch,-0.13682,-0.13679,0,0.0,0.0112
+light switch,light_switch,-0.13523,-0.1352,0,0.0,0.011
+light switch,light_switch,-0.13364,-0.1336,0,0.0,0.0109
+light switch,light_switch,-0.13205,-0.13201,0,0.0,0.0108
+light switch,light_switch,-0.13045,-0.13042,0,0.0,0.0106
+light switch,light_switch,-0.12886,-0.12883,0,0.0,0.0105
+light switch,light_switch,-0.12727,-0.12724,0,0.0,0.0104
+light switch,light_switch,-0.12568,-0.12565,0,0.0,0.0103
+light switch,light_switch,-0.12409,-0.12406,0,0.0,0.0101
+light switch,light_switch,-0.1225,-0.12247,0,0.0,0.01
+light switch,light_switch,-0.12091,-0.12088,0,0.0,0.0099
+light switch,light_switch,-0.11932,-0.11929,0,0.0,0.0097
+light switch,light_switch,-0.11773,-0.1177,0,0.0,0.0096
+light switch,light_switch,-0.11614,-0.1161,0,0.0,0.0095
+light switch,light_switch,-0.11455,-0.11451,0,0.0,0.0093
+light switch,light_switch,-0.11295,-0.11292,0,0.0,0.0092
+light switch,light_switch,-0.11136,-0.11133,0,0.0,0.0091
+light switch,light_switch,-0.10977,-0.10974,0,0.0,0.009
+light switch,light_switch,-0.10818,-0.10815,0,0.0,0.0088
+light switch,light_switch,-0.10659,-0.10656,0,0.0,0.0087
+light switch,light_switch,-0.105,-0.10497,0,0.0,0.0086
+light switch,light_switch,-0.10341,-0.10338,0,0.0,0.0084
+light switch,light_switch,-0.10182,-0.10179,0,0.0,0.0083
+light switch,light_switch,-0.10023,-0.1002,0,0.0,0.0082
+light switch,light_switch,-0.09864,-0.0986,0,0.0,0.0081
+light switch,light_switch,-0.09705,-0.09701,0,0.0,0.0079
+light switch,light_switch,-0.09545,-0.09542,0,0.0,0.0078
+light switch,light_switch,-0.09386,-0.09383,0,0.0,0.0077
+light switch,light_switch,-0.09227,-0.09224,0,0.0,0.0075
+light switch,light_switch,-0.09068,-0.09065,0,0.0,0.0074
+light switch,light_switch,-0.08909,-0.08906,0,0.0,0.0073
+light switch,light_switch,-0.0875,-0.08747,0,0.0,0.0072
+light switch,light_switch,-0.08591,-0.08588,0,0.0,0.007
+light switch,light_switch,-0.08432,-0.08429,0,0.0,0.0069
+light switch,light_switch,-0.08273,-0.0827,0,0.0,0.0068
+light switch,light_switch,-0.08114,-0.0811,0,0.0,0.0066
+light switch,light_switch,-0.07955,-0.07951,0,0.0,0.0065
+light switch,light_switch,-0.07795,-0.07792,0,0.0,0.0064
+light switch,light_switch,-0.07636,-0.07633,0,0.0,0.0062
+light switch,light_switch,-0.07477,-0.07474,0,0.0,0.0061
+light switch,light_switch,-0.07318,-0.07315,0,0.0,0.006
+light switch,light_switch,-0.07159,-0.07156,0,0.0,0.0059
+light switch,light_switch,-0.07,-0.06997,0,0.0,0.0057
+light switch,light_switch,-0.06841,-0.06838,0,0.0,0.0056
+light switch,light_switch,-0.06682,-0.06679,0,0.0,0.0055
+light switch,light_switch,-0.06523,-0.0652,0,0.0,0.0053
+light switch,light_switch,-0.06364,-0.0636,0,0.0,0.0052
+light switch,light_switch,-0.06205,-0.06201,0,0.0,0.0051
+light switch,light_switch,-0.06045,-0.06042,0,0.0,0.005
+light switch,light_switch,-0.05886,-0.05883,0,0.0,0.0048
+light switch,light_switch,-0.05727,-0.05724,0,0.0,0.0047
+light switch,light_switch,-0.05568,-0.05565,0,0.0,0.0046
+light switch,light_switch,-0.05409,-0.05406,0,0.0,0.0044
+light switch,light_switch,-0.0525,-0.05247,0,0.0,0.0043
+light switch,light_switch,-0.05091,-0.05088,0,0.0,0.0042
+light switch,light_switch,-0.04932,-0.04929,0,0.0,0.004
+light switch,light_switch,-0.04773,-0.0477,0,0.0,0.0039
+light switch,light_switch,-0.04614,-0.0461,0,0.0,0.0038
+light switch,light_switch,-0.04455,-0.04451,0,0.0,0.0037
+light switch,light_switch,-0.04295,-0.04292,0,0.0,0.0035
+light switch,light_switch,-0.04136,-0.04133,0,0.0,0.0034
+light switch,light_switch,-0.03977,-0.03974,0,0.0,0.0033
+light switch,light_switch,-0.03818,-0.03815,0,0.0,0.0031
+light switch,light_switch,-0.03659,-0.03656,0,0.0,0.003
+light switch,light_switch,-0.035,-0.03497,0,0.0,0.0029
+light switch,light_switch,-0.03341,-0.03338,0,0.0,0.0028
+light switch,light_switch,-0.03182,-0.03179,0,0.0,0.0026
+light switch,light_switch,-0.03023,-0.0302,0,0.0,0.0025
+light switch,light_switch,-0.02864,-0.0286,0,0.0,0.0024
+light switch,light_switch,-0.02705,-0.02701,0,0.0,0.0022
+light switch,light_switch,-0.02545,-0.02542,0,0.0,0.0021
+light switch,light_switch,-0.02386,-0.02383,0,0.0,0.002
+light switch,light_switch,-0.02227,-0.02224,0,0.0,0.0018
+light switch,light_switch,-0.02068,-0.02065,0,0.0,0.0017
+light switch,light_switch,-0.01909,-0.01906,0,0.0,0.0016
+light switch,light_switch,-0.0175,-0.01747,0,0.0,0.0015
+light switch,light_switch,-0.01591,-0.01588,0,0.0,0.0013
+light switch,light_switch,-0.01432,-0.01429,0,0.0,0.0012
+light switch,light_switch,-0.01273,-0.0127,0,0.0,0.0011
+light switch,light_switch,-0.01114,-0.0111,0,0.0,0.0009
+light switch,light_switch,-0.00955,-0.00951,0,0.0,0.0008
+light switch,light_switch,-0.00795,-0.00792,0,0.0,0.0007
+light switch,light_switch,-0.00636,-0.00633,0,0.0,0.0006
+light switch,light_switch,-0.00477,-0.00474,0,0.0,0.0004
+light switch,light_switch,-0.00318,-0.00315,0,0.0,0.0003
+light switch,light_switch,-0.00159,-0.00156,0,0.0,0.0002
+light switch,light_switch,0.0,1e-05,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.57,-1.56997,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.56643,-1.56641,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.56286,-1.56284,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.5593,-1.55927,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.55573,-1.5557,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.55216,-1.55213,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.54859,-1.54857,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.54502,-1.545,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.54145,-1.54143,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.53789,-1.53786,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.53432,-1.53429,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.53075,-1.53073,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.52718,-1.52716,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.52361,-1.52359,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.52005,-1.52002,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.51648,-1.51645,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.51291,-1.51288,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.50934,-1.50932,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.50577,-1.50575,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.5022,-1.50218,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.49864,-1.49861,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.49507,-1.49504,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.4915,-1.49148,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.48793,-1.48791,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.48436,-1.48434,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.4808,-1.48077,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.47723,-1.4772,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.47366,-1.47363,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.47009,-1.47007,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.46652,-1.4665,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.46295,-1.46293,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.45939,-1.45936,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.45582,-1.45579,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.45225,-1.45223,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.44868,-1.44866,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.44511,-1.44509,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.44155,-1.44152,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.43798,-1.43795,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.43441,-1.43438,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.43084,-1.43082,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.42727,-1.42725,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.4237,-1.42368,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.42014,-1.42011,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.41657,-1.41654,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.413,-1.41298,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.40943,-1.40941,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.40586,-1.40584,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.4023,-1.40227,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.39873,-1.3987,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.39516,-1.39513,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.39159,-1.39157,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.38802,-1.388,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.38445,-1.38443,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.38089,-1.38086,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.37732,-1.37729,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.37375,-1.37373,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.37018,-1.37016,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.36661,-1.36659,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.36305,-1.36302,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.35948,-1.35945,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.35591,-1.35588,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.35234,-1.35232,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.34877,-1.34875,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.3452,-1.34518,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.34164,-1.34161,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.33807,-1.33804,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.3345,-1.33448,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.33093,-1.33091,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.32736,-1.32734,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.3238,-1.32377,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.32023,-1.3202,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.31666,-1.31663,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.31309,-1.31307,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.30952,-1.3095,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.30595,-1.30593,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.30239,-1.30236,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.29882,-1.29879,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.29525,-1.29523,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.29168,-1.29166,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.28811,-1.28809,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.28455,-1.28452,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.28098,-1.28095,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.27741,-1.27739,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.27384,-1.27382,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.27027,-1.27025,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.2667,-1.26668,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.26314,-1.26311,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.25957,-1.25954,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.256,-1.25598,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.25243,-1.25241,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.24886,-1.24884,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.2453,-1.24527,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.24173,-1.2417,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.23816,-1.23814,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.23459,-1.23457,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.23102,-1.231,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.22745,-1.22743,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.22389,-1.22386,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.22032,-1.22029,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.21675,-1.21673,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.21318,-1.21316,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.20961,-1.20959,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.20605,-1.20602,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.20248,-1.20245,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.19891,-1.19889,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.19534,-1.19532,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.19177,-1.19175,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.1882,-1.18818,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.18464,-1.18461,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.18107,-1.18104,0,0.0,0.0
+bottom burner,knob_Joint_2,-1.1775,-1.17748,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.17393,-1.17391,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.17036,-1.17034,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.1668,-1.16677,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.16323,-1.1632,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.15966,-1.15964,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.15609,-1.15607,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.15252,-1.1525,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.14895,-1.14893,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.14539,-1.14536,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.14182,-1.14179,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.13825,-1.13823,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.13468,-1.13466,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.13111,-1.13109,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.12755,-1.12752,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.12398,-1.12395,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.12041,-1.12039,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.11684,-1.11682,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.11327,-1.11325,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.1097,-1.10968,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.10614,-1.10611,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.10257,-1.10254,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.099,-1.09898,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.09543,-1.09541,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.09186,-1.09184,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.0883,-1.08827,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.08473,-1.0847,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.08116,-1.08114,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.07759,-1.07757,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.07402,-1.074,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.07045,-1.07043,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.06689,-1.06686,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.06332,-1.06329,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.05975,-1.05973,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.05618,-1.05616,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.05261,-1.05259,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.04905,-1.04902,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.04548,-1.04545,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.04191,-1.04189,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.03834,-1.03832,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.03477,-1.03475,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.0312,-1.03118,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.02764,-1.02761,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.02407,-1.02404,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.0205,-1.02048,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.01693,-1.01691,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.01336,-1.01334,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.0098,-1.00977,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.00623,-1.0062,1,1.0,0.0
+bottom burner,knob_Joint_2,-1.00266,-1.00264,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.99909,-0.99907,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.99552,-0.9955,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.99195,-0.99193,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.98839,-0.98836,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.98482,-0.98479,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.98125,-0.98123,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.97768,-0.97766,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.97411,-0.97409,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.97055,-0.97052,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.96698,-0.96695,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.96341,-0.96339,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.95984,-0.95982,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.95627,-0.95625,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.9527,-0.95268,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.94914,-0.94911,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.94557,-0.94554,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.942,-0.94198,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.93843,-0.93841,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.93486,-0.93484,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.9313,-0.93127,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.92773,-0.9277,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.92416,-0.92414,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.92059,-0.92057,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.91702,-0.917,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.91345,-0.91343,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.90989,-0.90986,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.90632,-0.90629,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.90275,-0.90273,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.89918,-0.89916,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.89561,-0.89559,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.89205,-0.89202,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.88848,-0.88845,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.88491,-0.88489,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.88134,-0.88132,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.87777,-0.87775,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.8742,-0.87418,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.87064,-0.87061,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.86707,-0.86704,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.8635,-0.86348,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.85993,-0.85991,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.85636,-0.85634,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.8528,-0.85277,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.84923,-0.8492,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.84566,-0.84564,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.84209,-0.84207,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.83852,-0.8385,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.83495,-0.83493,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.83139,-0.83136,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.82782,-0.82779,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.82425,-0.82423,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.82068,-0.82066,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.81711,-0.81709,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.81355,-0.81352,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.80998,-0.80995,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.80641,-0.80639,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.80284,-0.80282,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.79927,-0.79925,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.7957,-0.79568,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.79214,-0.79211,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.78857,-0.78854,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.785,-0.78498,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.78143,-0.78141,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.77786,-0.77784,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.7743,-0.77427,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.77073,-0.7707,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.76716,-0.76714,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.76359,-0.76357,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.76002,-0.76,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.75645,-0.75643,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.75289,-0.75286,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.74932,-0.74929,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.74575,-0.74573,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.74218,-0.74216,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.73861,-0.73859,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.73505,-0.73502,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.73148,-0.73145,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.72791,-0.72789,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.72434,-0.72432,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.72077,-0.72075,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.7172,-0.71718,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.71364,-0.71361,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.71007,-0.71004,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.7065,-0.70648,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.70293,-0.70291,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.69936,-0.69934,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.6958,-0.69577,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.69223,-0.6922,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.68866,-0.68864,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.68509,-0.68507,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.68152,-0.6815,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.67795,-0.67793,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.67439,-0.67436,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.67082,-0.67079,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.66725,-0.66723,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.66368,-0.66366,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.66011,-0.66009,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.65655,-0.65652,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.65298,-0.65295,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.64941,-0.64939,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.64584,-0.64582,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.64227,-0.64225,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.6387,-0.63868,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.63514,-0.63511,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.63157,-0.63154,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.628,-0.62798,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.62443,-0.62441,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.62086,-0.62084,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.6173,-0.61727,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.61373,-0.6137,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.61016,-0.61014,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.60659,-0.60657,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.60302,-0.603,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.59945,-0.59943,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.59589,-0.59586,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.59232,-0.59229,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.58875,-0.58873,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.58518,-0.58516,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.58161,-0.58159,1,1.0,0.0
+bottom burner,knob_Joint_2,-0.57805,-0.57802,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.57448,-0.57445,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.57091,-0.57089,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.56734,-0.56732,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.56377,-0.56375,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.5602,-0.56018,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.55664,-0.55661,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.55307,-0.55305,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.5495,-0.54948,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.54593,-0.54591,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.54236,-0.54234,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.5388,-0.53877,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.53523,-0.5352,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.53166,-0.53164,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.52809,-0.52807,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.52452,-0.5245,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.52095,-0.52093,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.51739,-0.51736,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.51382,-0.5138,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.51025,-0.51023,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.50668,-0.50666,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.50311,-0.50309,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.49955,-0.49952,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.49598,-0.49595,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.49241,-0.49239,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.48884,-0.48882,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.48527,-0.48525,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.4817,-0.48168,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.47814,-0.47811,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.47457,-0.47455,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.471,-0.47098,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.46743,-0.46741,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.46386,-0.46384,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.4603,-0.46027,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.45673,-0.4567,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.45316,-0.45314,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.44959,-0.44957,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.44602,-0.446,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.44245,-0.44243,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.43889,-0.43886,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.43532,-0.4353,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.43175,-0.43173,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.42818,-0.42816,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.42461,-0.42459,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.42105,-0.42102,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.41748,-0.41745,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.41391,-0.41389,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.41034,-0.41032,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.40677,-0.40675,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.4032,-0.40318,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.39964,-0.39961,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.39607,-0.39605,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.3925,-0.39248,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.38893,-0.38891,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.38536,-0.38534,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.3818,-0.38177,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.37823,-0.3782,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.37466,-0.37464,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.37109,-0.37107,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.36752,-0.3675,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.36395,-0.36393,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.36039,-0.36036,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.35682,-0.3568,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.35325,-0.35323,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.34968,-0.34966,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.34611,-0.34609,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.34255,-0.34252,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.33898,-0.33895,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.33541,-0.33539,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.33184,-0.33182,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.32827,-0.32825,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.3247,-0.32468,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.32114,-0.32111,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.31757,-0.31755,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.314,-0.31398,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.31043,-0.31041,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.30686,-0.30684,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.3033,-0.30327,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.29973,-0.2997,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.29616,-0.29614,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.29259,-0.29257,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.28902,-0.289,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.28545,-0.28543,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.28189,-0.28186,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.27832,-0.2783,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.27475,-0.27473,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.27118,-0.27116,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.26761,-0.26759,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.26405,-0.26402,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.26048,-0.26045,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.25691,-0.25689,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.25334,-0.25332,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.24977,-0.24975,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.2462,-0.24618,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.24264,-0.24261,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.23907,-0.23905,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.2355,-0.23548,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.23193,-0.23191,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.22836,-0.22834,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.2248,-0.22477,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.22123,-0.2212,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.21766,-0.21764,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.21409,-0.21407,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.21052,-0.2105,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.20695,-0.20693,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.20339,-0.20336,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.19982,-0.1998,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.19625,-0.19623,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.19268,-0.19266,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.18911,-0.18909,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.18555,-0.18552,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.18198,-0.18195,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.17841,-0.17839,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.17484,-0.17482,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.17127,-0.17125,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.1677,-0.16768,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.16414,-0.16411,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.16057,-0.16055,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.157,-0.15698,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.15343,-0.15341,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.14986,-0.14984,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.1463,-0.14627,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.14273,-0.1427,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.13916,-0.13914,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.13559,-0.13557,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.13202,-0.132,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.12845,-0.12843,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.12489,-0.12486,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.12132,-0.1213,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.11775,-0.11773,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.11418,-0.11416,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.11061,-0.11059,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.10705,-0.10702,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.10348,-0.10345,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.09991,-0.09989,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.09634,-0.09632,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.09277,-0.09275,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.0892,-0.08918,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.08564,-0.08561,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.08207,-0.08205,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.0785,-0.07848,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.07493,-0.07491,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.07136,-0.07134,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.0678,-0.06777,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.06423,-0.0642,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.06066,-0.06064,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.05709,-0.05707,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.05352,-0.0535,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.04995,-0.04993,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.04639,-0.04636,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.04282,-0.0428,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.03925,-0.03923,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.03568,-0.03566,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.03211,-0.03209,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.02855,-0.02852,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.02498,-0.02495,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.02141,-0.02139,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.01784,-0.01782,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.01427,-0.01425,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.0107,-0.01068,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.00714,-0.00711,0,0.0,0.0
+bottom burner,knob_Joint_2,-0.00357,-0.00355,0,0.0,0.0
+bottom burner,knob_Joint_2,0.0,1e-05,0,0.0,0.0
+top burner,knob_Joint_4,-1.57,-1.56997,0,0.0,0.0
+top burner,knob_Joint_4,-1.56643,-1.56641,0,0.0,0.0
+top burner,knob_Joint_4,-1.56286,-1.56284,0,0.0,0.0
+top burner,knob_Joint_4,-1.5593,-1.55927,0,0.0,0.0
+top burner,knob_Joint_4,-1.55573,-1.5557,0,0.0,0.0
+top burner,knob_Joint_4,-1.55216,-1.55213,0,0.0,0.0
+top burner,knob_Joint_4,-1.54859,-1.54857,0,0.0,0.0
+top burner,knob_Joint_4,-1.54502,-1.545,0,0.0,0.0
+top burner,knob_Joint_4,-1.54145,-1.54143,0,0.0,0.0
+top burner,knob_Joint_4,-1.53789,-1.53786,0,0.0,0.0
+top burner,knob_Joint_4,-1.53432,-1.53429,0,0.0,0.0
+top burner,knob_Joint_4,-1.53075,-1.53073,0,0.0,0.0
+top burner,knob_Joint_4,-1.52718,-1.52716,0,0.0,0.0
+top burner,knob_Joint_4,-1.52361,-1.52359,0,0.0,0.0
+top burner,knob_Joint_4,-1.52005,-1.52002,0,0.0,0.0
+top burner,knob_Joint_4,-1.51648,-1.51645,0,0.0,0.0
+top burner,knob_Joint_4,-1.51291,-1.51288,0,0.0,0.0
+top burner,knob_Joint_4,-1.50934,-1.50932,0,0.0,0.0
+top burner,knob_Joint_4,-1.50577,-1.50575,0,0.0,0.0
+top burner,knob_Joint_4,-1.5022,-1.50218,0,0.0,0.0
+top burner,knob_Joint_4,-1.49864,-1.49861,0,0.0,0.0
+top burner,knob_Joint_4,-1.49507,-1.49504,0,0.0,0.0
+top burner,knob_Joint_4,-1.4915,-1.49148,0,0.0,0.0
+top burner,knob_Joint_4,-1.48793,-1.48791,0,0.0,0.0
+top burner,knob_Joint_4,-1.48436,-1.48434,0,0.0,0.0
+top burner,knob_Joint_4,-1.4808,-1.48077,0,0.0,0.0
+top burner,knob_Joint_4,-1.47723,-1.4772,0,0.0,0.0
+top burner,knob_Joint_4,-1.47366,-1.47363,0,0.0,0.0
+top burner,knob_Joint_4,-1.47009,-1.47007,0,0.0,0.0
+top burner,knob_Joint_4,-1.46652,-1.4665,0,0.0,0.0
+top burner,knob_Joint_4,-1.46295,-1.46293,0,0.0,0.0
+top burner,knob_Joint_4,-1.45939,-1.45936,0,0.0,0.0
+top burner,knob_Joint_4,-1.45582,-1.45579,0,0.0,0.0
+top burner,knob_Joint_4,-1.45225,-1.45223,0,0.0,0.0
+top burner,knob_Joint_4,-1.44868,-1.44866,0,0.0,0.0
+top burner,knob_Joint_4,-1.44511,-1.44509,0,0.0,0.0
+top burner,knob_Joint_4,-1.44155,-1.44152,0,0.0,0.0
+top burner,knob_Joint_4,-1.43798,-1.43795,0,0.0,0.0
+top burner,knob_Joint_4,-1.43441,-1.43438,0,0.0,0.0
+top burner,knob_Joint_4,-1.43084,-1.43082,0,0.0,0.0
+top burner,knob_Joint_4,-1.42727,-1.42725,0,0.0,0.0
+top burner,knob_Joint_4,-1.4237,-1.42368,0,0.0,0.0
+top burner,knob_Joint_4,-1.42014,-1.42011,0,0.0,0.0
+top burner,knob_Joint_4,-1.41657,-1.41654,0,0.0,0.0
+top burner,knob_Joint_4,-1.413,-1.41298,0,0.0,0.0
+top burner,knob_Joint_4,-1.40943,-1.40941,0,0.0,0.0
+top burner,knob_Joint_4,-1.40586,-1.40584,0,0.0,0.0
+top burner,knob_Joint_4,-1.4023,-1.40227,0,0.0,0.0
+top burner,knob_Joint_4,-1.39873,-1.3987,0,0.0,0.0
+top burner,knob_Joint_4,-1.39516,-1.39513,0,0.0,0.0
+top burner,knob_Joint_4,-1.39159,-1.39157,0,0.0,0.0
+top burner,knob_Joint_4,-1.38802,-1.388,0,0.0,0.0
+top burner,knob_Joint_4,-1.38445,-1.38443,0,0.0,0.0
+top burner,knob_Joint_4,-1.38089,-1.38086,0,0.0,0.0
+top burner,knob_Joint_4,-1.37732,-1.37729,0,0.0,0.0
+top burner,knob_Joint_4,-1.37375,-1.37373,0,0.0,0.0
+top burner,knob_Joint_4,-1.37018,-1.37016,0,0.0,0.0
+top burner,knob_Joint_4,-1.36661,-1.36659,0,0.0,0.0
+top burner,knob_Joint_4,-1.36305,-1.36302,0,0.0,0.0
+top burner,knob_Joint_4,-1.35948,-1.35945,0,0.0,0.0
+top burner,knob_Joint_4,-1.35591,-1.35588,0,0.0,0.0
+top burner,knob_Joint_4,-1.35234,-1.35232,0,0.0,0.0
+top burner,knob_Joint_4,-1.34877,-1.34875,0,0.0,0.0
+top burner,knob_Joint_4,-1.3452,-1.34518,0,0.0,0.0
+top burner,knob_Joint_4,-1.34164,-1.34161,0,0.0,0.0
+top burner,knob_Joint_4,-1.33807,-1.33804,0,0.0,0.0
+top burner,knob_Joint_4,-1.3345,-1.33448,0,0.0,0.0
+top burner,knob_Joint_4,-1.33093,-1.33091,0,0.0,0.0
+top burner,knob_Joint_4,-1.32736,-1.32734,0,0.0,0.0
+top burner,knob_Joint_4,-1.3238,-1.32377,0,0.0,0.0
+top burner,knob_Joint_4,-1.32023,-1.3202,0,0.0,0.0
+top burner,knob_Joint_4,-1.31666,-1.31663,0,0.0,0.0
+top burner,knob_Joint_4,-1.31309,-1.31307,0,0.0,0.0
+top burner,knob_Joint_4,-1.30952,-1.3095,0,0.0,0.0
+top burner,knob_Joint_4,-1.30595,-1.30593,0,0.0,0.0
+top burner,knob_Joint_4,-1.30239,-1.30236,0,0.0,0.0
+top burner,knob_Joint_4,-1.29882,-1.29879,0,0.0,0.0
+top burner,knob_Joint_4,-1.29525,-1.29523,0,0.0,0.0
+top burner,knob_Joint_4,-1.29168,-1.29166,0,0.0,0.0
+top burner,knob_Joint_4,-1.28811,-1.28809,0,0.0,0.0
+top burner,knob_Joint_4,-1.28455,-1.28452,0,0.0,0.0
+top burner,knob_Joint_4,-1.28098,-1.28095,0,0.0,0.0
+top burner,knob_Joint_4,-1.27741,-1.27739,0,0.0,0.0
+top burner,knob_Joint_4,-1.27384,-1.27382,0,0.0,0.0
+top burner,knob_Joint_4,-1.27027,-1.27025,0,0.0,0.0
+top burner,knob_Joint_4,-1.2667,-1.26668,0,0.0,0.0
+top burner,knob_Joint_4,-1.26314,-1.26311,0,0.0,0.0
+top burner,knob_Joint_4,-1.25957,-1.25954,0,0.0,0.0
+top burner,knob_Joint_4,-1.256,-1.25598,0,0.0,0.0
+top burner,knob_Joint_4,-1.25243,-1.25241,0,0.0,0.0
+top burner,knob_Joint_4,-1.24886,-1.24884,0,0.0,0.0
+top burner,knob_Joint_4,-1.2453,-1.24527,0,0.0,0.0
+top burner,knob_Joint_4,-1.24173,-1.2417,0,0.0,0.0
+top burner,knob_Joint_4,-1.23816,-1.23814,0,0.0,0.0
+top burner,knob_Joint_4,-1.23459,-1.23457,0,0.0,0.0
+top burner,knob_Joint_4,-1.23102,-1.231,0,0.0,0.0
+top burner,knob_Joint_4,-1.22745,-1.22743,0,0.0,0.0
+top burner,knob_Joint_4,-1.22389,-1.22386,0,0.0,0.0
+top burner,knob_Joint_4,-1.22032,-1.22029,0,0.0,0.0
+top burner,knob_Joint_4,-1.21675,-1.21673,1,1.0,0.0
+top burner,knob_Joint_4,-1.21318,-1.21316,1,1.0,0.0
+top burner,knob_Joint_4,-1.20961,-1.20959,1,1.0,0.0
+top burner,knob_Joint_4,-1.20605,-1.20602,1,1.0,0.0
+top burner,knob_Joint_4,-1.20248,-1.20245,1,1.0,0.0
+top burner,knob_Joint_4,-1.19891,-1.19889,1,1.0,0.0
+top burner,knob_Joint_4,-1.19534,-1.19532,1,1.0,0.0
+top burner,knob_Joint_4,-1.19177,-1.19175,1,1.0,0.0
+top burner,knob_Joint_4,-1.1882,-1.18818,1,1.0,0.0
+top burner,knob_Joint_4,-1.18464,-1.18461,1,1.0,0.0
+top burner,knob_Joint_4,-1.18107,-1.18104,1,1.0,0.0
+top burner,knob_Joint_4,-1.1775,-1.17748,1,1.0,0.0
+top burner,knob_Joint_4,-1.17393,-1.17391,1,1.0,0.0
+top burner,knob_Joint_4,-1.17036,-1.17034,1,1.0,0.0
+top burner,knob_Joint_4,-1.1668,-1.16677,1,1.0,0.0
+top burner,knob_Joint_4,-1.16323,-1.1632,1,1.0,0.0
+top burner,knob_Joint_4,-1.15966,-1.15964,1,1.0,0.0
+top burner,knob_Joint_4,-1.15609,-1.15607,1,1.0,0.0
+top burner,knob_Joint_4,-1.15252,-1.1525,1,1.0,0.0
+top burner,knob_Joint_4,-1.14895,-1.14893,1,1.0,0.0
+top burner,knob_Joint_4,-1.14539,-1.14536,1,1.0,0.0
+top burner,knob_Joint_4,-1.14182,-1.14179,1,1.0,0.0
+top burner,knob_Joint_4,-1.13825,-1.13823,1,1.0,0.0
+top burner,knob_Joint_4,-1.13468,-1.13466,1,1.0,0.0
+top burner,knob_Joint_4,-1.13111,-1.13109,1,1.0,0.0
+top burner,knob_Joint_4,-1.12755,-1.12752,1,1.0,0.0
+top burner,knob_Joint_4,-1.12398,-1.12395,1,1.0,0.0
+top burner,knob_Joint_4,-1.12041,-1.12039,1,1.0,0.0
+top burner,knob_Joint_4,-1.11684,-1.11682,1,1.0,0.0
+top burner,knob_Joint_4,-1.11327,-1.11325,1,1.0,0.0
+top burner,knob_Joint_4,-1.1097,-1.10968,1,1.0,0.0
+top burner,knob_Joint_4,-1.10614,-1.10611,1,1.0,0.0
+top burner,knob_Joint_4,-1.10257,-1.10254,1,1.0,0.0
+top burner,knob_Joint_4,-1.099,-1.09898,1,1.0,0.0
+top burner,knob_Joint_4,-1.09543,-1.09541,1,1.0,0.0
+top burner,knob_Joint_4,-1.09186,-1.09184,1,1.0,0.0
+top burner,knob_Joint_4,-1.0883,-1.08827,1,1.0,0.0
+top burner,knob_Joint_4,-1.08473,-1.0847,1,1.0,0.0
+top burner,knob_Joint_4,-1.08116,-1.08114,1,1.0,0.0
+top burner,knob_Joint_4,-1.07759,-1.07757,1,1.0,0.0
+top burner,knob_Joint_4,-1.07402,-1.074,1,1.0,0.0
+top burner,knob_Joint_4,-1.07045,-1.07043,1,1.0,0.0
+top burner,knob_Joint_4,-1.06689,-1.06686,1,1.0,0.0
+top burner,knob_Joint_4,-1.06332,-1.06329,1,1.0,0.0
+top burner,knob_Joint_4,-1.05975,-1.05973,1,1.0,0.0
+top burner,knob_Joint_4,-1.05618,-1.05616,1,1.0,0.0
+top burner,knob_Joint_4,-1.05261,-1.05259,1,1.0,0.0
+top burner,knob_Joint_4,-1.04905,-1.04902,1,1.0,0.0
+top burner,knob_Joint_4,-1.04548,-1.04545,1,1.0,0.0
+top burner,knob_Joint_4,-1.04191,-1.04189,1,1.0,0.0
+top burner,knob_Joint_4,-1.03834,-1.03832,1,1.0,0.0
+top burner,knob_Joint_4,-1.03477,-1.03475,1,1.0,0.0
+top burner,knob_Joint_4,-1.0312,-1.03118,1,1.0,0.0
+top burner,knob_Joint_4,-1.02764,-1.02761,1,1.0,0.0
+top burner,knob_Joint_4,-1.02407,-1.02404,1,1.0,0.0
+top burner,knob_Joint_4,-1.0205,-1.02048,1,1.0,0.0
+top burner,knob_Joint_4,-1.01693,-1.01691,1,1.0,0.0
+top burner,knob_Joint_4,-1.01336,-1.01334,1,1.0,0.0
+top burner,knob_Joint_4,-1.0098,-1.00977,1,1.0,0.0
+top burner,knob_Joint_4,-1.00623,-1.0062,1,1.0,0.0
+top burner,knob_Joint_4,-1.00266,-1.00264,1,1.0,0.0
+top burner,knob_Joint_4,-0.99909,-0.99907,1,1.0,0.0
+top burner,knob_Joint_4,-0.99552,-0.9955,1,1.0,0.0
+top burner,knob_Joint_4,-0.99195,-0.99193,1,1.0,0.0
+top burner,knob_Joint_4,-0.98839,-0.98836,1,1.0,0.0
+top burner,knob_Joint_4,-0.98482,-0.98479,1,1.0,0.0
+top burner,knob_Joint_4,-0.98125,-0.98123,1,1.0,0.0
+top burner,knob_Joint_4,-0.97768,-0.97766,1,1.0,0.0
+top burner,knob_Joint_4,-0.97411,-0.97409,1,1.0,0.0
+top burner,knob_Joint_4,-0.97055,-0.97052,1,1.0,0.0
+top burner,knob_Joint_4,-0.96698,-0.96695,1,1.0,0.0
+top burner,knob_Joint_4,-0.96341,-0.96339,1,1.0,0.0
+top burner,knob_Joint_4,-0.95984,-0.95982,1,1.0,0.0
+top burner,knob_Joint_4,-0.95627,-0.95625,1,1.0,0.0
+top burner,knob_Joint_4,-0.9527,-0.95268,1,1.0,0.0
+top burner,knob_Joint_4,-0.94914,-0.94911,1,1.0,0.0
+top burner,knob_Joint_4,-0.94557,-0.94554,1,1.0,0.0
+top burner,knob_Joint_4,-0.942,-0.94198,1,1.0,0.0
+top burner,knob_Joint_4,-0.93843,-0.93841,1,1.0,0.0
+top burner,knob_Joint_4,-0.93486,-0.93484,1,1.0,0.0
+top burner,knob_Joint_4,-0.9313,-0.93127,1,1.0,0.0
+top burner,knob_Joint_4,-0.92773,-0.9277,1,1.0,0.0
+top burner,knob_Joint_4,-0.92416,-0.92414,1,1.0,0.0
+top burner,knob_Joint_4,-0.92059,-0.92057,1,1.0,0.0
+top burner,knob_Joint_4,-0.91702,-0.917,1,1.0,0.0
+top burner,knob_Joint_4,-0.91345,-0.91343,1,1.0,0.0
+top burner,knob_Joint_4,-0.90989,-0.90986,1,1.0,0.0
+top burner,knob_Joint_4,-0.90632,-0.90629,1,1.0,0.0
+top burner,knob_Joint_4,-0.90275,-0.90273,1,1.0,0.0
+top burner,knob_Joint_4,-0.89918,-0.89916,1,1.0,0.0
+top burner,knob_Joint_4,-0.89561,-0.89559,1,1.0,0.0
+top burner,knob_Joint_4,-0.89205,-0.89202,1,1.0,0.0
+top burner,knob_Joint_4,-0.88848,-0.88845,1,1.0,0.0
+top burner,knob_Joint_4,-0.88491,-0.88489,1,1.0,0.0
+top burner,knob_Joint_4,-0.88134,-0.88132,1,1.0,0.0
+top burner,knob_Joint_4,-0.87777,-0.87775,1,1.0,0.0
+top burner,knob_Joint_4,-0.8742,-0.87418,1,1.0,0.0
+top burner,knob_Joint_4,-0.87064,-0.87061,1,1.0,0.0
+top burner,knob_Joint_4,-0.86707,-0.86704,1,1.0,0.0
+top burner,knob_Joint_4,-0.8635,-0.86348,1,1.0,0.0
+top burner,knob_Joint_4,-0.85993,-0.85991,1,1.0,0.0
+top burner,knob_Joint_4,-0.85636,-0.85634,1,1.0,0.0
+top burner,knob_Joint_4,-0.8528,-0.85277,1,1.0,0.0
+top burner,knob_Joint_4,-0.84923,-0.8492,1,1.0,0.0
+top burner,knob_Joint_4,-0.84566,-0.84564,1,1.0,0.0
+top burner,knob_Joint_4,-0.84209,-0.84207,1,1.0,0.0
+top burner,knob_Joint_4,-0.83852,-0.8385,1,1.0,0.0
+top burner,knob_Joint_4,-0.83495,-0.83493,1,1.0,0.0
+top burner,knob_Joint_4,-0.83139,-0.83136,1,1.0,0.0
+top burner,knob_Joint_4,-0.82782,-0.82779,1,1.0,0.0
+top burner,knob_Joint_4,-0.82425,-0.82423,1,1.0,0.0
+top burner,knob_Joint_4,-0.82068,-0.82066,1,1.0,0.0
+top burner,knob_Joint_4,-0.81711,-0.81709,1,1.0,0.0
+top burner,knob_Joint_4,-0.81355,-0.81352,1,1.0,0.0
+top burner,knob_Joint_4,-0.80998,-0.80995,1,1.0,0.0
+top burner,knob_Joint_4,-0.80641,-0.80639,1,1.0,0.0
+top burner,knob_Joint_4,-0.80284,-0.80282,1,1.0,0.0
+top burner,knob_Joint_4,-0.79927,-0.79925,1,1.0,0.0
+top burner,knob_Joint_4,-0.7957,-0.79568,1,1.0,0.0
+top burner,knob_Joint_4,-0.79214,-0.79211,1,1.0,0.0
+top burner,knob_Joint_4,-0.78857,-0.78854,1,1.0,0.0
+top burner,knob_Joint_4,-0.785,-0.78498,1,1.0,0.0
+top burner,knob_Joint_4,-0.78143,-0.78141,1,1.0,0.0
+top burner,knob_Joint_4,-0.77786,-0.77784,1,1.0,0.0
+top burner,knob_Joint_4,-0.7743,-0.77427,1,1.0,0.0
+top burner,knob_Joint_4,-0.77073,-0.7707,1,1.0,0.0
+top burner,knob_Joint_4,-0.76716,-0.76714,1,1.0,0.0
+top burner,knob_Joint_4,-0.76359,-0.76357,1,1.0,0.0
+top burner,knob_Joint_4,-0.76002,-0.76,1,1.0,0.0
+top burner,knob_Joint_4,-0.75645,-0.75643,1,1.0,0.0
+top burner,knob_Joint_4,-0.75289,-0.75286,1,1.0,0.0
+top burner,knob_Joint_4,-0.74932,-0.74929,1,1.0,0.0
+top burner,knob_Joint_4,-0.74575,-0.74573,1,1.0,0.0
+top burner,knob_Joint_4,-0.74218,-0.74216,1,1.0,0.0
+top burner,knob_Joint_4,-0.73861,-0.73859,1,1.0,0.0
+top burner,knob_Joint_4,-0.73505,-0.73502,1,1.0,0.0
+top burner,knob_Joint_4,-0.73148,-0.73145,1,1.0,0.0
+top burner,knob_Joint_4,-0.72791,-0.72789,1,1.0,0.0
+top burner,knob_Joint_4,-0.72434,-0.72432,1,1.0,0.0
+top burner,knob_Joint_4,-0.72077,-0.72075,1,1.0,0.0
+top burner,knob_Joint_4,-0.7172,-0.71718,1,1.0,0.0
+top burner,knob_Joint_4,-0.71364,-0.71361,1,1.0,0.0
+top burner,knob_Joint_4,-0.71007,-0.71004,1,1.0,0.0
+top burner,knob_Joint_4,-0.7065,-0.70648,1,1.0,0.0
+top burner,knob_Joint_4,-0.70293,-0.70291,1,1.0,0.0
+top burner,knob_Joint_4,-0.69936,-0.69934,1,1.0,0.0
+top burner,knob_Joint_4,-0.6958,-0.69577,1,1.0,0.0
+top burner,knob_Joint_4,-0.69223,-0.6922,1,1.0,0.0
+top burner,knob_Joint_4,-0.68866,-0.68864,1,1.0,0.0
+top burner,knob_Joint_4,-0.68509,-0.68507,1,1.0,0.0
+top burner,knob_Joint_4,-0.68152,-0.6815,1,1.0,0.0
+top burner,knob_Joint_4,-0.67795,-0.67793,1,1.0,0.0
+top burner,knob_Joint_4,-0.67439,-0.67436,1,1.0,0.0
+top burner,knob_Joint_4,-0.67082,-0.67079,1,1.0,0.0
+top burner,knob_Joint_4,-0.66725,-0.66723,1,1.0,0.0
+top burner,knob_Joint_4,-0.66368,-0.66366,1,1.0,0.0
+top burner,knob_Joint_4,-0.66011,-0.66009,1,1.0,0.0
+top burner,knob_Joint_4,-0.65655,-0.65652,1,1.0,0.0
+top burner,knob_Joint_4,-0.65298,-0.65295,1,1.0,0.0
+top burner,knob_Joint_4,-0.64941,-0.64939,1,1.0,0.0
+top burner,knob_Joint_4,-0.64584,-0.64582,1,1.0,0.0
+top burner,knob_Joint_4,-0.64227,-0.64225,1,1.0,0.0
+top burner,knob_Joint_4,-0.6387,-0.63868,1,1.0,0.0
+top burner,knob_Joint_4,-0.63514,-0.63511,1,1.0,0.0
+top burner,knob_Joint_4,-0.63157,-0.63154,1,1.0,0.0
+top burner,knob_Joint_4,-0.628,-0.62798,1,1.0,0.0
+top burner,knob_Joint_4,-0.62443,-0.62441,1,1.0,0.0
+top burner,knob_Joint_4,-0.62086,-0.62084,1,1.0,0.0
+top burner,knob_Joint_4,-0.6173,-0.61727,0,0.0,0.0
+top burner,knob_Joint_4,-0.61373,-0.6137,0,0.0,0.0
+top burner,knob_Joint_4,-0.61016,-0.61014,0,0.0,0.0
+top burner,knob_Joint_4,-0.60659,-0.60657,0,0.0,0.0
+top burner,knob_Joint_4,-0.60302,-0.603,0,0.0,0.0
+top burner,knob_Joint_4,-0.59945,-0.59943,0,0.0,0.0
+top burner,knob_Joint_4,-0.59589,-0.59586,0,0.0,0.0
+top burner,knob_Joint_4,-0.59232,-0.59229,0,0.0,0.0
+top burner,knob_Joint_4,-0.58875,-0.58873,0,0.0,0.0
+top burner,knob_Joint_4,-0.58518,-0.58516,0,0.0,0.0
+top burner,knob_Joint_4,-0.58161,-0.58159,0,0.0,0.0
+top burner,knob_Joint_4,-0.57805,-0.57802,0,0.0,0.0
+top burner,knob_Joint_4,-0.57448,-0.57445,0,0.0,0.0
+top burner,knob_Joint_4,-0.57091,-0.57089,0,0.0,0.0
+top burner,knob_Joint_4,-0.56734,-0.56732,0,0.0,0.0
+top burner,knob_Joint_4,-0.56377,-0.56375,0,0.0,0.0
+top burner,knob_Joint_4,-0.5602,-0.56018,0,0.0,0.0
+top burner,knob_Joint_4,-0.55664,-0.55661,0,0.0,0.0
+top burner,knob_Joint_4,-0.55307,-0.55305,0,0.0,0.0
+top burner,knob_Joint_4,-0.5495,-0.54948,0,0.0,0.0
+top burner,knob_Joint_4,-0.54593,-0.54591,0,0.0,0.0
+top burner,knob_Joint_4,-0.54236,-0.54234,0,0.0,0.0
+top burner,knob_Joint_4,-0.5388,-0.53877,0,0.0,0.0
+top burner,knob_Joint_4,-0.53523,-0.5352,0,0.0,0.0
+top burner,knob_Joint_4,-0.53166,-0.53164,0,0.0,0.0
+top burner,knob_Joint_4,-0.52809,-0.52807,0,0.0,0.0
+top burner,knob_Joint_4,-0.52452,-0.5245,0,0.0,0.0
+top burner,knob_Joint_4,-0.52095,-0.52093,0,0.0,0.0
+top burner,knob_Joint_4,-0.51739,-0.51736,0,0.0,0.0
+top burner,knob_Joint_4,-0.51382,-0.5138,0,0.0,0.0
+top burner,knob_Joint_4,-0.51025,-0.51023,0,0.0,0.0
+top burner,knob_Joint_4,-0.50668,-0.50666,0,0.0,0.0
+top burner,knob_Joint_4,-0.50311,-0.50309,0,0.0,0.0
+top burner,knob_Joint_4,-0.49955,-0.49952,0,0.0,0.0
+top burner,knob_Joint_4,-0.49598,-0.49595,0,0.0,0.0
+top burner,knob_Joint_4,-0.49241,-0.49239,0,0.0,0.0
+top burner,knob_Joint_4,-0.48884,-0.48882,0,0.0,0.0
+top burner,knob_Joint_4,-0.48527,-0.48525,0,0.0,0.0
+top burner,knob_Joint_4,-0.4817,-0.48168,0,0.0,0.0
+top burner,knob_Joint_4,-0.47814,-0.47811,0,0.0,0.0
+top burner,knob_Joint_4,-0.47457,-0.47455,0,0.0,0.0
+top burner,knob_Joint_4,-0.471,-0.47098,0,0.0,0.0
+top burner,knob_Joint_4,-0.46743,-0.46741,0,0.0,0.0
+top burner,knob_Joint_4,-0.46386,-0.46384,0,0.0,0.0
+top burner,knob_Joint_4,-0.4603,-0.46027,0,0.0,0.0
+top burner,knob_Joint_4,-0.45673,-0.4567,0,0.0,0.0
+top burner,knob_Joint_4,-0.45316,-0.45314,0,0.0,0.0
+top burner,knob_Joint_4,-0.44959,-0.44957,0,0.0,0.0
+top burner,knob_Joint_4,-0.44602,-0.446,0,0.0,0.0
+top burner,knob_Joint_4,-0.44245,-0.44243,0,0.0,0.0
+top burner,knob_Joint_4,-0.43889,-0.43886,0,0.0,0.0
+top burner,knob_Joint_4,-0.43532,-0.4353,0,0.0,0.0
+top burner,knob_Joint_4,-0.43175,-0.43173,0,0.0,0.0
+top burner,knob_Joint_4,-0.42818,-0.42816,0,0.0,0.0
+top burner,knob_Joint_4,-0.42461,-0.42459,0,0.0,0.0
+top burner,knob_Joint_4,-0.42105,-0.42102,0,0.0,0.0
+top burner,knob_Joint_4,-0.41748,-0.41745,0,0.0,0.0
+top burner,knob_Joint_4,-0.41391,-0.41389,0,0.0,0.0
+top burner,knob_Joint_4,-0.41034,-0.41032,0,0.0,0.0
+top burner,knob_Joint_4,-0.40677,-0.40675,0,0.0,0.0
+top burner,knob_Joint_4,-0.4032,-0.40318,0,0.0,0.0
+top burner,knob_Joint_4,-0.39964,-0.39961,0,0.0,0.0
+top burner,knob_Joint_4,-0.39607,-0.39605,0,0.0,0.0
+top burner,knob_Joint_4,-0.3925,-0.39248,0,0.0,0.0
+top burner,knob_Joint_4,-0.38893,-0.38891,0,0.0,0.0
+top burner,knob_Joint_4,-0.38536,-0.38534,0,0.0,0.0
+top burner,knob_Joint_4,-0.3818,-0.38177,0,0.0,0.0
+top burner,knob_Joint_4,-0.37823,-0.3782,0,0.0,0.0
+top burner,knob_Joint_4,-0.37466,-0.37464,0,0.0,0.0
+top burner,knob_Joint_4,-0.37109,-0.37107,0,0.0,0.0
+top burner,knob_Joint_4,-0.36752,-0.3675,0,0.0,0.0
+top burner,knob_Joint_4,-0.36395,-0.36393,0,0.0,0.0
+top burner,knob_Joint_4,-0.36039,-0.36036,0,0.0,0.0
+top burner,knob_Joint_4,-0.35682,-0.3568,0,0.0,0.0
+top burner,knob_Joint_4,-0.35325,-0.35323,0,0.0,0.0
+top burner,knob_Joint_4,-0.34968,-0.34966,0,0.0,0.0
+top burner,knob_Joint_4,-0.34611,-0.34609,0,0.0,0.0
+top burner,knob_Joint_4,-0.34255,-0.34252,0,0.0,0.0
+top burner,knob_Joint_4,-0.33898,-0.33895,0,0.0,0.0
+top burner,knob_Joint_4,-0.33541,-0.33539,0,0.0,0.0
+top burner,knob_Joint_4,-0.33184,-0.33182,0,0.0,0.0
+top burner,knob_Joint_4,-0.32827,-0.32825,0,0.0,0.0
+top burner,knob_Joint_4,-0.3247,-0.32468,0,0.0,0.0
+top burner,knob_Joint_4,-0.32114,-0.32111,0,0.0,0.0
+top burner,knob_Joint_4,-0.31757,-0.31755,0,0.0,0.0
+top burner,knob_Joint_4,-0.314,-0.31398,0,0.0,0.0
+top burner,knob_Joint_4,-0.31043,-0.31041,0,0.0,0.0
+top burner,knob_Joint_4,-0.30686,-0.30684,0,0.0,0.0
+top burner,knob_Joint_4,-0.3033,-0.30327,0,0.0,0.0
+top burner,knob_Joint_4,-0.29973,-0.2997,0,0.0,0.0
+top burner,knob_Joint_4,-0.29616,-0.29614,0,0.0,0.0
+top burner,knob_Joint_4,-0.29259,-0.29257,0,0.0,0.0
+top burner,knob_Joint_4,-0.28902,-0.289,0,0.0,0.0
+top burner,knob_Joint_4,-0.28545,-0.28543,0,0.0,0.0
+top burner,knob_Joint_4,-0.28189,-0.28186,0,0.0,0.0
+top burner,knob_Joint_4,-0.27832,-0.2783,0,0.0,0.0
+top burner,knob_Joint_4,-0.27475,-0.27473,0,0.0,0.0
+top burner,knob_Joint_4,-0.27118,-0.27116,0,0.0,0.0
+top burner,knob_Joint_4,-0.26761,-0.26759,0,0.0,0.0
+top burner,knob_Joint_4,-0.26405,-0.26402,0,0.0,0.0
+top burner,knob_Joint_4,-0.26048,-0.26045,0,0.0,0.0
+top burner,knob_Joint_4,-0.25691,-0.25689,0,0.0,0.0
+top burner,knob_Joint_4,-0.25334,-0.25332,0,0.0,0.0
+top burner,knob_Joint_4,-0.24977,-0.24975,0,0.0,0.0
+top burner,knob_Joint_4,-0.2462,-0.24618,0,0.0,0.0
+top burner,knob_Joint_4,-0.24264,-0.24261,0,0.0,0.0
+top burner,knob_Joint_4,-0.23907,-0.23905,0,0.0,0.0
+top burner,knob_Joint_4,-0.2355,-0.23548,0,0.0,0.0
+top burner,knob_Joint_4,-0.23193,-0.23191,0,0.0,0.0
+top burner,knob_Joint_4,-0.22836,-0.22834,0,0.0,0.0
+top burner,knob_Joint_4,-0.2248,-0.22477,0,0.0,0.0
+top burner,knob_Joint_4,-0.22123,-0.2212,0,0.0,0.0
+top burner,knob_Joint_4,-0.21766,-0.21764,0,0.0,0.0
+top burner,knob_Joint_4,-0.21409,-0.21407,0,0.0,0.0
+top burner,knob_Joint_4,-0.21052,-0.2105,0,0.0,0.0
+top burner,knob_Joint_4,-0.20695,-0.20693,0,0.0,0.0
+top burner,knob_Joint_4,-0.20339,-0.20336,0,0.0,0.0
+top burner,knob_Joint_4,-0.19982,-0.1998,0,0.0,0.0
+top burner,knob_Joint_4,-0.19625,-0.19623,0,0.0,0.0
+top burner,knob_Joint_4,-0.19268,-0.19266,0,0.0,0.0
+top burner,knob_Joint_4,-0.18911,-0.18909,0,0.0,0.0
+top burner,knob_Joint_4,-0.18555,-0.18552,0,0.0,0.0
+top burner,knob_Joint_4,-0.18198,-0.18195,0,0.0,0.0
+top burner,knob_Joint_4,-0.17841,-0.17839,0,0.0,0.0
+top burner,knob_Joint_4,-0.17484,-0.17482,0,0.0,0.0
+top burner,knob_Joint_4,-0.17127,-0.17125,0,0.0,0.0
+top burner,knob_Joint_4,-0.1677,-0.16768,0,0.0,0.0
+top burner,knob_Joint_4,-0.16414,-0.16411,0,0.0,0.0
+top burner,knob_Joint_4,-0.16057,-0.16055,0,0.0,0.0
+top burner,knob_Joint_4,-0.157,-0.15698,0,0.0,0.0
+top burner,knob_Joint_4,-0.15343,-0.15341,0,0.0,0.0
+top burner,knob_Joint_4,-0.14986,-0.14984,0,0.0,0.0
+top burner,knob_Joint_4,-0.1463,-0.14627,0,0.0,0.0
+top burner,knob_Joint_4,-0.14273,-0.1427,0,0.0,0.0
+top burner,knob_Joint_4,-0.13916,-0.13914,0,0.0,0.0
+top burner,knob_Joint_4,-0.13559,-0.13557,0,0.0,0.0
+top burner,knob_Joint_4,-0.13202,-0.132,0,0.0,0.0
+top burner,knob_Joint_4,-0.12845,-0.12843,0,0.0,0.0
+top burner,knob_Joint_4,-0.12489,-0.12486,0,0.0,0.0
+top burner,knob_Joint_4,-0.12132,-0.1213,0,0.0,0.0
+top burner,knob_Joint_4,-0.11775,-0.11773,0,0.0,0.0
+top burner,knob_Joint_4,-0.11418,-0.11416,0,0.0,0.0
+top burner,knob_Joint_4,-0.11061,-0.11059,0,0.0,0.0
+top burner,knob_Joint_4,-0.10705,-0.10702,0,0.0,0.0
+top burner,knob_Joint_4,-0.10348,-0.10345,0,0.0,0.0
+top burner,knob_Joint_4,-0.09991,-0.09989,0,0.0,0.0
+top burner,knob_Joint_4,-0.09634,-0.09632,0,0.0,0.0
+top burner,knob_Joint_4,-0.09277,-0.09275,0,0.0,0.0
+top burner,knob_Joint_4,-0.0892,-0.08918,0,0.0,0.0
+top burner,knob_Joint_4,-0.08564,-0.08561,0,0.0,0.0
+top burner,knob_Joint_4,-0.08207,-0.08205,0,0.0,0.0
+top burner,knob_Joint_4,-0.0785,-0.07848,0,0.0,0.0
+top burner,knob_Joint_4,-0.07493,-0.07491,0,0.0,0.0
+top burner,knob_Joint_4,-0.07136,-0.07134,0,0.0,0.0
+top burner,knob_Joint_4,-0.0678,-0.06777,0,0.0,0.0
+top burner,knob_Joint_4,-0.06423,-0.0642,0,0.0,0.0
+top burner,knob_Joint_4,-0.06066,-0.06064,0,0.0,0.0
+top burner,knob_Joint_4,-0.05709,-0.05707,0,0.0,0.0
+top burner,knob_Joint_4,-0.05352,-0.0535,0,0.0,0.0
+top burner,knob_Joint_4,-0.04995,-0.04993,0,0.0,0.0
+top burner,knob_Joint_4,-0.04639,-0.04636,0,0.0,0.0
+top burner,knob_Joint_4,-0.04282,-0.0428,0,0.0,0.0
+top burner,knob_Joint_4,-0.03925,-0.03923,0,0.0,0.0
+top burner,knob_Joint_4,-0.03568,-0.03566,0,0.0,0.0
+top burner,knob_Joint_4,-0.03211,-0.03209,0,0.0,0.0
+top burner,knob_Joint_4,-0.02855,-0.02852,0,0.0,0.0
+top burner,knob_Joint_4,-0.02498,-0.02495,0,0.0,0.0
+top burner,knob_Joint_4,-0.02141,-0.02139,0,0.0,0.0
+top burner,knob_Joint_4,-0.01784,-0.01782,0,0.0,0.0
+top burner,knob_Joint_4,-0.01427,-0.01425,0,0.0,0.0
+top burner,knob_Joint_4,-0.0107,-0.01068,0,0.0,0.0
+top burner,knob_Joint_4,-0.00714,-0.00711,0,0.0,0.0
+top burner,knob_Joint_4,-0.00357,-0.00355,0,0.0,0.0
+top burner,knob_Joint_4,0.0,1e-05,0,0.0,0.0
